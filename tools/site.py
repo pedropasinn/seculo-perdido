@@ -2,7 +2,7 @@
 """Gera o site publico em web/ a partir de data/.
 
 Estatico puro, sem build step e sem framework — o mesmo principio do resto do
-repositorio. Vercel serve a pasta direto.
+repositorio. A Cloudflare (wrangler.jsonc) serve a pasta direto.
 
 Uso:  python3 tools/site.py
 """
@@ -768,7 +768,7 @@ if (topo) {
 """
 
 
-SITE = "https://seculo-perdido.vercel.app"
+SITE = "https://seculo-vazio.pedrohgp.workers.dev"
 NAV = [("/", "index.html", "Hipóteses"), ("/grafo", "grafo.html", "Grafo"),
        ("/cronologia", "cronologia.html", "Cronologia"),
        ("/checagem", "checagem.html", "Checagem"),
@@ -1303,7 +1303,7 @@ def pagina_dados(meta, tamanhos) -> str:
   <div class="grade">
     <div class="card"><h3>1. Sem clonar nada</h3>
       <p>Baixe só o servidor e rode em modo remoto: ele lê os dados publicados aqui.</p>
-      <pre class="cmd">curl -O https://seculo-perdido.vercel.app/mcp/servidor.py</pre>
+      <pre class="cmd">curl -O https://seculo-vazio.pedrohgp.workers.dev/mcp/servidor.py</pre>
       <p>Depois acrescente ao <code>~/.claude.json</code>:</p>
       <pre class="cmd">{{
   "mcpServers": {{

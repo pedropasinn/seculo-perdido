@@ -6,7 +6,7 @@ description: Consulta o arquivo de evidências do Século Perdido — hipóteses
 # Século Perdido — arquivo de evidências sobre One Piece
 
 Base pública com átomos de evidência verificável e hipóteses ranqueadas sobre o
-mistério central de *One Piece*. Site: https://seculo-perdido.vercel.app
+mistério central de *One Piece*. Site: https://seculo-vazio.pedrohgp.workers.dev
 
 ## A regra que faz este arquivo valer alguma coisa
 
@@ -40,7 +40,7 @@ ranking e o aviso de exaustividade.
 
 ### 2. Sem MCP: os dados publicados
 
-Tudo está em JSON, CSV e Markdown sob `https://seculo-perdido.vercel.app/dados/`:
+Tudo está em JSON, CSV e Markdown sob `https://seculo-vazio.pedrohgp.workers.dev/dados/`:
 
 ```
 tudo.json          base inteira com metadados e vocabulário  (~856 KB)

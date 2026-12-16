@@ -7,7 +7,7 @@ franky/
 .cache/
 
 # saida do gerador de site (regenerada por tools/site.py)
-# mantida no git para o deploy estatico do Vercel
+# mantida no git para o deploy estatico na Cloudflare
 .vercel
 
 # wrangler (cache local)

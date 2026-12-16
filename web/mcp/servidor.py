@@ -8,7 +8,7 @@ e do PyYAML que o repositório já usa. É de propósito: um servidor MCP que ex
 Duas formas de rodar:
 
   local   aponta para um clone do repositório e lê data/ direto
-  remoto  sem clone, baixa https://seculo-perdido.vercel.app/dados/tudo.json
+  remoto  sem clone, baixa https://seculo-vazio.pedrohgp.workers.dev/dados/tudo.json
 
 Configuração no Claude Code (~/.claude.json ou .mcp.json do projeto):
 
@@ -41,7 +41,7 @@ import unicodedata
 import urllib.request
 from pathlib import Path
 
-FONTE_REMOTA = "https://seculo-perdido.vercel.app/dados/tudo.json"
+FONTE_REMOTA = "https://seculo-vazio.pedrohgp.workers.dev/dados/tudo.json"
 RAIZ = Path(__file__).resolve().parent.parent
 VERSAO = "1.0.0"
 

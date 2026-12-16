@@ -4,9 +4,9 @@
 
 **O que é o One Piece? Uma resposta que pode estar errada — e que diz onde.**
 
-### [→ seculo-perdido.vercel.app](https://seculo-perdido.vercel.app)
+### [→ seculo-vazio.pedrohgp.workers.dev](https://seculo-vazio.pedrohgp.workers.dev)
 
-[![site](https://img.shields.io/badge/site-seculo--perdido.vercel.app-ffb703?style=for-the-badge)](https://seculo-perdido.vercel.app)
+[![site](https://img.shields.io/badge/site-seculo--vazio.pedrohgp.workers.dev-ffb703?style=for-the-badge)](https://seculo-vazio.pedrohgp.workers.dev)
 [![dados](https://img.shields.io/badge/dados-CC%20BY--SA%203.0-2f9e6e?style=for-the-badge)](data/LICENSE)
 [![código](https://img.shields.io/badge/código-MIT-1a7fb5?style=for-the-badge)](LICENSE)
 
@@ -41,14 +41,14 @@ que usava a cena como indício de uma partilha futura.
 
 | | |
 |---|---|
-| **[Hipóteses](https://seculo-perdido.vercel.app/)** | as alternativas ranqueadas, cada uma com elos, previsões e o ataque que sofreu |
-| **[Grafo](https://seculo-perdido.vercel.app/grafo)** | 501 nós e 1.867 relações tipadas, no espírito do Neo4j — a aresta carrega peso e justificativa |
-| **[Cronologia](https://seculo-perdido.vercel.app/cronologia)** | a linha do tempo do mundo, com a fonte de cada marco |
-| **[Checagem](https://seculo-perdido.vercel.app/checagem)** | afirmações que todo mundo repete, conferidas uma a uma contra os átomos |
-| **[Evidências](https://seculo-perdido.vercel.app/evidencias)** | os 341 átomos, com busca e as hipóteses que citam cada um |
-| **[Histórico](https://seculo-perdido.vercel.app/historico)** | o rastro: cada rodada, o que entrou e o que mudou de posição |
-| **[Método](https://seculo-perdido.vercel.app/metodo)** | como funciona, e o que o próprio arquivo não sabe |
-| **[Dados & API](https://seculo-perdido.vercel.app/dados)** | a base inteira em JSON, CSV e Markdown, e o servidor MCP |
+| **[Hipóteses](https://seculo-vazio.pedrohgp.workers.dev/)** | as alternativas ranqueadas, cada uma com elos, previsões e o ataque que sofreu |
+| **[Grafo](https://seculo-vazio.pedrohgp.workers.dev/grafo)** | 501 nós e 1.867 relações tipadas, no espírito do Neo4j — a aresta carrega peso e justificativa |
+| **[Cronologia](https://seculo-vazio.pedrohgp.workers.dev/cronologia)** | a linha do tempo do mundo, com a fonte de cada marco |
+| **[Checagem](https://seculo-vazio.pedrohgp.workers.dev/checagem)** | afirmações que todo mundo repete, conferidas uma a uma contra os átomos |
+| **[Evidências](https://seculo-vazio.pedrohgp.workers.dev/evidencias)** | os 341 átomos, com busca e as hipóteses que citam cada um |
+| **[Histórico](https://seculo-vazio.pedrohgp.workers.dev/historico)** | o rastro: cada rodada, o que entrou e o que mudou de posição |
+| **[Método](https://seculo-vazio.pedrohgp.workers.dev/metodo)** | como funciona, e o que o próprio arquivo não sabe |
+| **[Dados & API](https://seculo-vazio.pedrohgp.workers.dev/dados)** | a base inteira em JSON, CSV e Markdown, e o servidor MCP |
 
 ## Pergunte à base pelo Claude Code
 
@@ -56,7 +56,7 @@ O repositório traz um **servidor MCP** sem nenhuma dependência além da biblio
 padrão. Funciona sem clonar nada:
 
 ```bash
-curl -O https://seculo-perdido.vercel.app/mcp/servidor.py
+curl -O https://seculo-vazio.pedrohgp.workers.dev/mcp/servidor.py
 ```
 
 ```json

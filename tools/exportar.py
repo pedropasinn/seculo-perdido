@@ -83,7 +83,7 @@ def main() -> int:
     meta = {
         "projeto": "Século Perdido",
         "descricao": "Arquivo de evidências sobre o mistério central de One Piece.",
-        "site": "https://seculo-perdido.vercel.app",
+        "site": "https://seculo-vazio.pedrohgp.workers.dev",
         "repositorio": "https://github.com/pedropasinn/seculo-perdido",
         "licenca_dados": "CC BY-SA 3.0",
         "licenca_codigo": "MIT",
