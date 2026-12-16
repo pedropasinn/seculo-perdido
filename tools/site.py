@@ -825,7 +825,7 @@ alguns citam análises de tradução do
 <a href="https://thelibraryofohara.com" rel="noopener">The Library of Ohara</a>, com atribuição
 no campo <code>fonte_url</code> de cada átomo. Os dados deste site são publicados sob a mesma
 licença CC BY-SA 3.0. Nenhum scan ou scanlation é usado.</p>
-<p><strong>Spoilers</strong> até o capítulo 1190. <em>One Piece</em> é obra de Eiichiro Oda,
+<p><strong>Spoilers</strong> até o capítulo __CAP__. <em>One Piece</em> é obra de Eiichiro Oda,
 publicada pela Shueisha — este é um projeto de fã, sem vínculo com os detentores dos direitos.</p>
 <p><strong>Licenças.</strong> O código é MIT; os dados de <code>data/</code> são CC BY-SA 3.0,
 pela cláusula share-alike da fonte.</p>
@@ -840,9 +840,21 @@ def pagina_hipoteses(evid, hips, meta) -> str:
     outras = [h for h in hips if h.get("escopo") != "one_piece" and h["status"] != "refutada"]
     mortas = [h for h in hips if h["status"] == "refutada"]
 
+    titulos = {"H-02": "valor do anúncio", "H-03": "artefato do Reino Antigo",
+               "H-04": "registro do Século Perdido", "H-05": "legado dirigido de Joy Boy",
+               "H-08": "gatilho de um evento agendado", "H-11": "objeto para partilhar"}
+    destaques = ", ".join(
+        f'<a href="#{h["id"]}"><strong>{titulos.get(h["id"], h["id"])}</strong></a> '
+        + f'({h["fatia"]:.1%})'.replace(".", ",") for h in vivas[:3])
+
     def bloco(h, i=0):
         st = h.get("status", "viva")
-        ferida = "ferida" in (h.get("redteam") or "").lower()
+        # Os ataques recentes precedem os históricos. Uma menção no texto
+        # de outra rodada não define o selo atual.
+        ataque = (h.get("redteam") or "").split("\n## Ataque ", 2)
+        atual = ataque[1] if len(ataque) > 1 else ataque[0]
+        m = re.search(r"[Vv]eredito:?\s*\**\s*(refutada|ferida|sobrevive)", atual)
+        ferida = bool(m and m.group(1) == "ferida")
         selos = [f'<span class="selo">{ROTULO_ESCOPO.get(h.get("escopo"), "—")}</span>']
         if ferida and st == "viva":
             selos.append('<span class="selo ferida">ferida pelo red team</span>')
@@ -871,9 +883,7 @@ def pagina_hipoteses(evid, hips, meta) -> str:
             for p in h.get("prediz") or [])
         vered = ""
         if h.get("redteam"):
-            m = re.search(r"[Vv]eredito:?\s*\**\s*(refutada|ferida|sobrevive)",
-                          h["redteam"])
-            sup = re.search(r"(\d+)\s+suposi", h["redteam"])
+            sup = re.search(r"(\d+)\s+suposi", atual)
             if m:
                 vered = (f'<p class="vered {m.group(1)}"><b>red team</b> '
                          f'{m.group(1)}'
@@ -924,14 +934,10 @@ def pagina_hipoteses(evid, hips, meta) -> str:
   evidência verificável, toda hipótese arrisca previsões que podem dar errado, e um
   validador determinístico recusa qualquer coisa que não tenha fonte.</p>
   <div class="estado">
-    <p><b>Onde estamos.</b> Três leituras estão praticamente empatadas: o One Piece como
-    <strong>legado dirigido de Joy Boy</strong> (24%), como <strong>gatilho de um evento
-    agendado</strong> (21%) e como <strong>registro do Século Perdido</strong> (21%).</p>
-    <p>O empate é novo e tem causa: ao corrigir o cálculo para descontar evidência que
-    apoia várias hipóteses ao mesmo tempo, a dianteira que a primeira tinha encolheu. E,
-    cortando tudo publicado depois do capítulo 1100, quem lidera é a terceira.</p>
-    <p class="miudo">Nenhuma das três saiu intacta do red team. Seis hipóteses já foram
-    refutadas e estão no cemitério, com o motivo escrito.</p>
+    <p><b>Onde estamos.</b> As três maiores fatias são {destaques}.</p>
+    <p>A conta supõe que a resposta esteja entre as alternativas listadas.
+    Veja no <a href="/metodo">método</a> como a ordem muda ao retirar os capítulos recentes.</p>
+    <p class="miudo">O cemitério reúne {meta['n_mortas']} hipóteses refutadas e os motivos de cada decisão.</p>
   </div>
   <div class="painel">
     <div><b data-alvo="{meta['n_ev']}">{meta['n_ev']}</b><small>átomos de evidência</small></div>
@@ -1089,47 +1095,44 @@ def pagina_metodo(meta) -> str:
   regra precisa ser executável, e não apenas prometida.</p>
 
   <div class="cab" style="margin-top:3rem"><h2>O ranking aguenta?</h2></div>
-  <p class="intro">Três testes rodam contra o próprio resultado, e os números ficam
-  publicados mesmo quando são desconfortáveis.</p>
+  <p class="intro">Resultados da rodada do capítulo 1201, reproduzíveis com
+  <code>make sensibilidade</code>. Os sorteios variam os pesos em até 0,15 e as
+  probabilidades iniciais em até 0,05. Medem a estabilidade da ordem sob essas escolhas.</p>
   <table class="tabela">
     <thead><tr><th>teste</th><th>o que faz</th><th>resultado</th></tr></thead>
     <tbody>
-      <tr><td><code>perturbar</code></td><td>sacode todos os pesos e prioris em 2000 sorteios</td>
-        <td>a líder vence em <strong>100%</strong></td></tr>
-      <tr><td><code>remover</code></td><td>tira um átomo por vez e remede</td>
-        <td>nenhum troca o líder</td></tr>
-      <tr><td><code>recencia</code></td><td>joga fora tudo acima do capítulo 1100</td>
-        <td>a mesma hipótese lidera</td></tr>
+      <tr><td><code>perturbar</code></td><td>varia pesos e probabilidades iniciais em 2.000 sorteios</td>
+        <td>H-05 lidera em <strong>98,1%</strong> deles</td></tr>
+      <tr><td><code>remover</code></td><td>retira um átomo por vez</td>
+        <td>H-05 mantém a liderança em todos os casos</td></tr>
+      <tr><td><code>recencia</code></td><td>retira os elos posteriores ao capítulo 1100</td>
+        <td>H-04 assume a liderança</td></tr>
     </tbody>
   </table>
-  <p class="intro">Nem sempre foi assim: nas rodadas anteriores a líder vencia 97,9%, depois
-  82,1%, depois 66,5% — e houve um momento em que ela caía para penúltima ao cortar o arco
-  em publicação. O que consertou não foi o modelo, foi extrair 74 átomos de arcos antigos.</p>
+  <p class="intro">A ordem depende do período analisado. Em H-05, 28,7% do apoio bruto
+  vem de capítulos posteriores ao 1100. Em H-04 são 6,4%.</p>
 
-  <div class="cab" style="margin-top:3rem"><h2>O furo que ainda está aberto</h2></div>
-  <p class="intro">O cálculo trata cada elo como independente, e não é. Um mesmo átomo
-  costuma alimentar várias hipóteses — inclusive hipóteses que se declaram concorrentes.
-  Medindo quanto do apoio de cada uma vem de evidência compartilhada:</p>
+  <div class="cab" style="margin-top:3rem"><h2>Quanto apoio é compartilhado?</h2></div>
+  <p class="intro">O diagnóstico de independência da mesma rodada mede quanto do apoio
+  vem de átomos também ligados a outras hipóteses vivas, mesmo em outro escopo ou com
+  sinal oposto. A coluna de base própria soma o apoio exclusivo antes dos tetos.</p>
   <table class="tabela">
-    <thead><tr><th>hipótese</th><th>apoio emprestado</th><th class="num">base própria</th></tr></thead>
+    <thead><tr><th>hipótese</th><th>apoio compartilhado</th><th class="num">base própria</th></tr></thead>
     <tbody>
-      <tr><td>H-05 <em>(a líder)</em></td><td>71,4%</td><td class="num">2,08</td></tr>
-      <tr><td>H-02</td><td>55,0%</td><td class="num">1,44</td></tr>
-      <tr><td>H-03</td><td>40,9%</td><td class="num">2,08</td></tr>
-      <tr><td>H-04</td><td>30,9%</td><td class="num">8,72</td></tr>
-      <tr><td>H-08</td><td>23,9%</td><td class="num">5,70</td></tr>
-      <tr><td>H-14</td><td>0,0%</td><td class="num">4,62</td></tr>
+      <tr><td>H-05</td><td>71,3%</td><td class="num">2,64</td></tr>
+      <tr><td>H-04</td><td>31,7%</td><td class="num">11,71</td></tr>
+      <tr><td>H-08</td><td>20,2%</td><td class="num">8,05</td></tr>
+      <tr><td>H-02</td><td>53,6%</td><td class="num">2,08</td></tr>
+      <tr><td>H-03</td><td>45,1%</td><td class="num">2,24</td></tr>
+      <tr><td>H-11</td><td>21,0%</td><td class="num">2,83</td></tr>
     </tbody>
   </table>
-  <p class="intro">Contando <strong>só evidência exclusiva</strong>, a ordem vira
-  <code>H-08 &gt; H-04 &gt; H-14 &gt; H-11 &gt; H-09 &gt; H-05</code> — a líder cai para
-  sexto. E há <strong>onze átomos que apoiam pares de hipóteses declaradamente
-  concorrentes</strong>, ou seja, evidência que não discrimina sendo contada como positiva
-  dos dois lados. Isso não invalida o ranking, mas muda o que ele significa: uma hipótese
-  com base emprestada sobe junto com as rivais em vez de vencer delas.</p>
-  <blockquote>Este furo foi encontrado por um agente analisando o grafo, não pelos testes
-  de sensibilidade — que medem os pesos, nunca a estrutura. Está publicado aqui antes de
-  estar consertado.</blockquote>
+  <p class="intro">Pelo saldo de apoios e contradições exclusivos entre todas as vivas,
+  H-08 fica em primeiro e H-05 em sexto. O diagnóstico inclui hipóteses auxiliares.
+  A repartição do tesouro considera apenas as seis alternativas da tabela.</p>
+  <blockquote>O cálculo divide o peso de um átomo entre as hipóteses vivas do mesmo
+  escopo que o usam com o mesmo sinal. O desconto reduz a contagem repetida, mas a
+  independência entre os elos continua sendo uma aproximação.</blockquote>
 
   <div class="cab" style="margin-top:3.4rem"><h2>O que não sabemos</h2></div>
   <p class="intro">Três limites que o próprio arquivo mede e publica, em vez de esconder.</p>
@@ -1150,16 +1153,25 @@ def pagina_metodo(meta) -> str:
 <button id="ao-topo" hidden aria-label="Voltar ao topo">↑</button>""" + RODAPE)
 
 
-def pagina_grafo(meta, hips=None, evid=None) -> str:
+def pagina_grafo(meta, hips, evid) -> str:
+    apoios, contras, usados = {}, set(), set()
+    rivais = {h["id"]: set(h.get("concorrentes") or []) for h in hips}
     linhas_tg = []
-    for h in (hips or []):
+    for h in hips:
         for rot in ("apoia", "contradiz"):
             for e in h.get(rot) or []:
-                txt = html.escape(str((evid or {}).get(e["ev"], {}).get("texto", ""))[:150])
+                usados.add(e["ev"])
+                if h["status"] in {"viva", "confirmada"}:
+                    if rot == "apoia":
+                        apoios.setdefault(e["ev"], set()).add(h["id"])
+                    else:
+                        contras.add(e["ev"])
+                txt = html.escape(str(evid.get(e["ev"], {}).get("texto", ""))[:150])
                 linhas_tg.append(
                     f'<tr><td>{h["id"]}</td><td>{rot}</td>'
                     f'<td><a href="/evidencias#{e["ev"]}">{e["ev"]}</a></td>'
                     f'<td class="num">{e.get("peso", "")}</td><td>{txt}</td></tr>')
+    compartilhados = sum(any(rivais[a] & grupo for a in grupo) for grupo in apoios.values())
     tabela_grafo = ('<table class="tabela"><thead><tr><th>hipótese</th><th>relação</th>'
                     '<th>átomo</th><th class="num">peso</th><th>o que o átomo diz</th></tr>'
                     '</thead><tbody>' + "".join(linhas_tg) + "</tbody></table>")
@@ -1184,14 +1196,10 @@ def pagina_grafo(meta, hips=None, evid=None) -> str:
   propriedades, duplo clique para expandir as ligações, arraste para reorganizar, role para
   aproximar.</p>
   <div class="achados">
-    <div class="achado"><b>71%</b><span>do apoio da hipótese líder vem de átomos que também
-      alimentam rivais — ela sobe junto, em vez de vencer</span></div>
-    <div class="achado"><b>19</b><span>átomos decidem entre hipóteses: apoiam uma e
-      contradizem outra. Os outros 135 só empurram num sentido</span></div>
-    <div class="achado"><b>47%</b><span>do arquivo não pertence a hipótese nenhuma, e não
-      está espalhado: 40 desses átomos falam de Shandora, Birka e da lua</span></div>
-    <div class="achado"><b>11</b><span>átomos apoiam pares de hipóteses que se declaram
-      concorrentes — evidência que não discrimina, contada dos dois lados</span></div>
+    <div class="achado"><b>{len(apoios)}</b><span>átomos apoiam pelo menos uma hipótese viva</span></div>
+    <div class="achado"><b>{len(set(apoios) & contras)}</b><span>átomos apoiam uma hipótese viva e contradizem outra</span></div>
+    <div class="achado"><b>{len(evid) - len(usados)}</b><span>átomos continuam órfãos, sem elos em nenhuma hipótese</span></div>
+    <div class="achado"><b>{compartilhados}</b><span>átomos apoiam os dois lados de pelo menos uma disputa declarada entre hipóteses vivas</span></div>
   </div>
   <div class="g-wrap">
     <div class="g-tela">
@@ -1241,9 +1249,8 @@ def pagina_grafo(meta, hips=None, evid=None) -> str:
     {tabela_grafo}
   </details>
   <p class="intro" style="margin-top:1.4rem">O contorno tracejado marca <strong>átomo
-  órfão</strong>: evidência que ainda não pertence a nenhuma hipótese. Acúmulo de órfãos é o
-  sintoma de uma alternativa que ninguém formulou — foi assim que três hipóteses deste
-  arquivo nasceram.</p>
+  órfão</strong>, evidência sem elo de apoio ou contradição. Um grupo de órfãos
+  sobre o mesmo tema pode sugerir uma hipótese nova.</p>
 </div></section></main>
 <button id="ao-topo" hidden aria-label="Voltar ao topo">↑</button>""" + RODAPE)
 
@@ -1263,8 +1270,11 @@ def pagina_dados(meta, tamanhos) -> str:
         ("seculo-perdido.md", "tudo em markdown — bom para ler ou dar a um LLM", "md"),
         ("grafo.json", "nós e relações tipadas do explorador", "json"),
     ]
+    def caminho(n):
+        return "/grafo.json" if n == "grafo.json" else f"/dados/{n}"
+
     linhas = "".join(
-        f'<tr><td><a href="/dados/{n}" download><code>{n}</code></a></td>'
+        f'<tr><td><a href="{caminho(n)}" download><code>{n}</code></a></td>'
         f'<td>{d}</td><td class="num">{kb(n)}</td></tr>' for n, d, _ in arquivos)
     return (cabeca("Dados & API — Século Perdido",
                    "Baixe a base inteira em JSON, CSV ou Markdown, ou consulte por "
@@ -1286,7 +1296,7 @@ def pagina_dados(meta, tamanhos) -> str:
   </table>
 
   <div class="cab" style="margin-top:3.4rem"><h2>Perguntar pelo Claude Code</h2></div>
-  <p class="intro">Em vez de ler 289 átomos, dá para perguntar. O repositório traz um
+  <p class="intro">Em vez de ler {meta['n_ev']} átomos, dá para perguntar. O repositório traz um
   servidor <strong>MCP</strong> que expõe a base como ferramentas de consulta — funciona
   no Claude Code, no Claude Desktop e em qualquer cliente que fale MCP.</p>
 
@@ -1492,7 +1502,7 @@ def main() -> int:
     meta = {
         "n_ev": len(evid), "n_hip": len(hips),
         "n_mortas": sum(1 for h in hips if h["status"] == "refutada"),
-        "n_rt": len(list((RAIZ / "data" / "hipoteses").glob("*.redteam.md"))),
+        "n_rt": sum(len(re.findall(r"^## Ataque ", h["redteam"], re.M)) for h in hips),
         "cap": max(caps) if caps else 0,
         "n_nos": 0, "n_rels": 0,
     }
@@ -1552,7 +1562,7 @@ def main() -> int:
     MESES = ["", "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
              "agosto", "setembro", "outubro", "novembro", "dezembro"]
     legivel = f"{int(dia)} de {MESES[int(mes)]} de {ano}"
-    rodape = (RODAPE.replace("__REPO__", repo)
+    rodape = (RODAPE.replace("__CAP__", str(meta["cap"])).replace("__REPO__", repo)
               .replace("__REPO_CURTO__", repo.replace("https://github.com/", ""))
               .replace("__DATA_ISO__", iso).replace("__DATA__", legivel))
     global RODAPE_ATUAL

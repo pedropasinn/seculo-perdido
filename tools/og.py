@@ -97,7 +97,9 @@ def main() -> int:
     refut = sum(1 for p in (RAIZ / "data" / "hipoteses").glob("H-*.md")
                 if not p.name.endswith(".redteam.md")
                 and "status: refutada" in p.read_text(encoding="utf-8"))
-    n_rt = len(list((RAIZ / "data" / "hipoteses").glob("*.redteam.md")))
+    n_rt = sum(linha.startswith("## Ataque ")
+               for p in (RAIZ / "data" / "hipoteses").glob("*.redteam.md")
+               for linha in p.read_text(encoding="utf-8").splitlines())
     valores = [n_ev, n_hip, refut, n_rt]
 
     for i, ((rot, _, cor), val) in enumerate(zip(dados, valores)):
