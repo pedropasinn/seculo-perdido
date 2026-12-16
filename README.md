@@ -23,11 +23,17 @@ podem dar errado**. Cada uma é atacada por um **red team que não vê os argume
 a favor**. E um validador sem IA recusa o commit se uma citação não corresponder
 ao texto citado.
 
-Hoje são **289 átomos**, **17 hipóteses** e **17 relatórios de ataque** — cobrindo
-até o capítulo 1190.
+Hoje são **341 átomos**, **21 hipóteses** e **34 ataques** em 21 dossiês de red team
+— cobrindo até o capítulo 1201. Há 14 hipóteses vivas e 7 refutadas. A rodada de
+14/12/2026 acrescentou 51 átomos dos capítulos 1191 a 1201 e recuperou um
+do capítulo 1085. Veja [o que mudou e quais previsões seguem abertas](RELATORIO-CAPITULOS.md).
 
-> Nenhuma hipótese sobreviveu intacta ao red team. Cinco foram refutadas e estão
+> Nenhuma hipótese sobreviveu intacta ao red team. Sete foram refutadas e estão
 > no cemitério, com o motivo escrito. Isso é o produto, não o defeito.
+
+O capítulo 1200 mudou a leitura de uma pista antiga. A coalizão no mural de
+Elbaf pode representar a Grande Guerra (EV-1200-21). Isso enfraquece H-11,
+que usava a cena como indício de uma partilha futura.
 
 ---
 
@@ -36,10 +42,10 @@ até o capítulo 1190.
 | | |
 |---|---|
 | **[Hipóteses](https://seculo-perdido.vercel.app/)** | as alternativas ranqueadas, cada uma com elos, previsões e o ataque que sofreu |
-| **[Grafo](https://seculo-perdido.vercel.app/grafo)** | 434 nós e 1457 relações tipadas, no espírito do Neo4j — a aresta carrega peso e justificativa |
+| **[Grafo](https://seculo-perdido.vercel.app/grafo)** | 501 nós e 1.867 relações tipadas, no espírito do Neo4j — a aresta carrega peso e justificativa |
 | **[Cronologia](https://seculo-perdido.vercel.app/cronologia)** | a linha do tempo do mundo, com a fonte de cada marco |
 | **[Checagem](https://seculo-perdido.vercel.app/checagem)** | afirmações que todo mundo repete, conferidas uma a uma contra os átomos |
-| **[Evidências](https://seculo-perdido.vercel.app/evidencias)** | os 289 átomos, com busca e as hipóteses que citam cada um |
+| **[Evidências](https://seculo-perdido.vercel.app/evidencias)** | os 341 átomos, com busca e as hipóteses que citam cada um |
 | **[Histórico](https://seculo-perdido.vercel.app/historico)** | o rastro: cada rodada, o que entrou e o que mudou de posição |
 | **[Método](https://seculo-perdido.vercel.app/metodo)** | como funciona, e o que o próprio arquivo não sabe |
 | **[Dados & API](https://seculo-perdido.vercel.app/dados)** | a base inteira em JSON, CSV e Markdown, e o servidor MCP |
@@ -92,13 +98,17 @@ Está publicado, não escondido no código:
 
 - A porcentagem **assume que a resposta certa está entre as listadas**. É a
   premissa mais frágil, e nenhum teste estatístico a alcança.
-- **71% do apoio da hipótese líder** vem de átomos que também alimentam rivais.
-  Contando só evidência exclusiva, ela cai da 1ª para a 6ª posição.
-- Onze átomos apoiam pares de hipóteses **declaradamente concorrentes**.
+- **H-05 lidera com a base completa**. H-04 passa à frente quando se retiram
+  os elos de capítulos posteriores ao 1100.
+- **71,3% do apoio bruto de H-05** vem de átomos também ligados a outra hipótese
+  viva. Pelo saldo de evidência exclusiva entre todas as vivas, H-05 fica em sexto.
+- **12 átomos distintos** apoiam os dois lados de pelo menos uma disputa declarada,
+  num total de 13 combinações de átomo e par de concorrentes.
 - Boa parte da evidência vem do arco em publicação, e leitura recente pesa mais
   do que deveria. Há teto por capítulo e por arco justamente por isso.
-- Os átomos que não pertencem a hipótese nenhuma já fizeram **cinco hipóteses
-  nascerem** — o acúmulo é tratado como sintoma, não como sobra.
+- **81 átomos** seguem sem elo. A nova H-21 testa se o objeto que Lili deixou em
+  Elbaf é a tecnologia que Imu procura (EV-1200-20, EV-1198-01). A instalação
+  na Árvore Adam também é uma candidata (EV-1144-01).
 
 ```bash
 make sensibilidade     # o ranking sobrevive a mexer nos pesos? e sem o arco atual?
@@ -115,21 +125,21 @@ make score      # log-odds das hipóteses
 python3 tools/buscar.py "roger laugh tale"
 ```
 
-O ciclo de um capítulo novo:
+O ciclo do próximo capítulo começa quando houver um resumo publicado.
 
 ```
-make extract CAP=1191   →  extrator lê a fonte e escreve átomos
+make extract CAP=1202   →  extrator lê a fonte e escreve átomos
 make link               →  vinculador conecta aos existentes
 make redteam            →  red team ataca as hipóteses afetadas
 make curate             →  curador atualiza status e priors, e assina
-make check && make web  →  valida e republica
+make check && make web  →  valida e gera o site local
 ```
 
 ## Estrutura
 
 ```
-data/evidencias/         289 átomos EV-<capítulo>-<seq>.md
-data/hipoteses/          17 hipóteses + os relatórios de red team
+data/evidencias/         341 átomos EV-<capítulo>-<seq>.md
+data/hipoteses/          21 hipóteses + os relatórios de red team
 data/cronologia.md       os marcos datados, cada um citando seus átomos
 data/checagem.md         afirmações do resumo popular, com o veredito do arquivo
 agents/                  os prompts dos quatro papéis
@@ -155,4 +165,4 @@ originais, porque as imagens da wiki são material protegido da Shueisha e da To
 e o *fair use* que ampara a wiki não se transfere.
 
 *One Piece* é obra de Eiichiro Oda, publicada pela Shueisha. Este é um projeto de
-fã, sem vínculo com os detentores dos direitos. **Spoilers até o capítulo 1190.**
+fã, sem vínculo com os detentores dos direitos. **Spoilers até o capítulo 1201.**

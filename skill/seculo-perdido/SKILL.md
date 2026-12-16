@@ -43,9 +43,9 @@ ranking e o aviso de exaustividade.
 Tudo está em JSON, CSV e Markdown sob `https://seculo-perdido.vercel.app/dados/`:
 
 ```
-tudo.json          base inteira com metadados e vocabulário  (~600 KB)
-evidencias.json    os átomos                                  (~240 KB)
-hipoteses.json     hipóteses com elos, previsões e red team    (~350 KB)
+tudo.json          base inteira com metadados e vocabulário  (~856 KB)
+evidencias.json    os átomos                                  (~319 KB)
+hipoteses.json     hipóteses com elos, previsões e red team    (~524 KB)
 elos.csv           cada ligação, com peso e justificativa
 seculo-perdido.md  tudo em markdown, bom para ler de uma vez
 meta.json          só os metadados, leve — comece por aqui
@@ -89,8 +89,8 @@ só mostra o que apoia está reproduzindo o vício que o arquivo existe para evi
 
 Só com o repositório clonado, e seguindo `agents/extrator.md`:
 
-1. `python3 tools/coletar.py "Chapter 1191"` — baixa o wikitext preservando as
-   referências de capítulo, que é o que permite datar o átomo
+1. `python3 tools/coletar.py "Chapter 1201"` — baixa o wikitext preservando as
+   referências de capítulo. Use o número desejado e confira se já existe resumo
 2. um átomo = uma afirmação, texto parafraseado, nunca diálogo copiado
 3. `python3 tools/buscar.py "<termo>"` antes de criar, para não duplicar
 4. `make check` — o validador recusa citação que não bate com o átomo citado
@@ -121,7 +121,7 @@ dados publicados. Só precisa de Python 3; o modo local usa PyYAML.
 
 Esta skill funciona sem configuração, mas dá para adaptar:
 
-- **Spoilers.** A base vai até o capítulo 1190. Para limitar, filtre por capítulo
+- **Spoilers.** A base vai até o capítulo 1201. Para limitar, filtre por capítulo
   na busca e diga ao assistente para ignorar átomos acima do seu ponto de leitura.
 - **Só canônico.** Passe `confiabilidade: "canonico"` na busca para descartar
   leitura de painel e tradução disputada.
