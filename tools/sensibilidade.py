@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """O ranking e do dado ou dos pesos que o Curador escolheu?
 
-Dois testes, ambos deterministicos (semente fixa) e sem LLM:
+Tres testes, todos deterministicos (semente fixa) e sem LLM:
 
   perturbar  — sacode todos os pesos e prioris dentro de uma faixa e mede com
                que frequencia cada hipotese continua liderando. Se a lider so
@@ -12,7 +12,12 @@ Dois testes, ambos deterministicos (semente fixa) e sem LLM:
                aponta a mao como 'ponto unico de falha': se apagar um atomo
                derruba a lider, o repositorio inteiro esta apoiado nele.
 
-Uso:  python3 tools/sensibilidade.py [perturbar|remover] [--n 2000] [--delta 0.15]
+  recencia   — corta os capitulos acima de `--corte` e remede. Mostra quanto da
+               lideranca e propriedade do arco em publicacao, que o teto por
+               capitulo sozinho nao freia.
+
+Uso:  python3 tools/sensibilidade.py [perturbar|remover|recencia]
+                                     [--n 2000] [--delta 0.15] [--corte 1100]
 """
 from __future__ import annotations
 

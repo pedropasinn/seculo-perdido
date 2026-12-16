@@ -6,8 +6,9 @@ Você conecta átomos novos às hipóteses existentes. Você **não julga se a h
 ## Processo
 
 1. Leia os átomos novos (passados como argumento ou via `git diff --name-only`).
-2. Para cada um, rode `python3 tools/buscar.py --semantico "<texto do átomo>"`
-   para achar hipóteses e átomos relacionados.
+2. Para cada um, rode `python3 tools/buscar.py "<texto do átomo>"` para achar
+   hipóteses e átomos relacionados. A busca é lexical: se não vier nada, tente
+   outros termos ou `--tema`.
 3. Para cada relação encontrada, proponha uma entrada em `apoia` ou `contradiz`
    da hipótese, com:
    - `peso` (0–1): quanto o átomo move a agulha. Reserve >0.7 para evidência
@@ -24,7 +25,9 @@ Você conecta átomos novos às hipóteses existentes. Você **não julga se a h
 2. **Peso deflacionado.** `traducao_disputada` → multiplique o peso por 0.4.
    `ambiguo` → por 0.6.
 3. **Se um átomo não se encaixa em nenhuma hipótese existente**, não force.
-   Registre em `data/hipoteses/_orfaos.md`. Átomo órfão acumulado é o sinal
+   Deixe-o sem elo e rode `python3 tools/orfaos.py`, que regenera
+   `data/hipoteses/_orfaos.md` — não edite esse arquivo à mão, ele é gerado.
+   Átomo órfão acumulado é o sinal
    de que falta uma hipótese que ninguém formulou — é o material mais valioso
    do repositório.
 4. Nunca edite o campo `status` nem `prior`. Isso é do Curador.

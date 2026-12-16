@@ -71,7 +71,8 @@ favor antes de tentar destruir a hipótese.
 ## Dois tetos, não um
 
 `score.py` limita a força de cada capítulo (`TETO_POR_FONTE`) **e** a de cada arco
-(`TETO_POR_ARCO`). O segundo foi acrescentado em 2026-08-11, depois que
+(`TETO_ARCO_BASE`, escalado pela raiz do número de capítulos distintos do arco).
+O segundo foi acrescentado em 2026-08-11, depois que
 `tools/sensibilidade.py recencia` mostrou a hipótese líder tirando 69% do apoio de
 um arco só: o teto por capítulo não vê quinze capítulos publicados juntos
 empurrando na mesma direção.
@@ -108,7 +109,7 @@ um caso de teste antes de confiar em qualquer teto.
 vias, e por muito tempo só uma estava tratada:
 
 - **correlação de fonte** — átomos do mesmo capítulo ou arco andam juntos. Freada
-  por `TETO_POR_FONTE` e `TETO_POR_ARCO`.
+  por `TETO_POR_FONTE` e `TETO_ARCO_BASE`.
 - **correlação de átomo** — o *mesmo* átomo alimenta hipóteses concorrentes.
   Medida por `tools/independencia.py`, e **é maior que a primeira**.
 
@@ -147,7 +148,7 @@ make extract  CAP=1191   # extrator gera átomos novos
 make link                # vinculador conecta aos existentes
 make redteam             # red team ataca as hipóteses vivas afetadas
 make curate              # curador atualiza status e prioris
-make check && make site  # valida e regenera o site
+make check && make web   # valida e regenera o site em web/
 git commit               # o histórico vira o registro da teoria evoluindo
 ```
 

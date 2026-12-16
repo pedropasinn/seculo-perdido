@@ -5,7 +5,7 @@ score.py trata cada elo como um fator de Bayes independente. A independencia e
 falsa de dois jeitos, e so um deles ja estava tratado:
 
   correlacao de FONTE   atomos do mesmo capitulo ou do mesmo arco se
-                        correlacionam — freada por TETO_POR_FONTE e TETO_POR_ARCO
+                        correlacionam — freada por TETO_POR_FONTE e TETO_ARCO_BASE
   correlacao de ATOMO   o MESMO atomo alimenta varias hipoteses concorrentes.
                         Isso nao era medido, e e maior.
 
