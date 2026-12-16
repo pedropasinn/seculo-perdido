@@ -1,7 +1,7 @@
 # Século Perdido — arquivo completo
 
 Arquivo de evidências sobre o mistério central de One Piece.  
-Capítulo mais recente: 1190 · 289 átomos · 20 hipóteses
+Capítulo mais recente: 1201 · 341 átomos · 21 hipóteses
 
 Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0). One Piece é obra de Eiichiro Oda / Shueisha.
 
@@ -9,7 +9,7 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 
 ## Hipóteses
 
-### H-05 — viva · fatia 23.5%
+### H-05 — viva · fatia 24.3%
 
 **O One Piece é o legado dirigido de Joy Boy: palavras, um pedido e as condições de uma promessa, endereçados a quem chegasse depois dele.**
 
@@ -32,59 +32,18 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-0301-03` (peso 0.3) — Ao lado do texto antigo há uma segunda inscrição, assinada por Gol D. Roger, dizendo que eles estiveram ali, encontraram o texto e seguiram a orientação dele: Roger responde ao que leu deixando por escrito uma mensagem para quem viesse depois, que é a forma de legado dirigido.
 - + `EV-0967-10` (peso 0.35) — O tesouro encontrado na ilha final tinha sido deixado ali por Joy Boy oitocentos anos antes: o que existe na ilha foi deixado por alguém, com oitocentos anos entre quem deixa e quem encontra, que é a forma de um legado endereçado ao futuro.
 - + `EV-0966-08` (peso 0.25) — Foi Oden quem gravou, na escrita antiga, a mensagem que Roger ditou junto ao Poneglyph do sino de ouro de Shandora, registrando que estivera ali: Roger repetiu o gesto de deixar mensagem gravada para quem viesse depois, que é a forma do legado dirigido atribuída a Joy Boy.
-- − `EV-1085-03` (peso 0.35) — O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a rede de pistas que leva ao tesouro é acidente de outra pessoa, não endereçamento de Joy Boy.
+- + `EV-1200-04` (peso 0.3) — Segundo Lili, Joy Boy previa que alguém compartilharia seu sonho num futuro distante, o que lhe daria um destinatário para um pedido mesmo sem conhecer de antemão quem chegaria.
+- − `EV-1085-03` (peso 0.15) — Atribuir a busca dos piratas ao ato de Lili de espalhar os Poneglyphs oferece uma origem para a caçada que dispensa um convite pessoal de Joy Boy, ainda que ele possa ter deixado uma mensagem.
 - − `EV-0576-01` (peso 0.25) — Barba Branca declarou que achar o One Piece desencadeará uma guerra indizível que engolfará o mundo inteiro, efeito difícil de derivar de um recado por mais importante que seja.
 - − `EV-1188-01` (peso 0.15) — Imu diz a Luffy que ele não é Joy Boy porque Joy Boy era muito mais forte, sugerindo que o que importa na sucessão é capacidade de combate e não a leitura de um legado.
 - − `EV-0649-04` (peso 0.3) — Neptune afirma que não conhece os detalhes da promessa e que sabe apenas, por lenda transmitida na família real, que um dia alguém viria cumprir em lugar de Joy Boy o que ele prometeu: se as condições se perderam na própria contraparte, o que ele legou não foi um conjunto de condições transmissíveis.
-- − `EV-0632-01` (peso 0.15) — Vander Decken IX afirma que há muito tempo o povo da Ilha dos Homens-Peixe construiu o navio gigante Noah: o meio material da promessa é obra de terceiros, e não parte do que Joy Boy deixou.
+- − `EV-0632-01` (peso 0.05) — Se o povo da Ilha dos Homens-Peixe construiu Noah como afirma Vander Decken IX, parte da execução da promessa caberia à própria ilha, mas a versão de Lili em EV-1200-16 enfraquece essa objeção.
 - − `EV-0395-10` (peso 0.25) — Clover afirma que o povo do reino antigo, ao saber que seria derrotado, gravou os poneglyphs para que o mundo soubesse o que havia acontecido: o destinatário declarado é o mundo inteiro, e não a pessoa esperada que este enunciado exige.
 - − `EV-0301-06` (peso 0.2) — A tábua de pedra que Robin encontrou no Upper Yard diz que diante do cerne da verdade não há necessidade de palavras e que seus autores são os registradores da história: quem gravou se apresenta como registrador e nega que palavras sejam necessárias, o oposto de um legado feito de palavras e de um pedido.
 - prevê [aberta]: Se verdadeiro, o conteúdo revelado em Laugh Tale terá forma de mensagem dirigida a quem chegar, e Luffy responderá com uma decisão explícita em vez de tomar posse de algo.
 - prevê [aberta]: Se verdadeiro, o texto de Laugh Tale terá vocativo dirigido a quem chega e enunciará uma condição a cumprir, e nenhum poder ou arma será concedido por alcançá-lo — as duas cláusulas juntas, que é o que separa esta hipótese de H-03, H-04 e H-08.
 
-### H-08 — viva · fatia 21.3%
-
-**O One Piece é o gatilho de um evento agendado: chegar lá com a pessoa certa executa a virada que o Harley chama de Terceiro Mundo, independentemente do que esteja escrito ou guardado.**
-
-- + `EV-1190-01` (peso 0.4) — Gaban afirma que a insistência de Imu em matar Luffy prova o que Roger disse sobre terem chegado cedo demais e que Luffy é a pessoa que eles esperavam: a condição que faltava era uma pessoa, não um objeto.
-- + `EV-0968-01` (peso 0.4) — Roger e Oden ouviram os Reis do Mar falarem do nascimento, dali a 25 anos, de alguém que os lideraria junto com a nova Poseidon, o que dá data e destinatário ao cedo demais.
-- + `EV-0968-02` (peso 0.35) — Ao saber que tinham chegado cedo demais, Roger planejou gerar um filho que encontrasse o One Piece depois dele: a resposta dele à restrição foi produzir uma pessoa, o que só faz sentido se a condição pendente for pessoal e datada.
-- + `EV-1138-03` (peso 0.3) — No texto do Terceiro Mundo do Harley o deus do sol dança e ri guiando o mundo ao seu fim, o sol retorna trazendo uma nova manhã e dessa vez eles certamente se encontrarão: a profecia descreve um evento datado, não um objeto.
-- + `EV-1172-01` (peso 0.3) — Jarul afirma que a profecia do Harley sugere que o mundo será dividido em dois e com isso declara Elbaf inimiga do Governo Mundial, transformando a profecia em previsão geopolítica concreta.
-- + `EV-0648-01` (peso 0.25) — Os Reis do Mar levaram Noah até a Sea Forest esperando consertá-la antes que chegue o tempo prometido, mostrando que a obra opera com um calendário combinado e não apenas com uma busca.
-- + `EV-1164-03` (peso 0.2) — Depois que Imu transformou Xebec em demônio em God Valley, Eris comentou que ainda era cedo demais: a mesma expressão aparece fora da boca de Roger, o que a torna condição do mundo e não piada de uma tripulação.
-- + `EV-1138-04` (peso 0.4) — No verso do Terceiro Mundo do Harley o dia esperado é escrito com o termo Dia da Promessa, o mesmo termo que a obra usa para o dia em que Noah cumprirá seu propósito: a ponte entre a profecia e a promessa deixa de ser suposição e passa a ser identidade de vocabulário.
-- + `EV-1190-05` (peso 0.35) — Gaban afirma que Luffy é o homem que sua geração inteira esperava e nomeia Rayleigh, Crocus, Shanks, Oden e Barba Branca: a espera por uma pessoa datada atravessa gerações, o que é o comportamento de um calendário e não de uma busca.
-- + `EV-1174-01` (peso 0.35) — Jarul recita que num dia de nevasca e trovão uma besta colossal cobrirá os céus e, junto com os Tambores da Libertação, o Deus do Sol aparecerá, e a cena cumpre a descrição enquanto ele fala: é a primeira vez na obra que uma predição da tradição de Elbaf se cumpre diante do leitor.
-- + `EV-1138-13` (peso 0.3) — Os dois primeiros Mundos do Harley terminam dizendo que eles não puderam se reencontrar e o Terceiro diz que dessa vez certamente conseguirão: a estrutura é de um evento adiado duas vezes e marcado para a terceira.
-- + `EV-0641-02` (peso 0.3) — Neptune explica que séculos atrás foi feita uma promessa de manter o navio no fundo do mar e esperar, protegendo-o até que aquele dia chegue: é um compromisso datado, com um dia marcado, e não uma busca.
-- + `EV-0649-03` (peso 0.3) — Neptune diz que só quando chegar o tempo prometido o propósito do navio será conhecido, e que até lá a parte da Ilha dos Homens-Peixe na promessa é vigiar Noah e mantê-la em segurança: a obra sela o conteúdo até uma data, que é a forma de um evento agendado.
-- + `EV-0636-01` (peso 0.25) — Ao ver Noah se mover, Neptune entra em pânico e afirma que ninguém pode mover o navio e que até o dia que tem de vir ele não pode ser movido de forma alguma: a regra guardada é cronológica, ancorada num dia que tem de vir.
-- + `EV-0648-02` (peso 0.25) — Os Reis do Mar dizem a Shirahoshi que há muito tempo estavam esperando por ela: a espera atravessa o tempo e tem como objeto uma pessoa determinada, que é a metade desta hipótese que a evidência sustenta.
-- + `EV-0641-01` (peso 0.2) — Fukaboshi diz que a missão de proteger Noah começou séculos atrás e que tudo o que fizeram por ela se perderia se o navio esmagasse a ilha: a custódia é contada como missão contínua e datada, comportamento de quem cumpre um calendário.
-- + `EV-0636-02` (peso 0.2) — Noah é também chamada de Navio da Promessa, e Dia da Promessa é o termo do verso do Harley para o dia esperado: se o epíteto for do texto, o próprio nome do navio reforça a ponte lexical entre profecia e promessa.
-- + `EV-0972-04` (peso 0.35) — Oden afirmou que Wano e o mundo inteiro aguardam a chegada de uma figura ligada a um intervalo de oitocentos anos, e que quando ela aparecer Wano deve recebê-la e trabalhar ao lado dela: é espera datada por uma pessoa, com conduta combinada de antemão para o dia em que ela aparecer.
-- + `EV-0968-06` (peso 0.3) — Ao ser deixado em Wano pela tripulação, Oden declarou que abriria as fronteiras do país antes do dia em que Joy Boy aparecer: ele trata a aparição de Joy Boy como um dia que virá e organiza um preparativo político em função desse dia.
-- + `EV-0967-07` (peso 0.25) — Netuno, que ainda nem era casado, concluiu diante dos Piratas de Roger que sua futura filha seria a Poseidon, apoiado na previsão de Shyarly de que nasceria em breve uma sereia capaz de falar com os Reis do Mar: a obra opera com nascimento previsto e datado, que é a marca de um calendário e não de uma busca.
-- + `EV-0972-06` (peso 0.25) — Na carta deixada a Toki, Oden previu que em vinte anos estouraria uma guerra e que chegaria ao Novo Mundo uma força capaz de derrubar Kaidou: é previsão com prazo declarado que a obra depois cumpriu, o que eleva o valor probatório das predições datadas de que esta hipótese vive.
-- + `EV-0973-03` (peso 0.2) — Seguidores dos Kouzuki e o próprio Orochi entenderam a profecia de Toki como o anúncio de que, dali a vinte anos, nove sombras vingariam Oden, derrubariam Orochi e abririam as fronteiras de Wano: dentro da obra uma profecia com prazo de vinte anos é lida como agenda a cumprir, e não como metáfora.
-- + `EV-1055-01` (peso 0.2) — Abrir as fronteiras de Wano significa literalmente derrubar as muralhas montanhosas e liberar Pluton: o ato prometido para o dia esperado tem consequência física de escala global, que é o tipo de virada que esta hipótese atribui ao evento agendado.
-- − `EV-1190-02` (peso 0.35) — Imu admite que Luffy é quem esperavam e diz que foi tolo por ter confundido várias coincidências com destino, o que é uma negação explícita da leitura de que há um evento agendado.
-- − `EV-0301-01` (peso 0.3) — Diz-se que ao chegar a Laugh Tale levando as passagens dos Poneglyphs o Rio Poneglyph será revelado: a obra condiciona o que acontece lá à leitura prévia, e não à mera presença.
-- − `EV-0818-01` (peso 0.25) — Os quatro Road Poneglyphs lidos em conjunto revelam quatro pontos cujo cruzamento indica a localização de Laugh Tale: chegar lá é resultado de decifrar texto, o que amarra o evento à leitura.
-- − `EV-0966-01` (peso 0.2) — Roger especulou que o Governo Mundial proíbe a pesquisa dos Poneglyphs para que ninguém chegue a Laugh Tale e encontre o que está escondido lá: o verbo é encontrar uma coisa escondida, não disparar um evento.
-- − `EV-1138-05` (peso 0.4) — O mesmo verso do Terceiro Mundo diz ouvir as vozes da lua crescente, e ouvir vozes é a expressão com que Roger descreve ler os Poneglyphs: o próprio texto profético amarra o desfecho à leitura, e não à mera chegada de quem quer que seja.
-- − `EV-0649-04` (peso 0.4) — Neptune diz que um dia alguém viria cumprir em lugar de Joy Boy o que ele prometeu: o que a tradição espera é uma substituição de pessoa, e não a chegada de alguém a um lugar.
-- − `EV-0626-01` (peso 0.3) — Otohime conta que a profecia diz que alguém aparecerá diante da princesa para guiá-la e ensiná-la a usar o poder: o gatilho profético da obra é alguém aparecer diante de outra pessoa, não alguém alcançar uma ilha.
-- − `EV-0649-05` (peso 0.3) — Neptune responde que Joy Boy não tinha o poder de controlar Reis do Mar e que essa habilidade pertencia à princesa sereia daquela época: o que faltava era a co-presença de quem detém cada poder, e não a chegada de alguém a um lugar.
-- − `EV-0648-04` (peso 0.25) — Os Reis do Mar explicam que a cada várias centenas de anos a rainha deles nasce em forma de sereia, por um motivo que eles próprios desconhecem: a recorrência é apresentada como fato inexplicado, e não como agendamento combinado por alguém.
-- − `EV-0621-01` (peso 0.15) — Otohime declara em praça pública que o Reino Ryugu vai para a superfície e recolhe assinaturas para levar a intenção de migrar ao Levely: a via que a obra mostra para a ilha alcançar seu fim é campanha política, e não a espera de um dia agendado.
-- − `EV-0301-03` (peso 0.25) — A inscrição assinada por Gol D. Roger diz que eles estiveram ali, encontraram o texto e seguiram a orientação dele: o avanço até o fim da rota se dá por achar e seguir texto, e não por chegar a um lugar com a pessoa certa.
-- − `EV-1055-06` (peso 0.2) — Com a leitura do Road Poneglyph de Wano, os Chapéus de Palha passam a conhecer três dos quatro necessários para chegar a Laugh Tale: chegar depende de acumular leituras de Poneglyph, o que amarra o desfecho à decifração e não à mera presença de quem quer que seja.
-- prevê [aberta]: Se verdadeiro, um evento global visível fora de Laugh Tale ocorrerá no mesmo capítulo da chegada, e não como consequência posterior de uma decisão tomada lá dentro.
-- prevê [aberta]: Se verdadeiro, a obra usará o termo Dia da Promessa numa cena que trate do One Piece ou de Laugh Tale, ligando explicitamente a profecia ao tesouro.
-
-### H-04 — viva · fatia 21.1%
+### H-04 — viva · fatia 22.4%
 
 **O One Piece é o registro completo do Século Perdido, cuja divulgação destrói a legitimidade do Governo Mundial.**
 
@@ -128,13 +87,14 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-0967-12` (peso 0.3) — O nome Laugh Tale foi dado pelo próprio Roger, em referência ao que a paráfrase em inglês chama de uma história de rir: o nome da ilha aponta para um relato, e relato é a forma do registro que esta hipótese põe no fim da rota.
 - + `EV-0966-07` (peso 0.2) — Roger localizou o Poneglyph de Skypiea ouvindo as vozes que vinham de dentro dele: fixa em cena que ouvir vozes é o modo de acesso ao conteúdo de um Poneglyph, que é a ponte lexical de que o apoio profético desta hipótese depende.
 - + `EV-0967-09` (peso 0.2) — Na ilha final Oden aprendeu que Wano já estivera conectada ao resto do mundo: o que se aprende na ilha final é história apagada, e a desconexão de um país inteiro é o tipo de fato que o registro do Século Perdido restituiria.
+- + `EV-1200-18` (peso 0.2) — Ao atribuir a derrota da Galleila à decisão da Aliança de tomar as crianças de Elbaf como reféns, Lili registra uma ação que poderia comprometer a legitimidade dos vencedores se divulgada.
 - − `EV-1117-01` (peso 0.35) — Os Cinco Anciãos interromperam parte da transmissão global de Vegapunk a qualquer custo, mostrando que o Governo consegue conter divulgação de informação e não seria destruído automaticamente por ela.
 - − `EV-0967-11` (peso 0.35) — A gargalhada coletiva da tripulação de Roger ao encontrar o tesouro em Laugh Tale é difícil de explicar como reação à leitura de um registro histórico.
 - − `EV-1121-01` (peso 0.3) — Vegapunk fala em reivindicar o One Piece e diz que quem o encontrar pode não ser aquele que Joy Boy esperava; um registro histórico se divulga, não se reivindica, e não tem destinatário preferido.
 - − `EV-1114-01` (peso 0.25) — Vegapunk já revelou ao mundo que Joy Boy veio do Reino Antigo, foi o primeiro pirata e portava a fruta Nika, e o Governo continuou de pé: parte substancial do registro já foi divulgada sem colapso.
 - − `EV-1181-01` (peso 0.2) — Imu descreve seu poder Omen como algo que reside em todas as coisas e cujos fundamentos são Corrupção, Pacto e inveja, formando a Dominação: a autoridade dele é apresentada como poder concreto, não como narrativa histórica que a verdade dissolveria.
 - − `EV-0967-03` (peso 0.35) — Em Laugh Tale Roger se dirige a Joy Boy e nomeia duas coisas na mesma fala, o tesouro inacreditável que ele deixou e o inacreditável laugh tale: se a fala coordena dois itens, o registro e o tesouro são coisas distintas e esta hipótese confunde uma com a outra.
-- − `EV-1138-14` (peso 0.3) — Ripley considera o mural um sonho de criança, e o mural registra o Século Perdido numa árvore pública de Elbaf há novecentos anos sem que o Governo o tenha apagado: existe registro pictórico independente dos Poneglyphs circulando livremente, e ele não derrubou ninguém.
+- − `EV-1138-14` (peso 0.1) — Ripley considera o mural um sonho de criança por mostrar várias raças trabalhando juntas, sinal de que mesmo um registro acessível pode perder força política se o público o tomar por fantasia.
 - − `EV-1066-03` (peso 0.45) — Vegapunk chegou à verdadeira história pelos livros de Ohara salvos em Elbaf, sem Robin e sem Laugh Tale: se o registro pode ser lido por outra via, ele não é o que espera no fim da rota.
 - − `EV-0396-01` (peso 0.25) — Olvia diz que Ohara queria ouvir as vozes do passado e transmiti-las, e não revelar a história ao mundo: os próprios arqueólogos não tratavam o registro como arma política.
 - − `EV-0628-01` (peso 0.25) — Robin observa que o poneglyph da Sea Forest é diferente de todos os que já lera: em vez de registro histórico tem forma de carta de desculpas e menciona alguém chamado Joy Boy, ou seja, nem toda a rede de poneglyphs é arquivo da história.
@@ -152,37 +112,60 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - − `EV-0421-01` (peso 0.2) — Uma vez anunciados os alvos, o Buster Call não pode ser revogado, mas o almirante que o lidera pode poupar um ponto específico mediante acordo prévio com a frota: o procedimento é instrumento padrão com exceção negociável, e não medida excepcional reservada a quem ameaça a legitimidade.
 - − `EV-0968-08` (peso 0.2) — Os diários de Oden contradizem o que o capítulo mostra: ele escreveu que nenhuma lágrima foi derramada na despedida de Roger enquanto os painéis mostram a tripulação em prantos: o registro escrito de Oden é fonte demonstradamente infiel, e é dele que vem o inventário do que foi descoberto na ilha final.
 - − `EV-0821-02` (peso 0.2) — Zunesha possui a Voz de Todas as Coisas e só consegue falar telepaticamente com quem tem a mesma habilidade: ouvir vozes ganha aqui um referente que não tem nada de leitura, o que enfraquece a ponte entre o verso profético e a leitura de um registro.
+- − `EV-1201-05` (peso 0.15) — Segundo Gunko, o Governo Mundial usou a história antiga para incutir culpa em Harald e escravizá-lo, exemplo de como o regime pode usar uma versão do passado para reforçar a própria autoridade.
 - prevê [aberta]: Se verdadeiro, a revelação de Laugh Tale não avançará sem a tradução de Robin: ela será indispensável, e não apenas presente na cena.
 - prevê [aberta]: Se verdadeiro, o conteúdo revelado nomeará o Reino Antigo ou o crime fundador dos Vinte Reinos de forma auto-incriminatória, e não apenas descreverá a guerra.
+- prevê [aberta]: Até o fim da obra, pelo menos um reino membro retirará publicamente o apoio ao Governo Mundial e apontará como motivo uma revelação do registro encontrado em Laugh Tale.
 
-### H-11 — viva · fatia 12.6%
+### H-08 — viva · fatia 22.1%
 
-**O One Piece é um objeto físico comum e sem poder próprio, e seu valor está no ato de partilhá-lo: quem o encontra reúne o mundo ao distribuí-lo, não ao possuí-lo.**
+**O One Piece é o gatilho de um evento agendado: chegar lá com a pessoa certa executa a virada que o Harley chama de Terceiro Mundo, independentemente do que esteja escrito ou guardado.**
 
-- + `EV-0968-03` (peso 0.4) — Ao completar o feito Roger dá uma grande festa com a tripulação, trocando bebidas com todos: a reação registrada de quem chegou ao fim da rota foi partilhar, não guardar.
-- + `EV-1000-01` (peso 0.4) — O título do capítulo 1000 é o sake que preparei enquanto esperava por você, Luffy Chapéu de Palha: a obra nomeia um objeto comum preparado e guardado para ser oferecido a alguém que chegaria.
-- + `EV-0585-01` (peso 0.35) — Diante de Ace e Sabo, Luffy declara o objetivo que está no fim do seu sonho, o quadro corta antes da fala e os três trocam taças de sake: o gesto que a obra mostra no lugar da fala é a partilha.
-- + `EV-0967-04` (peso 0.3) — A canção Binks' Sake toca ao longo de todo o capítulo em que a tripulação de Roger chega a Laugh Tale, ligando o achado a uma canção de bebida partilhada.
-- + `EV-1121-01` (peso 0.25) — Vegapunk afirma que o destino do mundo será decidido por quem reivindicar o One Piece e que quem o encontrar pode não ser aquele que Joy Boy esperava: é o uso que se faz da coisa, e não a coisa, que decide.
-- + `EV-1138-03` (peso 0.3) — No texto do Terceiro Mundo do Harley o deus do sol dança e ri, o sol retorna trazendo uma nova manhã e diz-se que dessa vez eles certamente se encontrarão: o desfecho profetizado é um encontro, que é o que uma partilha produz.
-- + `EV-1138-11` (peso 0.35) — No painel do Terceiro Mundo a figura demoníaca segura o Sol enquanto todos os demais tentam libertá-lo: o objetivo desenhado da coalizão não é tomar posse de nada, é devolver ao mundo algo que estava retido.
-- + `EV-1138-14` (peso 0.35) — Ripley considera o mural um sonho de criança precisamente porque ele mostra várias raças diferentes trabalhando juntas, algo de que os gigantes não têm registro: a reunião entre povos é tratada dentro da obra como o que há de mais improvável.
-- + `EV-1138-09` (peso 0.25) — Todas as figuras do painel do Primeiro Mundo são humanas, sem nenhuma outra raça, ao contrário do Terceiro Mundo: o próprio mural narra a passagem da segregação para a reunião.
-- + `EV-0626-02` (peso 0.2) — Otohime diz que o mesmo poder da princesa sereia, se usado com intenção sinistra, pode causar grande destruição: é o uso e a intenção de quem tem a coisa que decidem o efeito, e não a coisa.
-- − `EV-0972-02` (peso 0.35) — Os Piratas de Roger leram a mensagem e decidiram deixar tudo como estava por terem chegado cedo demais: se bastasse partilhar o objeto, nada impedia que o levassem e o partilhassem 25 anos depois.
-- − `EV-0576-01` (peso 0.25) — Barba Branca declarou que achar o One Piece desencadeará uma guerra indizível que engolfará o mundo inteiro, efeito difícil de derivar da distribuição de um objeto comum.
-- − `EV-0966-01` (peso 0.2) — Roger especulou que o Governo Mundial proíbe a pesquisa dos Poneglyphs para que ninguém chegue a Laugh Tale e encontre o que está escondido lá: não se sustenta uma política de estado de 800 anos contra um objeto sem poder.
-- − `EV-0967-08` (peso 0.3) — Oden registrou por escrito que, na ilha final, a tripulação descobriu as verdades sobre o Século Perdido, sobre o significado do D. e sobre as armas ancestrais: o que a ilha final entrega são verdades descobertas, e verdade não se reparte nem se consome como um objeto físico comum.
-- − `EV-0968-04` (peso 0.3) — Foi o mundo, e não Roger, que deu o nome de One Piece ao conjunto de tudo o que ele obteve na viagem final: o nome cobre o conjunto de tudo o que foi obtido, e não um objeto único que se pudesse repartir.
-- prevê [aberta]: Se verdadeiro, o One Piece será mostrado sendo distribuído ou consumido, e não guardado, exibido nem instalado em algum lugar.
-- prevê [aberta]: Se verdadeiro, o One Piece mudará de mãos ou será repartido entre pessoas de mais de uma raça ou facção no mesmo arco em que for encontrado, sem que nenhuma leitura de Poneglyph seja necessária para isso.
+- + `EV-1190-01` (peso 0.4) — Gaban afirma que a insistência de Imu em matar Luffy prova o que Roger disse sobre terem chegado cedo demais e que Luffy é a pessoa que eles esperavam: a condição que faltava era uma pessoa, não um objeto.
+- + `EV-0968-01` (peso 0.4) — Roger e Oden ouviram os Reis do Mar falarem do nascimento, dali a 25 anos, de alguém que os lideraria junto com a nova Poseidon, o que dá data e destinatário ao cedo demais.
+- + `EV-0968-02` (peso 0.35) — Ao saber que tinham chegado cedo demais, Roger planejou gerar um filho que encontrasse o One Piece depois dele: a resposta dele à restrição foi produzir uma pessoa, o que só faz sentido se a condição pendente for pessoal e datada.
+- + `EV-1138-03` (peso 0.3) — No texto do Terceiro Mundo do Harley o deus do sol dança e ri guiando o mundo ao seu fim, o sol retorna trazendo uma nova manhã e dessa vez eles certamente se encontrarão: a profecia descreve um evento datado, não um objeto.
+- + `EV-1172-01` (peso 0.3) — Jarul afirma que a profecia do Harley sugere que o mundo será dividido em dois e com isso declara Elbaf inimiga do Governo Mundial, transformando a profecia em previsão geopolítica concreta.
+- + `EV-0648-01` (peso 0.25) — Os Reis do Mar levaram Noah até a Sea Forest esperando consertá-la antes que chegue o tempo prometido, mostrando que a obra opera com um calendário combinado e não apenas com uma busca.
+- + `EV-1164-03` (peso 0.2) — Depois que Imu transformou Xebec em demônio em God Valley, Eris comentou que ainda era cedo demais: a mesma expressão aparece fora da boca de Roger, o que a torna condição do mundo e não piada de uma tripulação.
+- + `EV-1138-04` (peso 0.4) — No verso do Terceiro Mundo do Harley o dia esperado é escrito com o termo Dia da Promessa, o mesmo termo que a obra usa para o dia em que Noah cumprirá seu propósito: a ponte entre a profecia e a promessa deixa de ser suposição e passa a ser identidade de vocabulário.
+- + `EV-1190-05` (peso 0.35) — Gaban afirma que Luffy é o homem que sua geração inteira esperava e nomeia Rayleigh, Crocus, Shanks, Oden e Barba Branca: a espera por uma pessoa datada atravessa gerações, o que é o comportamento de um calendário e não de uma busca.
+- + `EV-1174-01` (peso 0.35) — Jarul recita que num dia de nevasca e trovão uma besta colossal cobrirá os céus e, junto com os Tambores da Libertação, o Deus do Sol aparecerá, e a cena cumpre a descrição enquanto ele fala: é a primeira vez na obra que uma predição da tradição de Elbaf se cumpre diante do leitor.
+- + `EV-1138-13` (peso 0.3) — Os dois primeiros Mundos do Harley terminam dizendo que eles não puderam se reencontrar e o Terceiro diz que dessa vez certamente conseguirão: a estrutura é de um evento adiado duas vezes e marcado para a terceira.
+- + `EV-0641-02` (peso 0.3) — Neptune explica que séculos atrás foi feita uma promessa de manter o navio no fundo do mar e esperar, protegendo-o até que aquele dia chegue: é um compromisso datado, com um dia marcado, e não uma busca.
+- + `EV-0649-03` (peso 0.3) — Neptune diz que só quando chegar o tempo prometido o propósito do navio será conhecido, e que até lá a parte da Ilha dos Homens-Peixe na promessa é vigiar Noah e mantê-la em segurança: a obra sela o conteúdo até uma data, que é a forma de um evento agendado.
+- + `EV-0636-01` (peso 0.25) — Ao ver Noah se mover, Neptune entra em pânico e afirma que ninguém pode mover o navio e que até o dia que tem de vir ele não pode ser movido de forma alguma: a regra guardada é cronológica, ancorada num dia que tem de vir.
+- + `EV-0648-02` (peso 0.25) — Os Reis do Mar dizem a Shirahoshi que há muito tempo estavam esperando por ela: a espera atravessa o tempo e tem como objeto uma pessoa determinada, que é a metade desta hipótese que a evidência sustenta.
+- + `EV-0641-01` (peso 0.2) — Fukaboshi diz que a missão de proteger Noah começou séculos atrás e que tudo o que fizeram por ela se perderia se o navio esmagasse a ilha: a custódia é contada como missão contínua e datada, comportamento de quem cumpre um calendário.
+- + `EV-0636-02` (peso 0.2) — Noah é também chamada de Navio da Promessa, e Dia da Promessa é o termo do verso do Harley para o dia esperado: se o epíteto for do texto, o próprio nome do navio reforça a ponte lexical entre profecia e promessa.
+- + `EV-0972-04` (peso 0.35) — Oden afirmou que Wano e o mundo inteiro aguardam a chegada de uma figura ligada a um intervalo de oitocentos anos, e que quando ela aparecer Wano deve recebê-la e trabalhar ao lado dela: é espera datada por uma pessoa, com conduta combinada de antemão para o dia em que ela aparecer.
+- + `EV-0968-06` (peso 0.3) — Ao ser deixado em Wano pela tripulação, Oden declarou que abriria as fronteiras do país antes do dia em que Joy Boy aparecer: ele trata a aparição de Joy Boy como um dia que virá e organiza um preparativo político em função desse dia.
+- + `EV-0967-07` (peso 0.25) — Netuno, que ainda nem era casado, concluiu diante dos Piratas de Roger que sua futura filha seria a Poseidon, apoiado na previsão de Shyarly de que nasceria em breve uma sereia capaz de falar com os Reis do Mar: a obra opera com nascimento previsto e datado, que é a marca de um calendário e não de uma busca.
+- + `EV-0972-06` (peso 0.25) — Na carta deixada a Toki, Oden previu que em vinte anos estouraria uma guerra e que chegaria ao Novo Mundo uma força capaz de derrubar Kaidou: é previsão com prazo declarado que a obra depois cumpriu, o que eleva o valor probatório das predições datadas de que esta hipótese vive.
+- + `EV-0973-03` (peso 0.2) — Seguidores dos Kouzuki e o próprio Orochi entenderam a profecia de Toki como o anúncio de que, dali a vinte anos, nove sombras vingariam Oden, derrubariam Orochi e abririam as fronteiras de Wano: dentro da obra uma profecia com prazo de vinte anos é lida como agenda a cumprir, e não como metáfora.
+- + `EV-1055-01` (peso 0.2) — Abrir as fronteiras de Wano significa literalmente derrubar as muralhas montanhosas e liberar Pluton: o ato prometido para o dia esperado tem consequência física de escala global, que é o tipo de virada que esta hipótese atribui ao evento agendado.
+- + `EV-1200-04` (peso 0.15) — A previsão de Joy Boy de que surgiria alguém que compartilhasse seu sonho num futuro distante reforça a espera pela pessoa certa, embora Lili não indique data nem associe a chegada a um evento automático.
+- − `EV-1190-02` (peso 0.35) — Imu admite que Luffy é quem esperavam e diz que foi tolo por ter confundido várias coincidências com destino, o que é uma negação explícita da leitura de que há um evento agendado.
+- − `EV-0301-01` (peso 0.3) — Diz-se que ao chegar a Laugh Tale levando as passagens dos Poneglyphs o Rio Poneglyph será revelado: a obra condiciona o que acontece lá à leitura prévia, e não à mera presença.
+- − `EV-0818-01` (peso 0.25) — Os quatro Road Poneglyphs lidos em conjunto revelam quatro pontos cujo cruzamento indica a localização de Laugh Tale: chegar lá é resultado de decifrar texto, o que amarra o evento à leitura.
+- − `EV-0966-01` (peso 0.2) — Roger especulou que o Governo Mundial proíbe a pesquisa dos Poneglyphs para que ninguém chegue a Laugh Tale e encontre o que está escondido lá: o verbo é encontrar uma coisa escondida, não disparar um evento.
+- − `EV-1138-05` (peso 0.4) — O mesmo verso do Terceiro Mundo diz ouvir as vozes da lua crescente, e ouvir vozes é a expressão com que Roger descreve ler os Poneglyphs: o próprio texto profético amarra o desfecho à leitura, e não à mera chegada de quem quer que seja.
+- − `EV-0649-04` (peso 0.4) — Neptune diz que um dia alguém viria cumprir em lugar de Joy Boy o que ele prometeu: o que a tradição espera é uma substituição de pessoa, e não a chegada de alguém a um lugar.
+- − `EV-0626-01` (peso 0.3) — Otohime conta que a profecia diz que alguém aparecerá diante da princesa para guiá-la e ensiná-la a usar o poder: o gatilho profético da obra é alguém aparecer diante de outra pessoa, não alguém alcançar uma ilha.
+- − `EV-0649-05` (peso 0.3) — Neptune responde que Joy Boy não tinha o poder de controlar Reis do Mar e que essa habilidade pertencia à princesa sereia daquela época: o que faltava era a co-presença de quem detém cada poder, e não a chegada de alguém a um lugar.
+- − `EV-0648-04` (peso 0.25) — Os Reis do Mar explicam que a cada várias centenas de anos a rainha deles nasce em forma de sereia, por um motivo que eles próprios desconhecem: a recorrência é apresentada como fato inexplicado, e não como agendamento combinado por alguém.
+- − `EV-0621-01` (peso 0.15) — Otohime declara em praça pública que o Reino Ryugu vai para a superfície e recolhe assinaturas para levar a intenção de migrar ao Levely: a via que a obra mostra para a ilha alcançar seu fim é campanha política, e não a espera de um dia agendado.
+- − `EV-0301-03` (peso 0.25) — A inscrição assinada por Gol D. Roger diz que eles estiveram ali, encontraram o texto e seguiram a orientação dele: o avanço até o fim da rota se dá por achar e seguir texto, e não por chegar a um lugar com a pessoa certa.
+- − `EV-1055-06` (peso 0.2) — Com a leitura do Road Poneglyph de Wano, os Chapéus de Palha passam a conhecer três dos quatro necessários para chegar a Laugh Tale: chegar depende de acumular leituras de Poneglyph, o que amarra o desfecho à decifração e não à mera presença de quem quer que seja.
+- prevê [aberta]: Se verdadeiro, um evento global visível fora de Laugh Tale ocorrerá no mesmo capítulo da chegada, e não como consequência posterior de uma decisão tomada lá dentro.
+- prevê [aberta]: Se verdadeiro, a obra usará o termo Dia da Promessa numa cena que trate do One Piece ou de Laugh Tale, ligando explicitamente a profecia ao tesouro.
 
-### H-02 — viva · fatia 12.5%
+### H-02 — viva · fatia 12.7%
 
 **O One Piece não é um objeto com poder próprio: seu valor é relacional e histórico, e o efeito no mundo vem do que a existência do anúncio provocou, não do conteúdo.**
 
 - + `EV-0506-01` (peso 0.45) — Roger usou suas palavras finais na execução pública para declarar que o One Piece pertence a quem conseguir encontrá-lo, e assim sozinho deu início à Grande Era dos Piratas: o anúncio, e não o conteúdo, é o que moveu o mundo.
-- + `EV-1085-03` (peso 0.35) — O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro, ou seja, a caçada nasce de um acidente histórico e não de uma propriedade do tesouro.
+- + `EV-1085-03` (peso 0.35) — A dispersão dos Poneglyphs por Lili teria influenciado piratas a persegui-los em busca de tesouro, um efeito da circulação das pistas que independe de conhecer o conteúdo do achado.
 - + `EV-0972-02` (peso 0.3) — Os Piratas de Roger aprenderam a verdadeira história e decidiram deixar tudo como estava, o que é coerente com um achado cujo valor não se transporta nem se gasta.
 - + `EV-0576-02` (peso 0.25) — Barba Branca recusou de Roger a informação de como chegar a Laugh Tale porque seu sonho era ter uma família, o que só faz sentido se o tesouro for algo que se pode dispensar sem perda prática.
 - + `EV-0972-01` (peso 0.25) — Ao aprender a verdadeira história Roger riu e declarou que gostaria de ter vivido na mesma época que Joy Boy: a reação é de identificação com uma pessoa, não de aquisição de um bem.
@@ -199,7 +182,7 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - prevê [aberta]: Se verdadeiro, alcançar Laugh Tale não concederá a ninguém poder, arma ou capacidade nova, e o Governo Mundial não cairá como consequência direta do achado.
 - prevê [aberta]: Se verdadeiro, o que houver em Laugh Tale não conterá instrução, pedido nem condição dirigida a quem chegar — cláusula que separa esta hipótese de H-05.
 
-### H-03 — viva · fatia 8.9%
+### H-03 — viva · fatia 11.0%
 
 **O One Piece é um artefato funcional do Reino Antigo, cuja ativação depende de condições que não existiam na época de Roger.**
 
@@ -210,19 +193,44 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-1138-06` (peso 0.3) — No Primeiro Mundo do Harley a chama que havia dentro da terra é escrita com o mesmo kanji usado para a Mother Flame, e o sol proibido tocado por ganância é lido como essa mesma chama: o eixo tecnológico volta ao texto profético, ligando energia antiga e catástrofe.
 - + `EV-0648-03` (peso 0.25) — Os Reis do Mar afirmam que Noah foi feita para ser puxada por eles e que isso lhes foi dito há muito tempo: é um artefato antigo cuja operação depende de uma condição externa combinada de antemão, precedente do mecanismo que esta hipótese atribui ao One Piece.
 - + `EV-0648-05` (peso 0.2) — Os Reis do Mar concluem que Noah pode ser consertada, mas que eles mesmos não conseguem fazê-lo e dependem da ajuda de outros: o artefato antigo está funcional apenas em potencial e aguarda uma condição que hoje não existe.
-- + `EV-0649-08` (peso 0.15) — Se os termos que a wiki descreve valerem, os habitantes da ilha construíram Noah para que o poder de Poseidon a erguesse até a superfície: seria um artefato com função definida que só opera quando existe a condição que lhe falta. Peso baixo porque o acordo pode ser interpolação.
+- + `EV-0649-08` (peso 0.15) — Se a promessa envolvia o poder de Poseidon para erguer Noah até a superfície, como interpreta a Wiki, a arca exemplifica uma construção que depende de uma capacidade externa para cumprir sua função.
 - + `EV-0621-04` (peso 0.15) — A crença que a wiki atribui a Otohime e a Neptune é de que o propósito de Noah era a migração em massa dos habitantes da ilha para a superfície: o navio seria um artefato construído para uma função definida e nunca executada.
 - + `EV-0395-04` (peso 0.25) — O poneglyph de Ohara ficou intacto depois que uma bomba foi detonada ao seu redor dentro da Árvore do Conhecimento: é demonstração em cena de material do Reino Antigo que a tecnologia atual não destrói nem replica.
 - + `EV-0967-05` (peso 0.2) — Rayleigh garantiu a Netuno que a tripulação de Roger não estava atrás da arma ancestral, e sim do tesouro de quem criou a arma: o tesouro é atribuído aos construtores da arma, isto é, à mesma engenharia antiga de que esta hipótese depende.
+- + `EV-1200-16` (peso 0.15) — Segundo Lili, os construtores navais gigantes da Galleila construíram Noah e, pelo relato em EV-1200-17, ajudaram a concluir Pluton, o que dá algum respaldo à ideia de uma técnica comum aos grandes artefatos da época.
 - − `EV-1190-03` (peso 0.4) — Gaban diz conhecer as palavras de Joy Boy e não ter intenção de segui-las: o que a tripulação trouxe de Laugh Tale é descrito como palavras, não como máquina.
 - − `EV-1190-01` (peso 0.35) — Gaban afirma que a insistência de Imu em matar Luffy prova o que Roger disse sobre terem chegado cedo demais e que Luffy é a pessoa esperada: a condição que faltava é uma pessoa, o que dispensa o mecanismo desta hipótese.
 - − `EV-1116-02` (peso 0.25) — A Mother Flame, chama que Vegapunk criou para ser um sol próprio e fonte de energia ilimitada, está incompleta e é criação moderna — não é a energia antiga que esta hipótese precisava emprestar.
 - − `EV-0967-11` (peso 0.2) — A gargalhada da tripulação de Roger ao encontrar o tesouro em Laugh Tale não é a reação esperada diante de um dispositivo técnico.
-- − `EV-0632-01` (peso 0.15) — Vander Decken IX afirma que há muito tempo o povo da Ilha dos Homens-Peixe construiu o navio gigante Noah: o maior artefato antigo deste arco é obra dos próprios habitantes, e não do Reino Antigo de cuja tecnologia esta hipótese depende.
+- − `EV-0632-01` (peso 0.05) — A atribuição da construção de Noah ao povo da Ilha dos Homens-Peixe por Vander Decken IX enfraqueceria a origem comum dos artefatos, mas Lili atribui a obra à Galleila em EV-1200-16.
 - − `EV-0395-05` (peso 0.2) — Clover afirma que a mensagem foi gravada em pedra porque, se tivesse sido escrita em papel, teria se perdido: o único artefato antigo que Ohara possuía é descrito como suporte de mensagem, e não como dispositivo que executa alguma função.
 - − `EV-0967-08` (peso 0.25) — Oden registrou por escrito que, na ilha final, a tripulação descobriu as verdades sobre o Século Perdido, sobre o significado do D. e sobre as armas ancestrais: o que a ilha entrega são verdades descobertas, e não um dispositivo que se opere.
 - prevê [aberta]: Se verdadeiro, algo em Laugh Tale mudará de estado pela presença ou pela ação de quem chega, sem depender de leitura, e essa mudança será mostrada no mesmo arco da chegada.
 - prevê [aberta]: Se verdadeiro, Laugh Tale conterá estrutura construída e operável, e não apenas registros escritos.
+- prevê [aberta]: No arco da próxima chegada a Laugh Tale, o próprio One Piece funcionará sem leitura e a obra identificará a condição de ativação que faltava a Roger. Abertura de acesso à sala do tesouro não conta.
+
+### H-11 — viva · fatia 7.5%
+
+**O One Piece é um objeto físico comum e sem poder próprio, e seu valor está no ato de partilhá-lo: quem o encontra reúne o mundo ao distribuí-lo, não ao possuí-lo.**
+
+- + `EV-0968-03` (peso 0.4) — Ao completar o feito Roger dá uma grande festa com a tripulação, trocando bebidas com todos: a reação registrada de quem chegou ao fim da rota foi partilhar, não guardar.
+- + `EV-1000-01` (peso 0.4) — O título do capítulo 1000 é o sake que preparei enquanto esperava por você, Luffy Chapéu de Palha: a obra nomeia um objeto comum preparado e guardado para ser oferecido a alguém que chegaria.
+- + `EV-0585-01` (peso 0.35) — Diante de Ace e Sabo, Luffy declara o objetivo que está no fim do seu sonho, o quadro corta antes da fala e os três trocam taças de sake: o gesto que a obra mostra no lugar da fala é a partilha.
+- + `EV-0967-04` (peso 0.3) — A canção Binks' Sake toca ao longo de todo o capítulo em que a tripulação de Roger chega a Laugh Tale, ligando o achado a uma canção de bebida partilhada.
+- + `EV-1121-01` (peso 0.25) — Vegapunk afirma que o destino do mundo será decidido por quem reivindicar o One Piece e que quem o encontrar pode não ser aquele que Joy Boy esperava: é o uso que se faz da coisa, e não a coisa, que decide.
+- + `EV-1138-03` (peso 0.3) — No texto do Terceiro Mundo do Harley o deus do sol dança e ri, o sol retorna trazendo uma nova manhã e diz-se que dessa vez eles certamente se encontrarão: o desfecho profetizado é um encontro, que é o que uma partilha produz.
+- + `EV-1138-11` (peso 0.1) — A tentativa coletiva de libertar o Sol que a figura demoníaca segura sugere o motivo de devolver algo a todos, mas a associação do painel ao Terceiro Mundo depende da leitura do Library of Ohara.
+- + `EV-1138-14` (peso 0.1) — Ripley se surpreende com várias raças trabalhando juntas no mural, o que dá destaque à reunião de povos, embora a aliança descrita em EV-1200-10 já ofereça um precedente histórico.
+- + `EV-1138-09` (peso 0.1) — O contraste entre figuras apenas humanas e várias raças sugere uma reunião de povos se valer a sequência que o Library of Ohara atribui aos painéis do Primeiro e do Terceiro Mundo.
+- + `EV-0626-02` (peso 0.2) — Otohime diz que o mesmo poder da princesa sereia, se usado com intenção sinistra, pode causar grande destruição: é o uso e a intenção de quem tem a coisa que decidem o efeito, e não a coisa.
+- − `EV-0972-02` (peso 0.35) — Os Piratas de Roger leram a mensagem e decidiram deixar tudo como estava por terem chegado cedo demais: se bastasse partilhar o objeto, nada impedia que o levassem e o partilhassem 25 anos depois.
+- − `EV-0576-01` (peso 0.25) — Barba Branca declarou que achar o One Piece desencadeará uma guerra indizível que engolfará o mundo inteiro, efeito difícil de derivar da distribuição de um objeto comum.
+- − `EV-0966-01` (peso 0.2) — Roger especulou que o Governo Mundial proíbe a pesquisa dos Poneglyphs para que ninguém chegue a Laugh Tale e encontre o que está escondido lá: não se sustenta uma política de estado de 800 anos contra um objeto sem poder.
+- − `EV-0967-08` (peso 0.3) — Oden registrou por escrito que, na ilha final, a tripulação descobriu as verdades sobre o Século Perdido, sobre o significado do D. e sobre as armas ancestrais: o que a ilha final entrega são verdades descobertas, e verdade não se reparte nem se consome como um objeto físico comum.
+- − `EV-0968-04` (peso 0.3) — Foi o mundo, e não Roger, que deu o nome de One Piece ao conjunto de tudo o que ele obteve na viagem final: o nome cobre o conjunto de tudo o que foi obtido, e não um objeto único que se pudesse repartir.
+- − `EV-1200-21` (peso 0.15) — Se o lado esquerdo do mural de Elbaf retrata a Grande Guerra, como sugere a leitura da carta de Lili, a coalizão pode registrar uma batalha passada e perde força como previsão de uma partilha futura.
+- prevê [aberta]: Se verdadeiro, o One Piece será mostrado sendo distribuído ou consumido, e não guardado, exibido nem instalado em algum lugar.
+- prevê [aberta]: Se verdadeiro, o One Piece mudará de mãos ou será repartido entre pessoas de mais de uma raça ou facção no mesmo arco em que for encontrado, sem que nenhuma leitura de Poneglyph seja necessária para isso.
 
 ### H-01 — refutada · fatia 0.0%
 
@@ -308,6 +316,8 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - − `EV-1114-01` (peso 0.2) — Vegapunk revela ao mundo que Joy Boy veio do Reino Antigo, foi o primeiro pirata da história e portava a fruta Nika: a revelação pública sobre o Século Perdido não menciona nenhum rei do mundo anterior.
 - − `EV-1066-04` (peso 0.25) — Shaka afirma que o Governo Mundial tentou apagar todo conhecimento do Reino Antigo com a intenção de que absolutamente ninguém carregasse os ideais dele: o soberano apagado é nomeado como o Reino Antigo e o motivo declarado é doutrinário, o que dispensa o trono roubado deste enunciado.
 - − `EV-0395-11` (peso 0.2) — Os Cinco Anciãos afirmam que a continuidade da pesquisa acabará revivendo as armas ancestrais, mesmo que os estudiosos não tenham essa intenção: a cúpula declara temer uma arma, e não a restauração de um trono anterior.
+- − `EV-1200-03` (peso 0.25) — Lili identifica os Tambores da Libertação como algo que Imu teme, o que oferece uma explicação para o medo dele ligada ao retorno de Joy Boy em EV-1043-01 sem exigir a restauração de um trono.
+- − `EV-1200-08` (peso 0.1) — A ambição de Imu de tornar-se um deus, segundo Lili, oferece um motivo para negar a autoridade de qualquer rival mesmo que ninguém tenha ocupado antes o trono mundial.
 - prevê [aberta]: Se verdadeiro, a obra mostrará Imu tomando o trono de outro ocupante — não apenas ocupando um assento vago nem herdando por acordo entre os vinte soberanos.
 - prevê [aberta]: Se verdadeiro, Marshall D. Teach, descendente da Família Davy, reivindicará publicamente um título ou o cumprimento da promessa de Jones, e não apenas o One Piece.
 
@@ -323,12 +333,17 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-0648-04` (peso 0.15) — Os Reis do Mar explicam que a cada várias centenas de anos a rainha deles nasce em forma de sereia, por um motivo que eles próprios desconhecem: a obra já estabelece um poder que reaparece sozinho através dos séculos, sem que ninguém o administre.
 - + `EV-1046-01` (peso 0.3) — Zunesha comparou Luffy ao Joy Boy que conheceu no passado e afirmou que aquilo era o destino do garoto, depositando confiança nele: uma testemunha direta do primeiro portador lê a chegada do poder a Luffy como destino, e não como acaso.
 - + `EV-1040-01` (peso 0.2) — Joy Boy foi camarada de Zunesha durante sua vida: é o que qualifica Zunesha como testemunha direta do primeiro portador, e não como personagem repetindo lenda.
+- + `EV-1200-22` (peso 0.25) — A disputa de Luffy com a vontade de Nika pelo controle do próprio corpo mostra que a fruta tem vontade distinta da do usuário, requisito para que pudesse escolhê-lo.
+- + `EV-1201-01` (peso 0.15) — Ao suprimir temporariamente a consciência de Luffy, Nika consegue impor uma decisão ao portador, embora essa ação ocorra depois do consumo da fruta.
 - − `EV-0001-01` (peso 0.5) — A fruta foi roubada de um navio do Governo pelos Piratas do Ruivo e um menino de sete anos a encontrou largada e a comeu por engano achando que era sobremesa: o trajeto documentado é roubo de terceiros mais engano infantil, sem nenhum ato da fruta.
 - − `EV-1190-02` (peso 0.4) — Imu admite que Luffy é quem esperavam e diz que foi tolo por ter confundido várias coincidências com destino: a obra coloca na boca do antagonista a advertência contra ler seleção onde houve acaso.
 - − `EV-1125-02` (peso 0.25) — Vegapunk nunca conseguiu replicar a energia antiga que move o robô Emet e a máquina só voltou à vida quando os Tambores da Libertação soaram: há rota evidenciada em que um artefato antigo reage a um evento sem querer nada.
 - − `EV-1188-01` (peso 0.15) — Imu diz a Luffy que ele não é Joy Boy porque Joy Boy era muito mais forte: se a fruta escolhesse o herdeiro certo, a diferença de força entre os dois portadores seria estranha.
 - − `EV-1014-01` (peso 0.2) — Kaidou afirma que Luffy não conseguiu se tornar o novo Joy Boy: se a fruta tivesse selecionado o portador certo, um fracasso declarado em cena em se tornar o novo Joy Boy seria estranho.
+- − `EV-1200-23` (peso 0.25) — Gaban explica que a vontade de uma Zoan desperta tenta dominar o usuário, o que permite explicar a disputa com Luffy por um comportamento comum às Zoan sem supor escolha prévia de portador.
+- − `EV-1200-24` (peso 0.15) — Nika alega ter assumido o controle porque Luffy já estaria morto, atribuindo a intervenção a uma mudança no estado do usuário que poderia ter servido de estímulo externo.
 - prevê [aberta]: Se verdadeiro, antes do fim da saga a obra mostrará a fruta ou o poder dela recusando, fugindo ou escolhendo por conta própria numa cena em que nenhum evento externo e nenhuma pessoa a acione — as duas exclusões juntas, porque EV-1125-02 e EV-0647-01 já cobrem essas duas rotas sem vontade alguma.
+- prevê [aberta]: Até o fim da saga, uma cena anterior à ingestão mostrará a fruta de Nika interferindo por iniciativa própria em quem poderia comê-la para favorecer Luffy. A vontade manifestada apenas após o despertar não conta.
 
 ### H-12 — refutada · fatia 0.0%
 
@@ -368,11 +383,13 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-0392-02` (peso 0.35) — A Árvore do Conhecimento de Ohara era uma árvore-biblioteca de cinco mil anos que reunia arqueólogos do mundo inteiro: cinco mil anos é várias vezes a distância até o Século Perdido, e a instituição que investigava o apagamento é mais velha que o apagamento.
 - + `EV-0392-03` (peso 0.2) — A Árvore do Conhecimento guardava um modelo geocêntrico do Planeta Azul com seis satélites, um deles com um segundo corpo em órbita, e o planeta inclinado cerca de vinte e quatro a vinte e cinco graus: astronomia desse grau supõe acúmulo anterior ao único ciclo que a história oficial admite.
 - − `EV-1115-01` (peso 0.3) — Vegapunk conclui que o uso das armas ancestrais elevou o nível do mar em 200 metros e que as ilhas de hoje são topos de continentes submersos: ele explica a forma do mundo com um único evento no Século Perdido, sem precisar de ciclo anterior.
-- − `EV-1138-14` (peso 0.25) — Ripley considera o mural um sonho de criança precisamente porque mostra várias raças trabalhando juntas: a fonte principal desta hipótese é descartada como fantasia por quem convive com ela.
+- − `EV-1138-14` (peso 0.1) — Ripley considera o mural um sonho de criança por mostrar várias raças trabalhando juntas, mas o relato dessa cooperação em EV-1200-10 enfraquece o motivo que ela dá para duvidar do desenho.
 - − `EV-0397-01` (peso 0.2) — Sob bombardeio, os arqueólogos jogaram os livros pelas janelas no lago da ilha para que as palavras de mil anos não se perdessem: o próprio acervo de Ohara é datado em mil anos e não alcança nenhum ciclo anterior ao Século Perdido.
 - − `EV-1055-02` (peso 0.2) — Abaixo do castelo, atrás de uma janela de vidro, há uma cidade inteira submersa e preservada, que Sukiyaki identifica como a Wano de 800 anos atrás: é justamente o vestígio material visto em cena que a previsão desta hipótese pede, e ele está datado em 800 anos, dentro do Século Perdido e não num ciclo anterior.
+- − `EV-1200-21` (peso 0.2) — A exibição do lado esquerdo do mural de Elbaf durante a leitura da carta de Lili sugere que essa parte retrata a Grande Guerra. A divisão entre grupos no mural (EV-1138-09) pode distinguir adversários da mesma época (EV-1200-10 e EV-1200-12), o que enfraquece a leitura de duas eras.
 - prevê [aberta]: Se verdadeiro, a obra mostrará um vestígio material do ciclo anterior que não seja o mural nem o Harley: construção, máquina ou registro datado, visto em cena e não relatado por terceiro.
 - prevê [aberta]: Se verdadeiro, o conteúdo da instalação de três mil anos em Elbaf será tecnológico e incompatível com a tecnologia do Século Perdido, e não apenas mais antigo que ela.
+- prevê [aberta]: Até o fim da obra, uma cena mostrará ruínas industriais datadas de antes da fundação do Reino Antigo e atribuirá sua destruição a uma catástrofe mundial anterior à Grande Guerra. Apenas estimar a idade do edifício não basta.
 
 ### H-15 — refutada · fatia 0.0%
 
@@ -443,12 +460,13 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-1055-05` (peso 0.3) — Sukiyaki conduz Robin e Law por uma escada que desce do quarto secreto até a câmara subterrânea onde está o Road Poneglyph de Wano, abaixo da cidade submersa: pôr a pedra numa câmara subterrânea sob uma cidade submersa é escolha de esconderijo, que é o critério de colocação que a previsão desta hipótese exige.
 - + `EV-1055-10` (peso 0.25) — Sukiyaki diz que tudo o que contou lhe foi transmitido pela linha do xogunato e que desconhece o que Oden aprendeu nas viagens fora de Wano: o que a linhagem transmite é a custódia e o relato herdado, e não o conteúdo que o próprio filho foi buscar fora.
 - + `EV-0972-03` (peso 0.25) — Oden revelou publicamente, da panela de execução, que foi a própria família Kouzuki que fechou Wano ao resto do mundo, para proteger o país de uma grande força externa: a mesma linhagem que esculpiu as pedras organizou o isolamento do país como proteção, o que é custódia planejada e não acaso.
+- + `EV-1085-04` (peso 0.15) — Imu cogita que Lili tenha espalhado os Poneglyphs de propósito como parte de um plano maior, o que torna plausível a dispersão deliberada, embora permaneça em aberto quem escolheu cada local de guarda.
 - − `EV-0272-03` (peso 0.45) — Lendo as inscrições das ruínas, Robin conclui que um Poneglyph foi trazido para Shandora na época em que a cidade lutava contra o inimigo, e que foi por causa disso que a cidade foi arruinada: a pedra chegou durante a guerra e a colocação arruinou os guardiões, o que é depósito de emergência e não posto escolhido.
 - − `EV-0966-06` (peso 0.4) — Segundo Oden, a língua antiga dos Poneglyphs é uma cifra secreta ensinada a apenas um filho da família Kouzuki: concentrar a única chave de leitura em um herdeiro por geração é ponto único de falha, o contrário da redundância que um sistema projetado contra o apagamento teria.
 - − `EV-1053-01` (peso 0.35) — Pluton repousa numa caverna secreta ao pé do Monte Fuji submerso na antiga Wano, abaixo da caverna onde fica o Road Poneglyph do país: uma arma ancestral e uma das chaves empilhadas no mesmo sítio é concentração, não dispersão entre povos distintos.
 - − `EV-1053-02` (peso 0.35) — O cômodo do porão do castelo do xogum onde Orochi manteve Sukiyaki preso por anos abriga um Poneglyph: a pedra está trancada no assento do poder, junto do prisioneiro que sabe lê-la, e não confiada a um povo que não a lê.
-- − `EV-1085-02` (peso 0.45) — Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo: se a dispersão foi erro de uma pessoa, ela não foi projeto de ninguém.
-- − `EV-1085-03` (peso 0.3) — O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a obra atribui a distribuição a um acidente histórico com consequência não pretendida.
+- − `EV-1085-02` (peso 0.2) — Se um erro de Lili levou os Poneglyphs a se espalharem pelo mundo, a dispersão pode ter ocorrido fora do projeto original, possibilidade que o próprio Imu questiona em EV-1085-04.
+- − `EV-1085-03` (peso 0.1) — A dispersão dos Poneglyphs por Lili teria influenciado piratas a persegui-los em busca de tesouro, expondo as pedras a caçadores e limitando a proteção que a dispersão poderia oferecer.
 - − `EV-0272-02` (peso 0.3) — Nas ruínas de Shandora há uma parede coberta de escrita no mesmo sistema em que os Poneglyphs são gravados: se a escrita aparecia em arquitetura comum da cidade, os antepassados dos guardiões a liam, e a incapacidade de ler é perda posterior e não desenho.
 - − `EV-0261-01` (peso 0.15) — A lápide erguida nas ruínas registra que a cidade se chamava Shandora, que prosperou há mais de 1100 anos e que seu povo desapareceu de forma inexplicada há 800 anos: um monumento comum atravessou os mesmos oitocentos anos e preservou o registro, o que mostra que sobreviver ao apagamento não exigia a engenharia atribuída às pedras.
 - − `EV-1056-04` (peso 0.35) — Law entrega aos Piratas de Kid uma cópia em papel do Road Poneglyph de Wano: se o conteúdo passa para o papel e troca de mãos, a indestrutibilidade da pedra deixa de ser o que protege a mensagem.
@@ -490,6 +508,7 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - − `EV-1037-02` (peso 0.3) — Zunesha chegou às águas próximas de Wano e ali encontrou uma grande frota de navios do Governo Mundial: o átomo registra o encontro e nada sobre alguém tentar comandá-la, então a preservação contra o vencedor não tem cena que a mostre.
 - prevê [aberta]: Se verdadeiro, alguém de fora da linhagem Kouzuki tentará comandar Zunesha em cena e ela não obedecerá — recusa ou incapacidade —, e a razão será a titularidade da ordem, não a falta da Voz de Todas as Coisas.
 - prevê [aberta]: Se verdadeiro, a obra nomeará quem impôs a sentença dos oitocentos anos, e será poder ligado ao lado que venceu o Século Perdido, não julgamento entre pares nem causa natural.
+- prevê [aberta]: Até o fim da obra, o relato da sentença ou de seus efeitos dirá explicitamente que a pena prolongou a vida de Zunesha além do que seria natural. A mera obrigação de caminhar para sempre não conta.
 
 ### H-20 — viva · fatia 0.0%
 
@@ -498,8 +517,8 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - + `EV-0395-05` (peso 0.6) — Clover afirma que a mensagem foi gravada em pedra porque, se tivesse sido escrita em papel, teria se perdido: a única intenção de projeto declarada em cena recai sobre o material, e não sobre onde a pedra ficaria nem sobre quem a guardaria.
 - + `EV-0395-04` (peso 0.5) — O poneglyph de Ohara ficou intacto depois que uma bomba foi detonada ao seu redor dentro da Árvore do Conhecimento: se o suporte resiste ao epicentro do apagamento, distância e custódia não precisam acrescentar proteção nenhuma.
 - + `EV-0395-10` (peso 0.45) — Clover afirma que o povo do reino antigo, ao saber que seria derrotado, gravou os poneglyphs para que o mundo soubesse o que havia acontecido: a finalidade declarada é gravar diante da derrota, e o ato que a obra atribui a esse povo é gravar, não distribuir.
-- + `EV-1085-02` (peso 0.5) — Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo: o único átomo que declara a causa da dispersão a chama de erro, e o atribui a uma soberana dos vinte reinos e não a quem gravou.
-- + `EV-1085-03` (peso 0.4) — O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a dispersão, no relato da obra, atrai caçadores em vez de proteger a mensagem.
+- + `EV-1085-02` (peso 0.2) — A versão de que um erro de Lili levou os Poneglyphs a se espalharem pelo mundo permite separar a dispersão da gravação, mas Imu também considera a hipótese de um plano em EV-1085-04.
+- + `EV-1085-03` (peso 0.1) — O ato de Lili de espalhar os Poneglyphs teria levado piratas a persegui-los em busca de tesouro, um custo para a segurança das pedras que torna menos evidente a finalidade protetora da dispersão.
 - + `EV-0272-03` (peso 0.45) — Lendo as inscrições das ruínas, Robin conclui que um Poneglyph foi trazido para Shandora na época em que a cidade lutava contra o inimigo, e que foi por causa disso que a cidade foi arruinada: a pedra chegou em plena guerra e a colocação arruinou quem a recebeu.
 - + `EV-0966-06` (peso 0.4) — Segundo Oden, a língua antiga dos Poneglyphs é uma cifra secreta ensinada a apenas um filho da família Kouzuki: a escassez de leitores é política hereditária do clã que esculpiu as pedras, e não propriedade de uma custódia distribuída.
 - + `EV-0818-03` (peso 0.4) — Sukiyaki, da família Kouzuki, herdou dos ancestrais a habilidade de ler e de escrever a língua dos Poneglyphs, e a transmitiu ao filho Oden: onde há guardião documentado com linhagem, o guardião sabe ler — o analfabeto é o caso, não a regra.
@@ -509,8 +528,21 @@ Dados sob CC BY-SA 3.0. Paráfrases de material da One Piece Wiki (CC BY-SA 3.0)
 - − `EV-0301-05` (peso 0.45) — Robin conclui que a pedra de Shandora já cumpriu sua função porque Roger já achou aquilo que ela indicava, e que os Poneglyphs são feitos para serem lidos em conjunto, preenchendo o trecho apagado da história: leitura conjunta é propriedade projetada, e não efeito de guerra ou de erosão.
 - − `EV-0301-01` (peso 0.35) — Diz-se que ao chegar a Laugh Tale, se a pessoa levou consigo as passagens dos Poneglyphs recolhidas na viagem, o Rio Poneglyph será finalmente revelado: um mecanismo que só se completa quando as partes forem reunidas exige que a repartição fosse intencional.
 - − `EV-0290-01` (peso 0.3) — Kalgara explica a Noland que o que os Shandia guardam há gerações não é o ouro nem a cidade em si, e sim o Poneglyph fincado na base do campanário: existe dever de guarda herdado e nomeado, o que é mais do que um acidente histórico deixaria.
+- − `EV-1085-04` (peso 0.15) — A suspeita de Imu de que Lili tenha espalhado os Poneglyphs como parte de um plano maior enfraquece a explicação por acidente, embora esse plano ainda possa ser posterior à gravação.
 - prevê [aberta]: Se verdadeiro, quando a obra explicar a posição de alguma pedra, a explicação será guerra, fuga, transporte de emergência ou o ato de Lili. Reprovada se um personagem nomear em cena quem escolheu o lugar de um Poneglyph e por qual razão de projeto.
 - prevê [aberta]: Se verdadeiro, a camada dos Road Poneglyphs — as pedras que apontam para Laugh Tale — será datada como posterior ao ato de gravar as pedras de história, obra de quem veio depois, e não do mesmo gesto do povo derrotado.
+
+### H-21 — viva · fatia 0.0%
+
+**O objeto que Lili deixou em Elbaf para enfrentar uma nova tomada de reféns é a própria tecnologia antiga procurada por Imu.**
+
+- + `EV-1198-01` (peso 0.15) — Imu pretende vasculhar Elbaf em busca de uma tecnologia antiga, o que situa o alvo na ilha onde Lili deixou o objeto de EV-1200-20.
+- + `EV-1200-20` (peso 0.2) — Lili deixou um objeto em Elbaf para o caso de outra tomada de crianças como reféns. Neutralizar essa resposta daria a Imu um motivo para procurá-lo agora.
+- + `EV-1193-01` (peso 0.1) — O baú com cartas e ferramentas transmitidas desde a geração do avô de Biblo permite que um recurso técnico tenha sido guardado junto à mensagem.
+- − `EV-1144-01` (peso 0.25) — A instalação científica de três mil anos na Árvore Adam, sem registro entre os gigantes segundo Ripley, oferece outro alvo concreto para a busca de tecnologia antiga.
+- − `EV-1195-03` (peso 0.1) — A ordem de Imu para subjugar Elbaf como escravos de batalha (leitura disputada) explica a operação por um objetivo militar, mesmo que a busca de tecnologia seja independente dela.
+- prevê [aberta]: Até o fim do arco de Elbaf, Imu ou alguém que recebeu a ordem de busca identificará o objeto de Lili como o alvo da procura. Se o alvo for outro, ou se o arco terminar sem a identificação, a previsão falha.
+- prevê [aberta]: Antes de se resolver o destino das crianças capturadas, o próprio objeto de Lili será posto em funcionamento em cena para tentar libertá-las. A mera leitura de instruções ou o uso de um mapa não contam.
 
 ---
 
@@ -1274,7 +1306,7 @@ Fonte: https://onepiece.fandom.com/wiki/Chapter_649
 
 ### EV-0649-08 · cap 649 · ambiguo
 
-A wiki descreve os termos da promessa como um acordo em que os habitantes da ilha construíram Noah para que o poder de Poseidon a erguesse até a superfície.
+A Wiki interpreta a promessa como um acordo para que o poder de Poseidon erguesse Noah até a superfície.
 
 Fonte: https://onepiece.fandom.com/wiki/Noah
 
@@ -1862,15 +1894,21 @@ Fonte: https://onepiece.fandom.com/wiki/Great_Kingdom
 
 ### EV-1085-02 · cap 1085 · canonico
 
-Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo.
+Imu atribui a um erro de Lili o fato de os Poneglyphs se espalharem pelo mundo.
 
-Fonte: https://onepiece.fandom.com/wiki/Void_Century
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1085
 
 ### EV-1085-03 · cap 1085 · canonico
 
-O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro.
+Segundo Imu, o ato de Lili de espalhar os Poneglyphs pelo mundo é o que levou piratas a persegui-los em busca de tesouro.
 
-Fonte: https://onepiece.fandom.com/wiki/Great_Pirate_Era
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1085
+
+### EV-1085-04 · cap 1085 · canonico
+
+Imu levanta a possibilidade de que Lili tenha espalhado os Poneglyphs pelo mundo de propósito, como parte de um plano maior.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1085
 
 ### EV-1086-01 · cap 1086 · canonico
 
@@ -2006,7 +2044,7 @@ Fonte: https://onepiece.fandom.com/wiki/Void_Century
 
 ### EV-1138-02 · cap 1138 · ambiguo
 
-Na porção do Terceiro Mundo do mural aparece uma figura de Nika ao centro, cercada por representantes de várias raças e por barcos, enfrentando uma figura demoníaca que segura o Sol enquanto os demais tentam libertá-lo.
+Na parte do mural que a análise do Library of Ohara atribui ao Terceiro Mundo aparece uma figura de Nika ao centro, cercada por representantes de várias raças e por barcos, enfrentando uma figura demoníaca que segura o Sol enquanto os demais tentam libertá-lo.
 
 Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/
 
@@ -2048,7 +2086,7 @@ Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapte
 
 ### EV-1138-09 · cap 1138 · ambiguo
 
-Todas as figuras humanas desenhadas no painel do Primeiro Mundo são humanas, sem nenhuma outra raça representada, ao contrário do painel do Terceiro Mundo.
+A análise do Library of Ohara identifica apenas figuras humanas no painel que associa ao Primeiro Mundo e várias raças no painel que associa ao Terceiro Mundo.
 
 Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/
 
@@ -2060,13 +2098,13 @@ Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapte
 
 ### EV-1138-11 · cap 1138 · ambiguo
 
-No painel do Terceiro Mundo a figura demoníaca segura o Sol no centro da cena enquanto todos os demais tentam libertá-lo, e dela descem gotas de chuva e várias Mother Flames.
+No painel que o Library of Ohara associa ao Terceiro Mundo, a figura demoníaca segura o Sol no centro da cena enquanto todos os demais tentam libertá-lo, e dela descem gotas de chuva e várias Mother Flames.
 
 Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/
 
 ### EV-1138-12 · cap 1138 · ambiguo
 
-A figura de Nika no centro do painel do Terceiro Mundo carrega um escudo com o símbolo do Reino Antigo, e um dos barcos da coalizão traz o mesmo símbolo.
+A figura de Nika no centro do painel que o Library of Ohara associa ao Terceiro Mundo carrega um escudo com o símbolo do Reino Antigo, e um dos barcos da coalizão traz o mesmo símbolo.
 
 Fonte: https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/
 
@@ -2249,3 +2287,309 @@ Fonte: https://onepiece.fandom.com/wiki/Chapter_1190
 Gaban afirma que Luffy é o homem que sua geração inteira esperava, e nomeia Rayleigh, Crocus, Shanks, Oden e Barba Branca como os que esperavam.
 
 Fonte: https://thelibraryofohara.com/2026/08/10/chapter-secrets-one-piece-chapters-1189-1190-in-depth-analysis/
+
+### EV-1191-01 · cap 1191 · canonico
+
+Gaban diz a Luffy que, se tivesse de dar uma designação a Imu, o chamaria de deus.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1191
+
+### EV-1191-02 · cap 1191 · canonico
+
+Imu afirma que teria eliminado os Piratas do Roger em God Valley junto com Rocks se tivesse previsto o poder que a tripulação alcançaria.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1191
+
+### EV-1192-01 · cap 1192 · canonico
+
+Gaban compara a forma desperta de Luffy à divindade que os gigantes veneram.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1192
+
+### EV-1192-02 · cap 1192 · canonico
+
+Usopp defende que as comparações de Luffy com Joy Boy, Nika ou Roger não dão a Gaban o direito de decidir por Luffy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1192
+
+### EV-1193-01 · cap 1193 · canonico
+
+Segundo a tradução de Chopper, Biblo pede que abram um baú com cartas e ferramentas transmitidas desde a geração de seu avô.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1193
+
+### EV-1194-01 · cap 1194 · canonico
+
+Depois que Zoro corta a mão direita de Sommers com um golpe de relâmpago negro, a mão não volta a se prender.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1194
+
+### EV-1195-01 · cap 1195 · canonico
+
+Por intermédio de Chopper, Biblo conta que uma humana chamada Lili viveu em Elbaf no passado.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1195
+
+### EV-1195-02 · cap 1195 · canonico
+
+Gunko se lembra de ter implorado a Imu que a deixasse viver.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1195
+
+### EV-1195-03 · cap 1195 · traducao_disputada
+
+Gunko recorda Imu ordenando que ela e Shamrock subjugassem Elbaf como escravos de batalha.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1195
+
+### EV-1197-01 · cap 1197 · canonico
+
+Killingham afirma que recebeu de Imu o poder chamado Omen.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1197
+
+### EV-1198-01 · cap 1198 · canonico
+
+Imu anuncia que pretende vasculhar Elbaf em busca de uma tecnologia antiga que acredita estar na ilha.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1198
+
+### EV-1198-02 · cap 1198 · canonico
+
+Imu suspeita que Harald sabia da tecnologia antiga que ele procura em Elbaf e lhe ocultou essa informação.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1198
+
+### EV-1198-03 · cap 1198 · canonico
+
+Loki nega saber da tecnologia antiga que Imu procura em Elbaf.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1198
+
+### EV-1198-04 · cap 1198 · canonico
+
+Imu avalia que sua vida estará em risco se não voltar logo a Mary Geoise.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1198
+
+### EV-1198-05 · cap 1198 · canonico
+
+Luffy aparece na aldeia ocidental com uma nova forma de traços simiescos.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1198
+
+### EV-1199-01 · cap 1199 · canonico
+
+Os gigantes percebem que os Tambores da Libertação soam em um ritmo diferente durante a nova transformação de Luffy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1199
+
+### EV-1199-02 · cap 1199 · canonico
+
+Gigantes de Elbaf notam que a nova forma de Luffy se parece com a representação de Nika nos murais.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1199
+
+### EV-1199-03 · cap 1199 · canonico
+
+Na nova forma, Luffy arremessa uma casa contra Dorry e Brogy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1199
+
+### EV-1200-01 · cap 1200 · canonico
+
+A carta deixada por Lili em Elbaf é distinta da que a família real preservou em Arabasta.
+
+Fonte: https://onepiece.fandom.com/wiki/Void_Century#Lili%27s_Letters
+
+### EV-1200-02 · cap 1200 · canonico
+
+Na carta lida por Robin, Lili explica que se refugiou em Elbaf para se esconder da Aliança.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-03 · cap 1200 · canonico
+
+Segundo Lili, Imu teme os Tambores da Libertação.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-04 · cap 1200 · canonico
+
+Segundo Lili, Joy Boy previa que, num futuro distante, surgiria alguém que compartilhasse de seu sonho.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-05 · cap 1200 · canonico
+
+Lili relata que ela, Imu e Joy Boy formavam um trio de amigos antes da Grande Guerra.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-06 · cap 1200 · canonico
+
+Lili conta que Imu e Joy Boy passaram a lutar em lados opostos quando começou a Grande Guerra.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-07 · cap 1200 · canonico
+
+Segundo Lili, Joy Boy queria ser livre.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-08 · cap 1200 · canonico
+
+Segundo Lili, Imu ambicionava tornar-se um deus.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-09 · cap 1200 · traducao_disputada
+
+Lili descreve Joy Boy como o homem mais odiado do mundo e, ao mesmo tempo, o que mais recebeu gratidão.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-10 · cap 1200 · canonico
+
+Segundo Lili, povos de diferentes raças não humanas lutaram ao lado de Joy Boy na Grande Guerra.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-11 · cap 1200 · canonico
+
+Lili inclui entre os aliados de Joy Boy na Grande Guerra as pessoas que ele havia salvado.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-12 · cap 1200 · canonico
+
+Lili afirma que as forças da Aliança que enfrentou Joy Boy eram compostas exclusivamente por humanos.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-13 · cap 1200 · canonico
+
+Segundo Lili, a Aliança se opunha ao sonho de Joy Boy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-14 · cap 1200 · canonico
+
+Lili diz que integrava a Aliança, mas rejeitava o preconceito do grupo contra povos não humanos.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-15 · cap 1200 · canonico
+
+Lili identifica os gigantes da Galleila como aliados de Joy Boy na Grande Guerra.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-16 · cap 1200 · canonico
+
+Segundo Lili, os construtores navais gigantes da Galleila construíram a arca Noah.
+
+Fonte: https://onepiece.fandom.com/wiki/Galleila
+
+### EV-1200-17 · cap 1200 · canonico
+
+Segundo Lili, a Galleila participou da construção de Pluton.
+
+Fonte: https://onepiece.fandom.com/wiki/Galleila
+
+### EV-1200-18 · cap 1200 · canonico
+
+Lili atribui a derrota da Galleila à decisão da Aliança de tomar as crianças de Elbaf como reféns.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-19 · cap 1200 · canonico
+
+Lili prevê que, se Imu de fato obteve a vida eterna, ele voltará a tomar crianças como reféns para subjugar os gigantes.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-20 · cap 1200 · canonico
+
+Lili escreve que deixou um objeto em Elbaf para o caso de se repetir a tomada das crianças como reféns.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-21 · cap 1200 · ambiguo
+
+A exibição do lado esquerdo do mural de Elbaf durante a leitura da carta de Lili sugere que essa parte retrata a Grande Guerra.
+
+Fonte: https://onepiece.fandom.com/wiki/Harley#Mural
+
+### EV-1200-22 · cap 1200 · canonico
+
+Luffy e a vontade de Nika disputam o controle do corpo de Luffy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-23 · cap 1200 · canonico
+
+Gaban explica a Usopp que, quando uma Zoan desperta, a vontade da fruta tenta dominar o usuário.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-24 · cap 1200 · canonico
+
+Nika alega ter assumido o controle porque Luffy já estaria morto.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-25 · cap 1200 · canonico
+
+Gunko avisa aos gigantes que Imu pretende levar as crianças capturadas para Mary Geoise.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-26 · cap 1200 · ambiguo
+
+Lili diz que o leitor foi guiado até a carta porque a influência de um grupo, possivelmente a Aliança, já alcançou Elbaf.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1200-27 · cap 1200 · canonico
+
+Luffy intervém para impedir que Nika ataque Sanji.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1200
+
+### EV-1201-01 · cap 1201 · canonico
+
+Nika consegue suprimir temporariamente a consciência de Luffy.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201
+
+### EV-1201-02 · cap 1201 · canonico
+
+Gunko aconselha os gigantes a aceitar a escravidão como combatentes em troca da vida dos filhos.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201
+
+### EV-1201-03 · cap 1201 · canonico
+
+Gunko revela que era princesa de um reino do West Blue.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201
+
+### EV-1201-04 · cap 1201 · canonico
+
+Segundo Gunko, seu reino foi destruído porque o pai dela se recusou a entregá-la.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201
+
+### EV-1201-05 · cap 1201 · canonico
+
+Gunko conta que o Governo Mundial usou a história antiga para incutir culpa em Harald e escravizá-lo como combatente.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201
+
+### EV-1201-06 · cap 1201 · canonico
+
+Imu se dirige a Gunko pelo nome de Shuri.
+
+Fonte: https://onepiece.fandom.com/wiki/Chapter_1201

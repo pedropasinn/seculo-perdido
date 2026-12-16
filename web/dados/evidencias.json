@@ -2838,19 +2838,19 @@
    "Noah",
    "Ilha dos Homens-Peixe"
   ],
-  "contexto": "Autoria do navio: os próprios habitantes da ilha, não Joy Boy nem o Reino Antigo.",
+  "contexto": "Vander Decken faz essa atribuição no capítulo 632. A carta de Lili atribui a construção à Galleila (EV-1200-16). O nível canônico aqui vale para o que Decken disse.",
   "citado_por": [
    {
     "hipotese": "H-03",
     "relacao": "contradiz",
-    "peso": 0.15,
-    "justificativa": "Vander Decken IX afirma que há muito tempo o povo da Ilha dos Homens-Peixe construiu o navio gigante Noah: o maior artefato antigo deste arco é obra dos próprios habitantes, e não do Reino Antigo de cuja tecnologia esta hipótese depende."
+    "peso": 0.05,
+    "justificativa": "A atribuição da construção de Noah ao povo da Ilha dos Homens-Peixe por Vander Decken IX enfraqueceria a origem comum dos artefatos, mas Lili atribui a obra à Galleila em EV-1200-16."
    },
    {
     "hipotese": "H-05",
     "relacao": "contradiz",
-    "peso": 0.15,
-    "justificativa": "Vander Decken IX afirma que há muito tempo o povo da Ilha dos Homens-Peixe construiu o navio gigante Noah: o meio material da promessa é obra de terceiros, e não parte do que Joy Boy deixou."
+    "peso": 0.05,
+    "justificativa": "Se o povo da Ilha dos Homens-Peixe construiu Noah como afirma Vander Decken IX, parte da execução da promessa caberia à própria ilha, mas a versão de Lili em EV-1200-16 enfraquece essa objeção."
    }
   ]
  },
@@ -3365,7 +3365,7 @@
   "fonte_url": "https://onepiece.fandom.com/wiki/Noah",
   "tipo": "narracao",
   "confiabilidade": "ambiguo",
-  "texto": "A wiki descreve os termos da promessa como um acordo em que os habitantes da ilha construíram Noah para que o poder de Poseidon a erguesse até a superfície.",
+  "texto": "A Wiki interpreta a promessa como um acordo para que o poder de Poseidon erguesse Noah até a superfície.",
   "atores": [
    "Joy Boy"
   ],
@@ -3375,14 +3375,14 @@
    "Poseidon",
    "superficie"
   ],
-  "notas": "A página Noah cita caps 649, 626 e 641 para esses termos, mas nesses capítulos Neptune diz justamente que os detalhes da promessa são desconhecidos. Provável interpolação da wiki; verificar antes de dar peso.",
-  "contexto": "Se os termos forem interpolação, some do corpus a única afirmação direta de que a promessa era erguer o navio até a superfície.",
+  "notas": "A página Noah cita os capítulos 649, 626 e 641 para esses termos. No resumo do capítulo 649, Neptune desconhece os detalhes da promessa. A função de erguer a arca permanece uma interpretação da Wiki.",
+  "contexto": "Revisão de 14/12/2026. A página de Noah passou a atribuir a construção à Galleila (EV-1200-16). O resumo do capítulo 649 mantém a ressalva de Neptune sobre os termos da promessa (EV-0649-04). A autoria da construção e a finalidade do navio são questões separadas.",
   "citado_por": [
    {
     "hipotese": "H-03",
     "relacao": "apoia",
     "peso": 0.15,
-    "justificativa": "Se os termos que a wiki descreve valerem, os habitantes da ilha construíram Noah para que o poder de Poseidon a erguesse até a superfície: seria um artefato com função definida que só opera quando existe a condição que lhe falta. Peso baixo porque o acordo pode ser interpolação."
+    "justificativa": "Se a promessa envolvia o poder de Poseidon para erguer Noah até a superfície, como interpreta a Wiki, a arca exemplifica uma construção que depende de uma capacidade externa para cumprir sua função."
    }
   ]
  },
@@ -6016,10 +6016,10 @@
  {
   "id": "EV-1085-02",
   "fonte": "cap 1085",
-  "fonte_url": "https://onepiece.fandom.com/wiki/Void_Century",
-  "tipo": "narracao",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1085",
+  "tipo": "fala",
   "confiabilidade": "canonico",
-  "texto": "Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo.",
+  "texto": "Imu atribui a um erro de Lili o fato de os Poneglyphs se espalharem pelo mundo.",
   "atores": [
    "Imu",
    "Nefertari Lili"
@@ -6029,30 +6029,31 @@
    "Poneglyphs",
    "Imu"
   ],
-  "contexto": "Se os Poneglyphs se espalharam por erro, a rede de pistas que leva a Laugh Tale não foi planejada por Joy Boy sozinho.",
+  "contexto": "Na mesma conversa, Imu também cogita que Lili tenha agido de propósito (EV-1085-04).",
   "citado_por": [
    {
     "hipotese": "H-17",
     "relacao": "contradiz",
-    "peso": 0.45,
-    "justificativa": "Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo: se a dispersão foi erro de uma pessoa, ela não foi projeto de ninguém."
+    "peso": 0.2,
+    "justificativa": "Se um erro de Lili levou os Poneglyphs a se espalharem pelo mundo, a dispersão pode ter ocorrido fora do projeto original, possibilidade que o próprio Imu questiona em EV-1085-04."
    },
    {
     "hipotese": "H-20",
     "relacao": "apoia",
-    "peso": 0.5,
-    "justificativa": "Imu se interessa por Lili por causa de um erro dela que levou os Poneglyphs a se espalharem pelo mundo: o único átomo que declara a causa da dispersão a chama de erro, e o atribui a uma soberana dos vinte reinos e não a quem gravou."
+    "peso": 0.2,
+    "justificativa": "A versão de que um erro de Lili levou os Poneglyphs a se espalharem pelo mundo permite separar a dispersão da gravação, mas Imu também considera a hipótese de um plano em EV-1085-04."
    }
   ]
  },
  {
   "id": "EV-1085-03",
   "fonte": "cap 1085",
-  "fonte_url": "https://onepiece.fandom.com/wiki/Great_Pirate_Era",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1085",
   "tipo": "narracao",
   "confiabilidade": "canonico",
-  "texto": "O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro.",
+  "texto": "Segundo Imu, o ato de Lili de espalhar os Poneglyphs pelo mundo é o que levou piratas a persegui-los em busca de tesouro.",
   "atores": [
+   "Imu",
    "Nefertari Lili"
   ],
   "temas": [
@@ -6060,31 +6061,64 @@
    "Poneglyphs",
    "Era dos Piratas"
   ],
-  "contexto": "A caçada moderna ao tesouro nasce de um acidente do Século Perdido, não de um convite de Joy Boy.",
+  "contexto": "O efeito atribuído à dispersão independe da intenção de Lili. Para as duas leituras de Imu, ver EV-1085-02 e EV-1085-04.",
   "citado_por": [
    {
     "hipotese": "H-02",
     "relacao": "apoia",
     "peso": 0.35,
-    "justificativa": "O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro, ou seja, a caçada nasce de um acidente histórico e não de uma propriedade do tesouro."
+    "justificativa": "A dispersão dos Poneglyphs por Lili teria influenciado piratas a persegui-los em busca de tesouro, um efeito da circulação das pistas que independe de conhecer o conteúdo do achado."
    },
    {
     "hipotese": "H-05",
     "relacao": "contradiz",
-    "peso": 0.35,
-    "justificativa": "O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a rede de pistas que leva ao tesouro é acidente de outra pessoa, não endereçamento de Joy Boy."
+    "peso": 0.15,
+    "justificativa": "Atribuir a busca dos piratas ao ato de Lili de espalhar os Poneglyphs oferece uma origem para a caçada que dispensa um convite pessoal de Joy Boy, ainda que ele possa ter deixado uma mensagem."
    },
    {
     "hipotese": "H-17",
     "relacao": "contradiz",
-    "peso": 0.3,
-    "justificativa": "O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a obra atribui a distribuição a um acidente histórico com consequência não pretendida."
+    "peso": 0.1,
+    "justificativa": "A dispersão dos Poneglyphs por Lili teria influenciado piratas a persegui-los em busca de tesouro, expondo as pedras a caçadores e limitando a proteção que a dispersão poderia oferecer."
    },
    {
     "hipotese": "H-20",
     "relacao": "apoia",
-    "peso": 0.4,
-    "justificativa": "O ato de Lili de espalhar os Poneglyphs pelo mundo é tido como o que influenciou piratas a persegui-los em busca de tesouro: a dispersão, no relato da obra, atrai caçadores em vez de proteger a mensagem."
+    "peso": 0.1,
+    "justificativa": "O ato de Lili de espalhar os Poneglyphs teria levado piratas a persegui-los em busca de tesouro, um custo para a segurança das pedras que torna menos evidente a finalidade protetora da dispersão."
+   }
+  ]
+ },
+ {
+  "id": "EV-1085-04",
+  "fonte": "cap 1085",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1085",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Imu levanta a possibilidade de que Lili tenha espalhado os Poneglyphs pelo mundo de propósito, como parte de um plano maior.",
+  "atores": [
+   "Imu",
+   "Nefertari Lili",
+   "Nefertari Cobra"
+  ],
+  "temas": [
+   "Lili",
+   "Poneglyphs",
+   "Imu"
+  ],
+  "contexto": "Na mesma conversa com Cobra em que descreve a dispersão como erro, Imu questiona essa explicação. A suspeita deixa em aberto a intenção de Lili.",
+  "citado_por": [
+   {
+    "hipotese": "H-17",
+    "relacao": "apoia",
+    "peso": 0.15,
+    "justificativa": "Imu cogita que Lili tenha espalhado os Poneglyphs de propósito como parte de um plano maior, o que torna plausível a dispersão deliberada, embora permaneça em aberto quem escolheu cada local de guarda."
+   },
+   {
+    "hipotese": "H-20",
+    "relacao": "contradiz",
+    "peso": 0.15,
+    "justificativa": "A suspeita de Imu de que Lili tenha espalhado os Poneglyphs como parte de um plano maior enfraquece a explicação por acidente, embora esse plano ainda possa ser posterior à gravação."
    }
   ]
  },
@@ -6732,7 +6766,7 @@
   "fonte_url": "https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/",
   "tipo": "imagem",
   "confiabilidade": "ambiguo",
-  "texto": "Na porção do Terceiro Mundo do mural aparece uma figura de Nika ao centro, cercada por representantes de várias raças e por barcos, enfrentando uma figura demoníaca que segura o Sol enquanto os demais tentam libertá-lo.",
+  "texto": "Na parte do mural que a análise do Library of Ohara atribui ao Terceiro Mundo aparece uma figura de Nika ao centro, cercada por representantes de várias raças e por barcos, enfrentando uma figura demoníaca que segura o Sol enquanto os demais tentam libertá-lo.",
   "atores": [
    "Monkey D. Luffy",
    "Emet"
@@ -6743,7 +6777,7 @@
    "Elbaf",
    "racas"
   ],
-  "contexto": "Reescrito em 2026-08-11. A versão anterior listava Luffy em Gear 5, Emet, Loki e\nZunesha lutando contra um monstro de dois chifres. Duas fontes secundárias\ndivergem sobre quem está desenhado:\n\n- a One Piece Wiki lista Loki e Zunesha entre as figuras;\n- a análise painel a painel do Library of Ohara não menciona Loki (descreve dois\n  gigantes distintos, um antigo e um de Elbaf com elmo viking) e afirma\n  explicitamente que Zunesha NÃO aparece, tratando a ausência como estranha.\n\nOs dois chifres que atribuíamos ao monstro provavelmente vieram de Emet, que a\nmesma análise descreve como estando no mural com os dois chifres intactos.\n\nO átomo foi reduzido ao que as duas fontes afirmam em comum. Pendência para quem\ntiver o volume 112 em mãos: conferir o painel e decidir. Até lá, não usar este\nátomo para afirmar presença de personagem específico.",
+  "contexto": "Reescrito em 2026-08-11. A versão anterior listava Luffy em Gear 5, Emet, Loki e\nZunesha lutando contra um monstro de dois chifres. Duas fontes secundárias\ndivergem sobre quem está desenhado:\n\n- a One Piece Wiki lista Loki e Zunesha entre as figuras;\n- a análise painel a painel do Library of Ohara não menciona Loki (descreve dois\n  gigantes distintos, um antigo e um de Elbaf com elmo viking) e afirma\n  explicitamente que Zunesha NÃO aparece, tratando a ausência como estranha.\n\nOs dois chifres que atribuíamos ao monstro provavelmente vieram de Emet, que a\nmesma análise descreve como estando no mural com os dois chifres intactos.\n\nO átomo foi reduzido ao que as duas fontes afirmam em comum. Pendência para quem\ntiver o volume 112 em mãos: conferir o painel e decidir. Até lá, não usar este\nátomo para afirmar presença de personagem específico.\n\nA atribuição ao Terceiro Mundo é uma leitura do mural. A associação com a Grande Guerra em EV-1200-21 oferece outra datação para a cena da coalizão.",
   "citado_por": []
  },
  {
@@ -6904,19 +6938,19 @@
   "fonte_url": "https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/",
   "tipo": "imagem",
   "confiabilidade": "ambiguo",
-  "texto": "Todas as figuras humanas desenhadas no painel do Primeiro Mundo são humanas, sem nenhuma outra raça representada, ao contrário do painel do Terceiro Mundo.",
+  "texto": "A análise do Library of Ohara identifica apenas figuras humanas no painel que associa ao Primeiro Mundo e várias raças no painel que associa ao Terceiro Mundo.",
   "temas": [
    "mural",
    "racas",
    "segregacao"
   ],
-  "contexto": "O contraste entre os painéis é o próprio argumento do mural: começa só com humanos e termina com todas as raças juntas.",
+  "contexto": "A atribuição ao Terceiro Mundo é uma leitura do mural. A associação com a Grande Guerra em EV-1200-21 oferece outra datação para a cena da coalizão.",
   "citado_por": [
    {
     "hipotese": "H-11",
     "relacao": "apoia",
-    "peso": 0.25,
-    "justificativa": "Todas as figuras do painel do Primeiro Mundo são humanas, sem nenhuma outra raça, ao contrário do Terceiro Mundo: o próprio mural narra a passagem da segregação para a reunião."
+    "peso": 0.1,
+    "justificativa": "O contraste entre figuras apenas humanas e várias raças sugere uma reunião de povos se valer a sequência que o Library of Ohara atribui aos painéis do Primeiro e do Terceiro Mundo."
    }
   ]
  },
@@ -6942,20 +6976,20 @@
   "fonte_url": "https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/",
   "tipo": "imagem",
   "confiabilidade": "ambiguo",
-  "texto": "No painel do Terceiro Mundo a figura demoníaca segura o Sol no centro da cena enquanto todos os demais tentam libertá-lo, e dela descem gotas de chuva e várias Mother Flames.",
+  "texto": "No painel que o Library of Ohara associa ao Terceiro Mundo, a figura demoníaca segura o Sol no centro da cena enquanto todos os demais tentam libertá-lo, e dela descem gotas de chuva e várias Mother Flames.",
   "temas": [
    "mural",
    "sol",
    "profecia",
    "Mother Flame"
   ],
-  "contexto": "O objetivo desenhado da coalizão não é tomar um tesouro nem ler um texto: é soltar o sol que alguém está segurando.",
+  "contexto": "A atribuição ao Terceiro Mundo é uma leitura do mural. A associação com a Grande Guerra em EV-1200-21 oferece outra datação para a cena da coalizão.",
   "citado_por": [
    {
     "hipotese": "H-11",
     "relacao": "apoia",
-    "peso": 0.35,
-    "justificativa": "No painel do Terceiro Mundo a figura demoníaca segura o Sol enquanto todos os demais tentam libertá-lo: o objetivo desenhado da coalizão não é tomar posse de nada, é devolver ao mundo algo que estava retido."
+    "peso": 0.1,
+    "justificativa": "A tentativa coletiva de libertar o Sol que a figura demoníaca segura sugere o motivo de devolver algo a todos, mas a associação do painel ao Terceiro Mundo depende da leitura do Library of Ohara."
    }
   ]
  },
@@ -6965,13 +6999,13 @@
   "fonte_url": "https://thelibraryofohara.com/2025/01/30/chapter-secrets-one-piece-chapter-1138-giga-analysis/",
   "tipo": "imagem",
   "confiabilidade": "ambiguo",
-  "texto": "A figura de Nika no centro do painel do Terceiro Mundo carrega um escudo com o símbolo do Reino Antigo, e um dos barcos da coalizão traz o mesmo símbolo.",
+  "texto": "A figura de Nika no centro do painel que o Library of Ohara associa ao Terceiro Mundo carrega um escudo com o símbolo do Reino Antigo, e um dos barcos da coalizão traz o mesmo símbolo.",
   "temas": [
    "mural",
    "Nika",
    "Reino Antigo"
   ],
-  "contexto": "Liga graficamente Nika ao Reino Antigo no próprio desenho, sem depender da revelação de Vegapunk em EV-1114-01.",
+  "contexto": "Liga graficamente Nika ao Reino Antigo no próprio desenho, sem depender da revelação de Vegapunk em EV-1114-01.\n\nA atribuição ao Terceiro Mundo é uma leitura do mural. A associação com a Grande Guerra em EV-1200-21 oferece outra datação para a cena da coalizão.",
   "citado_por": [
    {
     "hipotese": "H-15",
@@ -7024,20 +7058,20 @@
    {
     "hipotese": "H-04",
     "relacao": "contradiz",
-    "peso": 0.3,
-    "justificativa": "Ripley considera o mural um sonho de criança, e o mural registra o Século Perdido numa árvore pública de Elbaf há novecentos anos sem que o Governo o tenha apagado: existe registro pictórico independente dos Poneglyphs circulando livremente, e ele não derrubou ninguém."
+    "peso": 0.1,
+    "justificativa": "Ripley considera o mural um sonho de criança por mostrar várias raças trabalhando juntas, sinal de que mesmo um registro acessível pode perder força política se o público o tomar por fantasia."
    },
    {
     "hipotese": "H-11",
     "relacao": "apoia",
-    "peso": 0.35,
-    "justificativa": "Ripley considera o mural um sonho de criança precisamente porque ele mostra várias raças diferentes trabalhando juntas, algo de que os gigantes não têm registro: a reunião entre povos é tratada dentro da obra como o que há de mais improvável."
+    "peso": 0.1,
+    "justificativa": "Ripley se surpreende com várias raças trabalhando juntas no mural, o que dá destaque à reunião de povos, embora a aliança descrita em EV-1200-10 já ofereça um precedente histórico."
    },
    {
     "hipotese": "H-14",
     "relacao": "contradiz",
-    "peso": 0.25,
-    "justificativa": "Ripley considera o mural um sonho de criança precisamente porque mostra várias raças trabalhando juntas: a fonte principal desta hipótese é descartada como fantasia por quem convive com ela."
+    "peso": 0.1,
+    "justificativa": "Ripley considera o mural um sonho de criança por mostrar várias raças trabalhando juntas, mas o relato dessa cooperação em EV-1200-10 enfraquece o motivo que ela dá para duvidar do desenho."
    }
   ]
  },
@@ -7071,6 +7105,12 @@
     "relacao": "apoia",
     "peso": 0.3,
     "justificativa": "Lilith estima em três mil anos a instalação científica no galho da Árvore Adam de Elbaf, sem registro entre os gigantes: há infraestrutura anterior ao Reino Antigo ainda de pé."
+   },
+   {
+    "hipotese": "H-21",
+    "relacao": "contradiz",
+    "peso": 0.25,
+    "justificativa": "A instalação científica de três mil anos na Árvore Adam, sem registro entre os gigantes segundo Ripley, oferece outro alvo concreto para a busca de tecnologia antiga."
    }
   ]
  },
@@ -7764,5 +7804,1119 @@
     "justificativa": "Gaban afirma que Luffy é o homem que sua geração inteira esperava e nomeia Rayleigh, Crocus, Shanks, Oden e Barba Branca: a espera por uma pessoa datada atravessa gerações, o que é o comportamento de um calendário e não de uma busca."
    }
   ]
+ },
+ {
+  "id": "EV-1191-01",
+  "fonte": "cap 1191",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1191",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gaban diz a Luffy que, se tivesse de dar uma designação a Imu, o chamaria de deus.",
+  "atores": [
+   "Scopper Gaban",
+   "Monkey D. Luffy",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "deuses"
+  ],
+  "contexto": "Gaban responde à pergunta de Luffy sobre a identidade de Imu. A designação expressa a avaliação de Gaban.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1191-02",
+  "fonte": "cap 1191",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1191",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Imu afirma que teria eliminado os Piratas do Roger em God Valley junto com Rocks se tivesse previsto o poder que a tripulação alcançaria.",
+  "atores": [
+   "Imu",
+   "Rocks D. Xebec",
+   "Gol D. Roger"
+  ],
+  "temas": [
+   "Imu",
+   "God Valley",
+   "Roger"
+  ],
+  "contexto": "Imu recorda o encontro em God Valley enquanto retorna ao Mundo do Sol.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1192-01",
+  "fonte": "cap 1192",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1192",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gaban compara a forma desperta de Luffy à divindade que os gigantes veneram.",
+  "atores": [
+   "Scopper Gaban",
+   "Monkey D. Luffy",
+   "Usopp"
+  ],
+  "temas": [
+   "Elbaf",
+   "Nika",
+   "Luffy",
+   "deuses"
+  ],
+  "contexto": "Gaban começa a dizer a Usopp que a semelhança tem grande importância, mas Usopp grita que não se importa.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1192-02",
+  "fonte": "cap 1192",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1192",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Usopp defende que as comparações de Luffy com Joy Boy, Nika ou Roger não dão a Gaban o direito de decidir por Luffy.",
+  "atores": [
+   "Usopp",
+   "Scopper Gaban",
+   "Monkey D. Luffy",
+   "Joy Boy",
+   "Nika",
+   "Gol D. Roger"
+  ],
+  "temas": [
+   "Luffy",
+   "liberdade",
+   "Joy Boy",
+   "Nika",
+   "Roger"
+  ],
+  "contexto": "Gaban queria que Hajrudin retirasse Luffy de Elbaf. Usopp insiste que a escolha cabe ao capitão.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1193-01",
+  "fonte": "cap 1193",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1193",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo a tradução de Chopper, Biblo pede que abram um baú com cartas e ferramentas transmitidas desde a geração de seu avô.",
+  "atores": [
+   "Biblo",
+   "Tony Tony Chopper",
+   "Nico Robin",
+   "Jaguar D. Saul"
+  ],
+  "temas": [
+   "Elbaf",
+   "heranca",
+   "cartas"
+  ],
+  "contexto": "Na biblioteca, Robin sugere adiar a abertura. Biblo insiste na urgência do pedido.",
+  "citado_por": [
+   {
+    "hipotese": "H-21",
+    "relacao": "apoia",
+    "peso": 0.1,
+    "justificativa": "O baú com cartas e ferramentas transmitidas desde a geração do avô de Biblo permite que um recurso técnico tenha sido guardado junto à mensagem."
+   }
+  ]
+ },
+ {
+  "id": "EV-1194-01",
+  "fonte": "cap 1194",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1194",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Depois que Zoro corta a mão direita de Sommers com um golpe de relâmpago negro, a mão não volta a se prender.",
+  "atores": [
+   "Sommers",
+   "Roronoa Zoro"
+  ],
+  "temas": [
+   "Haki",
+   "Governo Mundial",
+   "imortalidade"
+  ],
+  "contexto": "Antes, Sommers conseguia recolocar a mão. A observação se limita ao efeito do golpe naquele momento. O resumo menciona Zoro revestindo as espadas com Haki do Rei na mesma luta, mas não atribui explicitamente esse corte ao Haki do Rei.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1195-01",
+  "fonte": "cap 1195",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1195",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Por intermédio de Chopper, Biblo conta que uma humana chamada Lili viveu em Elbaf no passado.",
+  "atores": [
+   "Biblo",
+   "Tony Tony Chopper",
+   "Nefertari Lili"
+  ],
+  "temas": [
+   "Lili",
+   "Elbaf"
+  ],
+  "contexto": "O nome chama a atenção de Robin após a abertura do baú. O relato de Biblo no resumo longo usa apenas o primeiro nome.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1195-02",
+  "fonte": "cap 1195",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1195",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Gunko se lembra de ter implorado a Imu que a deixasse viver.",
+  "atores": [
+   "Gunko",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Gunko"
+  ],
+  "contexto": "A lembrança surge quando Brook pede que Gunko se apresente.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1195-03",
+  "fonte": "cap 1195",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1195",
+  "tipo": "narracao",
+  "confiabilidade": "traducao_disputada",
+  "texto": "Gunko recorda Imu ordenando que ela e Shamrock subjugassem Elbaf como escravos de batalha.",
+  "atores": [
+   "Gunko",
+   "Shamrock",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Elbaf",
+   "escravidao",
+   "Governo Mundial"
+  ],
+  "contexto": "A ordem aparece nas lembranças de Gunko durante a conversa com Brook. A frase do resumo (\"subjugate Elbaph as their battle-slaves\") não deixa claro se os escravos de batalha seriam os habitantes de Elbaf ou a própria Gunko e Shamrock.",
+  "citado_por": [
+   {
+    "hipotese": "H-21",
+    "relacao": "contradiz",
+    "peso": 0.1,
+    "justificativa": "A ordem de Imu para subjugar Elbaf como escravos de batalha (leitura disputada) explica a operação por um objetivo militar, mesmo que a busca de tecnologia seja independente dela."
+   }
+  ]
+ },
+ {
+  "id": "EV-1197-01",
+  "fonte": "cap 1197",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1197",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Killingham afirma que recebeu de Imu o poder chamado Omen.",
+  "atores": [
+   "Killingham",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Omen",
+   "poder"
+  ],
+  "contexto": "Killingham menciona a concessão ao se revestir de uma armadura de Omen.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1198-01",
+  "fonte": "cap 1198",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1198",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Imu anuncia que pretende vasculhar Elbaf em busca de uma tecnologia antiga que acredita estar na ilha.",
+  "atores": [
+   "Imu",
+   "Loki"
+  ],
+  "temas": [
+   "Imu",
+   "Elbaf",
+   "tecnologia"
+  ],
+  "contexto": "Imu expõe seu plano a Loki. O resumo não identifica a tecnologia procurada.",
+  "citado_por": [
+   {
+    "hipotese": "H-21",
+    "relacao": "apoia",
+    "peso": 0.15,
+    "justificativa": "Imu pretende vasculhar Elbaf em busca de uma tecnologia antiga, o que situa o alvo na ilha onde Lili deixou o objeto de EV-1200-20."
+   }
+  ]
+ },
+ {
+  "id": "EV-1198-02",
+  "fonte": "cap 1198",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1198",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Imu suspeita que Harald sabia da tecnologia antiga que ele procura em Elbaf e lhe ocultou essa informação.",
+  "atores": [
+   "Imu",
+   "Harald"
+  ],
+  "temas": [
+   "Imu",
+   "Elbaf",
+   "tecnologia"
+  ],
+  "contexto": "Imu exige de Loki a tecnologia antiga e justifica a exigência dizendo acreditar que Harald sabia dela e nunca lhe contou.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1198-03",
+  "fonte": "cap 1198",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1198",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Loki nega saber da tecnologia antiga que Imu procura em Elbaf.",
+  "atores": [
+   "Loki",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Elbaf",
+   "tecnologia"
+  ],
+  "contexto": "A resposta de Loki diz respeito ao conhecimento dele sobre o assunto.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1198-04",
+  "fonte": "cap 1198",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1198",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Imu avalia que sua vida estará em risco se não voltar logo a Mary Geoise.",
+  "atores": [
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Mary Geoise",
+   "imortalidade"
+  ],
+  "contexto": "Em pensamento, Imu se surpreende por ter chegado ao próprio limite em Elbaf. O resumo não explica a causa.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1198-05",
+  "fonte": "cap 1198",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1198",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Luffy aparece na aldeia ocidental com uma nova forma de traços simiescos.",
+  "atores": [
+   "Monkey D. Luffy"
+  ],
+  "temas": [
+   "Luffy",
+   "Nika",
+   "Akuma no Mi"
+  ],
+  "contexto": "Sanji estranha a aparência de Luffy. As notas do capítulo associam a transformação à fruta de Nika.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1199-01",
+  "fonte": "cap 1199",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1199",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Os gigantes percebem que os Tambores da Libertação soam em um ritmo diferente durante a nova transformação de Luffy.",
+  "atores": [
+   "Monkey D. Luffy"
+  ],
+  "temas": [
+   "Tambores da Libertacao",
+   "Nika",
+   "Elbaf"
+  ],
+  "contexto": "Os gigantes ouvem os tambores antes de reconhecerem Luffy na aldeia ocidental.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1199-02",
+  "fonte": "cap 1199",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1199",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Gigantes de Elbaf notam que a nova forma de Luffy se parece com a representação de Nika nos murais.",
+  "atores": [
+   "Monkey D. Luffy",
+   "Nika"
+  ],
+  "temas": [
+   "Elbaf",
+   "Nika",
+   "mural",
+   "Luffy"
+  ],
+  "contexto": "A comparação ocorre quando Luffy empunha um raio e um escudo que parece feito de chamas.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1199-03",
+  "fonte": "cap 1199",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1199",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Na nova forma, Luffy arremessa uma casa contra Dorry e Brogy.",
+  "atores": [
+   "Monkey D. Luffy",
+   "Dorry",
+   "Brogy"
+  ],
+  "temas": [
+   "Luffy",
+   "Nika",
+   "Elbaf"
+  ],
+  "contexto": "Os dois gigantes estranham o comportamento de Luffy enquanto tentam resgatar as crianças.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-01",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Void_Century#Lili%27s_Letters",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "A carta deixada por Lili em Elbaf é distinta da que a família real preservou em Arabasta.",
+  "atores": [
+   "Nefertari Lili"
+  ],
+  "temas": [
+   "Lili",
+   "Elbaf",
+   "Arabasta",
+   "cartas"
+  ],
+  "contexto": "A seção sobre as cartas de Lili atribui à de Arabasta o pedido de proteção dos Poneglyphs. A carta de Elbaf expõe a história entre o Governo Mundial e Elbaf, como contexto do objeto deixado, e as motivações de Joy Boy, de Imu e dos lados que eles lideraram na guerra.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-02",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Na carta lida por Robin, Lili explica que se refugiou em Elbaf para se esconder da Aliança.",
+  "atores": [
+   "Nefertari Lili",
+   "Nico Robin"
+  ],
+  "temas": [
+   "Lili",
+   "Elbaf",
+   "Grande Guerra"
+  ],
+  "contexto": "A carta dá o motivo da estadia de Lili na ilha, mencionada antes por Biblo.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-03",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, Imu teme os Tambores da Libertação.",
+  "atores": [
+   "Nefertari Lili",
+   "Imu"
+  ],
+  "temas": [
+   "Lili",
+   "Imu",
+   "Tambores da Libertacao"
+  ],
+  "contexto": "No início da carta de Elbaf, Lili pergunta aos leitores se os tambores já começaram a soar.",
+  "citado_por": [
+   {
+    "hipotese": "H-09",
+    "relacao": "contradiz",
+    "peso": 0.25,
+    "justificativa": "Lili identifica os Tambores da Libertação como algo que Imu teme, o que oferece uma explicação para o medo dele ligada ao retorno de Joy Boy em EV-1043-01 sem exigir a restauração de um trono."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-04",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, Joy Boy previa que, num futuro distante, surgiria alguém que compartilhasse de seu sonho.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Joy Boy",
+   "sonho",
+   "sucessao",
+   "Lili"
+  ],
+  "contexto": "Na carta de Elbaf, Lili atribui a previsão a Joy Boy. O trecho não identifica a pessoa esperada.",
+  "citado_por": [
+   {
+    "hipotese": "H-05",
+    "relacao": "apoia",
+    "peso": 0.3,
+    "justificativa": "Segundo Lili, Joy Boy previa que alguém compartilharia seu sonho num futuro distante, o que lhe daria um destinatário para um pedido mesmo sem conhecer de antemão quem chegaria."
+   },
+   {
+    "hipotese": "H-08",
+    "relacao": "apoia",
+    "peso": 0.15,
+    "justificativa": "A previsão de Joy Boy de que surgiria alguém que compartilhasse seu sonho num futuro distante reforça a espera pela pessoa certa, embora Lili não indique data nem associe a chegada a um evento automático."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-05",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili relata que ela, Imu e Joy Boy formavam um trio de amigos antes da Grande Guerra.",
+  "atores": [
+   "Nefertari Lili",
+   "Imu",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Lili",
+   "Imu",
+   "Joy Boy",
+   "Grande Guerra"
+  ],
+  "contexto": "Lili lamenta a ruptura da amizade entre os três.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-06",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili conta que Imu e Joy Boy passaram a lutar em lados opostos quando começou a Grande Guerra.",
+  "atores": [
+   "Nefertari Lili",
+   "Imu",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Grande Guerra",
+   "Imu",
+   "Joy Boy",
+   "Seculo Perdido"
+  ],
+  "contexto": "Na carta de Elbaf, Lili situa a separação dos antigos amigos no início do conflito.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-07",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, Joy Boy queria ser livre.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Joy Boy",
+   "liberdade",
+   "Grande Guerra"
+  ],
+  "contexto": "Lili apresenta a busca de liberdade como a motivação de Joy Boy no conflito com Imu.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-08",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, Imu ambicionava tornar-se um deus.",
+  "atores": [
+   "Nefertari Lili",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "deuses",
+   "Grande Guerra"
+  ],
+  "contexto": "Lili descreve a ambição de Imu ao explicar a inimizade com Joy Boy.",
+  "citado_por": [
+   {
+    "hipotese": "H-09",
+    "relacao": "contradiz",
+    "peso": 0.1,
+    "justificativa": "A ambição de Imu de tornar-se um deus, segundo Lili, oferece um motivo para negar a autoridade de qualquer rival mesmo que ninguém tenha ocupado antes o trono mundial."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-09",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "traducao_disputada",
+  "texto": "Lili descreve Joy Boy como o homem mais odiado do mundo e, ao mesmo tempo, o que mais recebeu gratidão.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Joy Boy",
+   "Grande Guerra"
+  ],
+  "contexto": "A carta ressalta o contraste entre as reações que Joy Boy despertava. O resumo longo diz \"received the most gratitude\"; as notas do capítulo dizem \"most revered\". Gratidão ou reverência depende da tradução.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-10",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, povos de diferentes raças não humanas lutaram ao lado de Joy Boy na Grande Guerra.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Joy Boy",
+   "Grande Guerra",
+   "racas",
+   "Seculo Perdido"
+  ],
+  "contexto": "A carta de Elbaf descreve a composição das forças de Joy Boy.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-11",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili inclui entre os aliados de Joy Boy na Grande Guerra as pessoas que ele havia salvado.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Joy Boy",
+   "Grande Guerra"
+  ],
+  "contexto": "Lili menciona os resgatados ao enumerar quem se uniu a Joy Boy.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-12",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili afirma que as forças da Aliança que enfrentou Joy Boy eram compostas exclusivamente por humanos.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Grande Guerra",
+   "racas",
+   "Joy Boy",
+   "Seculo Perdido"
+  ],
+  "contexto": "Lili descreve na carta a composição do seu próprio lado na guerra.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-13",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, a Aliança se opunha ao sonho de Joy Boy.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy"
+  ],
+  "temas": [
+   "Grande Guerra",
+   "Joy Boy",
+   "sonho"
+  ],
+  "contexto": "A carta aborda os objetivos dos dois lados do conflito.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-14",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili diz que integrava a Aliança, mas rejeitava o preconceito do grupo contra povos não humanos.",
+  "atores": [
+   "Nefertari Lili"
+  ],
+  "temas": [
+   "Grande Guerra",
+   "Lili",
+   "racas",
+   "segregacao"
+  ],
+  "contexto": "Lili distingue a própria posição da atitude da Aliança diante dos aliados de Joy Boy.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-15",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili identifica os gigantes da Galleila como aliados de Joy Boy na Grande Guerra.",
+  "atores": [
+   "Nefertari Lili",
+   "Joy Boy",
+   "Galleila",
+   "Douzan"
+  ],
+  "temas": [
+   "Joy Boy",
+   "Grande Guerra",
+   "Galleila",
+   "Elbaf"
+  ],
+  "contexto": "Lili menciona Douzan como líder dos gigantes. A grafia Galleila segue a página da Wiki dedicada ao grupo.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-16",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Galleila",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, os construtores navais gigantes da Galleila construíram a arca Noah.",
+  "atores": [
+   "Nefertari Lili",
+   "Galleila"
+  ],
+  "temas": [
+   "Noah",
+   "Galleila",
+   "Elbaf",
+   "Seculo Perdido"
+  ],
+  "contexto": "O resumo do capítulo e a apresentação da Galleila na Wiki atribuem a construção ao grupo.",
+  "citado_por": [
+   {
+    "hipotese": "H-03",
+    "relacao": "apoia",
+    "peso": 0.15,
+    "justificativa": "Segundo Lili, os construtores navais gigantes da Galleila construíram Noah e, pelo relato em EV-1200-17, ajudaram a concluir Pluton, o que dá algum respaldo à ideia de uma técnica comum aos grandes artefatos da época."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-17",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Galleila",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Lili, a Galleila participou da construção de Pluton.",
+  "atores": [
+   "Nefertari Lili",
+   "Galleila"
+  ],
+  "temas": [
+   "Pluton",
+   "armas ancestrais",
+   "Galleila",
+   "Seculo Perdido"
+  ],
+  "contexto": "O tamanho do papel varia entre as fontes: o resumo longo do capítulo diz que o grupo construiu Noah e Pluton; as notas dizem que participou da construção de Pluton; a página da Galleila diz que teve papel decisivo na conclusão. O texto fica com o mínimo comum às três.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-18",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili atribui a derrota da Galleila à decisão da Aliança de tomar as crianças de Elbaf como reféns.",
+  "atores": [
+   "Nefertari Lili",
+   "Galleila"
+  ],
+  "temas": [
+   "Grande Guerra",
+   "Elbaf",
+   "Galleila",
+   "reféns"
+  ],
+  "contexto": "Na carta, Lili explica como a Aliança tirou do conflito os gigantes que lutavam com Joy Boy.",
+  "citado_por": [
+   {
+    "hipotese": "H-04",
+    "relacao": "apoia",
+    "peso": 0.2,
+    "justificativa": "Ao atribuir a derrota da Galleila à decisão da Aliança de tomar as crianças de Elbaf como reféns, Lili registra uma ação que poderia comprometer a legitimidade dos vencedores se divulgada."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-19",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili prevê que, se Imu de fato obteve a vida eterna, ele voltará a tomar crianças como reféns para subjugar os gigantes.",
+  "atores": [
+   "Nefertari Lili",
+   "Imu"
+  ],
+  "temas": [
+   "Lili",
+   "Imu",
+   "Elbaf",
+   "imortalidade",
+   "reféns"
+  ],
+  "contexto": "Na carta, a imortalidade de Imu é uma condição da previsão. Saul reconhece a tática na situação atual de Elbaf.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-20",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Lili escreve que deixou um objeto em Elbaf para o caso de se repetir a tomada das crianças como reféns.",
+  "atores": [
+   "Nefertari Lili"
+  ],
+  "temas": [
+   "Lili",
+   "Elbaf",
+   "heranca",
+   "reféns"
+  ],
+  "contexto": "O trecho lido por Robin não identifica o objeto nem informa como utilizá-lo.",
+  "citado_por": [
+   {
+    "hipotese": "H-21",
+    "relacao": "apoia",
+    "peso": 0.2,
+    "justificativa": "Lili deixou um objeto em Elbaf para o caso de outra tomada de crianças como reféns. Neutralizar essa resposta daria a Imu um motivo para procurá-lo agora."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-21",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Harley#Mural",
+  "tipo": "imagem",
+  "confiabilidade": "ambiguo",
+  "texto": "A exibição do lado esquerdo do mural de Elbaf durante a leitura da carta de Lili sugere que essa parte retrata a Grande Guerra.",
+  "atores": [
+   "Nico Robin",
+   "Nefertari Lili",
+   "Joy Boy",
+   "Imu"
+  ],
+  "temas": [
+   "mural",
+   "Harley",
+   "Elbaf",
+   "Grande Guerra",
+   "Seculo Perdido"
+  ],
+  "contexto": "A seção sobre o mural em Harley descreve a justaposição. A seção Elbaph Mural da página Void Century adota a mesma leitura. A identificação do episódio é uma interpretação visual da Wiki.",
+  "citado_por": [
+   {
+    "hipotese": "H-11",
+    "relacao": "contradiz",
+    "peso": 0.15,
+    "justificativa": "Se o lado esquerdo do mural de Elbaf retrata a Grande Guerra, como sugere a leitura da carta de Lili, a coalizão pode registrar uma batalha passada e perde força como previsão de uma partilha futura."
+   },
+   {
+    "hipotese": "H-14",
+    "relacao": "contradiz",
+    "peso": 0.2,
+    "justificativa": "A exibição do lado esquerdo do mural de Elbaf durante a leitura da carta de Lili sugere que essa parte retrata a Grande Guerra. A divisão entre grupos no mural (EV-1138-09) pode distinguir adversários da mesma época (EV-1200-10 e EV-1200-12), o que enfraquece a leitura de duas eras."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-22",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Luffy e a vontade de Nika disputam o controle do corpo de Luffy.",
+  "atores": [
+   "Monkey D. Luffy",
+   "Nika"
+  ],
+  "temas": [
+   "Luffy",
+   "Nika",
+   "Akuma no Mi",
+   "vontade"
+  ],
+  "contexto": "Durante a disputa, a cabeça de Luffy volta por instantes à aparência habitual.",
+  "citado_por": [
+   {
+    "hipotese": "H-10",
+    "relacao": "apoia",
+    "peso": 0.25,
+    "justificativa": "A disputa de Luffy com a vontade de Nika pelo controle do próprio corpo mostra que a fruta tem vontade distinta da do usuário, requisito para que pudesse escolhê-lo."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-23",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gaban explica a Usopp que, quando uma Zoan desperta, a vontade da fruta tenta dominar o usuário.",
+  "atores": [
+   "Scopper Gaban",
+   "Usopp"
+  ],
+  "temas": [
+   "Akuma no Mi",
+   "vontade",
+   "Zoan",
+   "Nika"
+  ],
+  "contexto": "Gaban evoca as bestas carcereiras de Impel Down para explicar o risco que Luffy corre.",
+  "citado_por": [
+   {
+    "hipotese": "H-10",
+    "relacao": "contradiz",
+    "peso": 0.25,
+    "justificativa": "Gaban explica que a vontade de uma Zoan desperta tenta dominar o usuário, o que permite explicar a disputa com Luffy por um comportamento comum às Zoan sem supor escolha prévia de portador."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-24",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Nika alega ter assumido o controle porque Luffy já estaria morto.",
+  "atores": [
+   "Nika",
+   "Monkey D. Luffy"
+  ],
+  "temas": [
+   "Nika",
+   "Luffy",
+   "vontade"
+  ],
+  "contexto": "As notas do capítulo atribuem essa alegação a Nika. O resumo descreve Luffy ainda disputando o controle do corpo.",
+  "citado_por": [
+   {
+    "hipotese": "H-10",
+    "relacao": "contradiz",
+    "peso": 0.15,
+    "justificativa": "Nika alega ter assumido o controle porque Luffy já estaria morto, atribuindo a intervenção a uma mudança no estado do usuário que poderia ter servido de estímulo externo."
+   }
+  ]
+ },
+ {
+  "id": "EV-1200-25",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gunko avisa aos gigantes que Imu pretende levar as crianças capturadas para Mary Geoise.",
+  "atores": [
+   "Gunko",
+   "Imu"
+  ],
+  "temas": [
+   "Imu",
+   "Elbaf",
+   "Mary Geoise",
+   "reféns"
+  ],
+  "contexto": "Gunko faz o aviso enquanto Imu mantém suspenso o navio com as crianças.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-26",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "fala",
+  "confiabilidade": "ambiguo",
+  "texto": "Lili diz que o leitor foi guiado até a carta porque a influência de um grupo, possivelmente a Aliança, já alcançou Elbaf.",
+  "atores": [
+   "Nefertari Lili"
+  ],
+  "temas": [
+   "Lili",
+   "Elbaf",
+   "cartas"
+  ],
+  "contexto": "Lili acaba de mencionar a Aliança. O pronome no resumo em inglês deixa dúvida sobre qual grupo avançou até a ilha e o trecho não identifica quem conduziu o leitor.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1200-27",
+  "fonte": "cap 1200",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1200",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Luffy intervém para impedir que Nika ataque Sanji.",
+  "atores": [
+   "Monkey D. Luffy",
+   "Nika",
+   "Sanji"
+  ],
+  "temas": [
+   "Luffy",
+   "Nika",
+   "vontade"
+  ],
+  "contexto": "Quando Nika se volta contra Sanji, Luffy exige que ele deixe a tripulação em paz.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1201-01",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "narracao",
+  "confiabilidade": "canonico",
+  "texto": "Nika consegue suprimir temporariamente a consciência de Luffy.",
+  "atores": [
+   "Nika",
+   "Monkey D. Luffy"
+  ],
+  "temas": [
+   "Nika",
+   "Luffy",
+   "vontade",
+   "Akuma no Mi"
+  ],
+  "contexto": "A mudança ocorre na costa, após a queda no submundo.",
+  "citado_por": [
+   {
+    "hipotese": "H-10",
+    "relacao": "apoia",
+    "peso": 0.15,
+    "justificativa": "Ao suprimir temporariamente a consciência de Luffy, Nika consegue impor uma decisão ao portador, embora essa ação ocorra depois do consumo da fruta."
+   }
+  ]
+ },
+ {
+  "id": "EV-1201-02",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gunko aconselha os gigantes a aceitar a escravidão como combatentes em troca da vida dos filhos.",
+  "atores": [
+   "Gunko"
+  ],
+  "temas": [
+   "Elbaf",
+   "escravidao",
+   "reféns",
+   "Governo Mundial"
+  ],
+  "contexto": "Gunko tenta dissuadir os gigantes de prosseguir com o resgate.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1201-03",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gunko revela que era princesa de um reino do West Blue.",
+  "atores": [
+   "Gunko"
+  ],
+  "temas": [
+   "Gunko",
+   "Governo Mundial"
+  ],
+  "contexto": "Ao falar aos gigantes, Gunko recorda a vida anterior à captura pelo Governo Mundial.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1201-04",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Segundo Gunko, seu reino foi destruído porque o pai dela se recusou a entregá-la.",
+  "atores": [
+   "Gunko"
+  ],
+  "temas": [
+   "Gunko",
+   "Governo Mundial",
+   "reféns"
+  ],
+  "contexto": "Gunko relata a perda de seu povo ao explicar por que teme pelo destino de Elbaf.",
+  "citado_por": []
+ },
+ {
+  "id": "EV-1201-05",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Gunko conta que o Governo Mundial usou a história antiga para incutir culpa em Harald e escravizá-lo como combatente.",
+  "atores": [
+   "Gunko",
+   "Harald"
+  ],
+  "temas": [
+   "Governo Mundial",
+   "Elbaf",
+   "escravidao"
+  ],
+  "contexto": "Segundo Gunko, Harald já estava nessa condição quando os dois se conheceram. O resumo não especifica quais eventos históricos foram usados contra ele.",
+  "citado_por": [
+   {
+    "hipotese": "H-04",
+    "relacao": "contradiz",
+    "peso": 0.15,
+    "justificativa": "Segundo Gunko, o Governo Mundial usou a história antiga para incutir culpa em Harald e escravizá-lo, exemplo de como o regime pode usar uma versão do passado para reforçar a própria autoridade."
+   }
+  ]
+ },
+ {
+  "id": "EV-1201-06",
+  "fonte": "cap 1201",
+  "fonte_url": "https://onepiece.fandom.com/wiki/Chapter_1201",
+  "tipo": "fala",
+  "confiabilidade": "canonico",
+  "texto": "Imu se dirige a Gunko pelo nome de Shuri.",
+  "atores": [
+   "Imu",
+   "Gunko"
+  ],
+  "temas": [
+   "Imu",
+   "Gunko"
+  ],
+  "contexto": "Imu manifesta sua decepção com Gunko diante dos gigantes.",
+  "citado_por": []
  }
 ]

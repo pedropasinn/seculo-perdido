@@ -77,6 +77,7 @@ def carregar(remoto: bool) -> None:
                 sys.path.insert(0, str(RAIZ / "tools"))
                 import score
                 idx = {e["id"]: e for e in ev}
+                score.indexar_compartilhamento(hp)
                 for h in hp:
                     h["posterior"] = round(score.pontuar(h, idx)["posterior"], 4)
                 vivas = [h for h in hp if h.get("escopo") == "one_piece"
@@ -157,13 +158,15 @@ def t_hipoteses(status=None, escopo=None):
             continue
         if escopo and h.get("escopo") != escopo:
             continue
+        veredito = re.search(r"veredito:?\s*\**\s*(refutada|ferida|sobrevive)",
+                             h.get("redteam") or "", re.I)
         saida.append({"id": h["id"], "enunciado": h.get("enunciado"),
                       "status": h.get("status"), "escopo": h.get("escopo"),
                       "prior": h.get("prior"), "posterior": h.get("posterior"),
                       "fatia": h.get("fatia"),
                       "apoios": len(h.get("apoia") or []),
                       "contradicoes": len(h.get("contradiz") or []),
-                      "ferida": "ferida" in (h.get("redteam") or "").lower()})
+                      "ferida": bool(veredito and veredito[1].lower() == "ferida")})
     return {"total": len(saida),
             "hipoteses": sorted(saida, key=lambda x: -(x.get("fatia") or 0))}
 

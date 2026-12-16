@@ -6,11 +6,11 @@
  "licenca_dados": "CC BY-SA 3.0",
  "licenca_codigo": "MIT",
  "atribuicao": "Paráfrases de material da One Piece Wiki (CC BY-SA 3.0). One Piece é obra de Eiichiro Oda / Shueisha.",
- "gerado_em": "2026-08-11T21:53:40-03:00",
- "commit": "d4b6286289a36490bf009530ea81b56365007bcb",
- "capitulo_mais_recente": 1190,
- "n_evidencias": 289,
- "n_hipoteses": 20,
+ "gerado_em": "2026-12-16T10:13:11-03:00",
+ "commit": "eed9ac69e81789ec9c88352797524d6f67db4e9a",
+ "capitulo_mais_recente": 1201,
+ "n_evidencias": 341,
+ "n_hipoteses": 21,
  "vocabulario": {
   "confiabilidade": [
    "canonico",

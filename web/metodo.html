@@ -63,47 +63,44 @@
   regra precisa ser executável, e não apenas prometida.</p>
 
   <div class="cab" style="margin-top:3rem"><h2>O ranking aguenta?</h2></div>
-  <p class="intro">Três testes rodam contra o próprio resultado, e os números ficam
-  publicados mesmo quando são desconfortáveis.</p>
+  <p class="intro">Resultados da rodada do capítulo 1201, reproduzíveis com
+  <code>make sensibilidade</code>. Os sorteios variam os pesos em até 0,15 e as
+  probabilidades iniciais em até 0,05. Medem a estabilidade da ordem sob essas escolhas.</p>
   <table class="tabela">
     <thead><tr><th>teste</th><th>o que faz</th><th>resultado</th></tr></thead>
     <tbody>
-      <tr><td><code>perturbar</code></td><td>sacode todos os pesos e prioris em 2000 sorteios</td>
-        <td>a líder vence em <strong>100%</strong></td></tr>
-      <tr><td><code>remover</code></td><td>tira um átomo por vez e remede</td>
-        <td>nenhum troca o líder</td></tr>
-      <tr><td><code>recencia</code></td><td>joga fora tudo acima do capítulo 1100</td>
-        <td>a mesma hipótese lidera</td></tr>
+      <tr><td><code>perturbar</code></td><td>varia pesos e probabilidades iniciais em 2.000 sorteios</td>
+        <td>H-05 lidera em <strong>98,1%</strong> deles</td></tr>
+      <tr><td><code>remover</code></td><td>retira um átomo por vez</td>
+        <td>H-05 mantém a liderança em todos os casos</td></tr>
+      <tr><td><code>recencia</code></td><td>retira os elos posteriores ao capítulo 1100</td>
+        <td>H-04 assume a liderança</td></tr>
     </tbody>
   </table>
-  <p class="intro">Nem sempre foi assim: nas rodadas anteriores a líder vencia 97,9%, depois
-  82,1%, depois 66,5% — e houve um momento em que ela caía para penúltima ao cortar o arco
-  em publicação. O que consertou não foi o modelo, foi extrair 74 átomos de arcos antigos.</p>
+  <p class="intro">A ordem depende do período analisado. Em H-05, 28,7% do apoio bruto
+  vem de capítulos posteriores ao 1100. Em H-04 são 6,4%.</p>
 
-  <div class="cab" style="margin-top:3rem"><h2>O furo que ainda está aberto</h2></div>
-  <p class="intro">O cálculo trata cada elo como independente, e não é. Um mesmo átomo
-  costuma alimentar várias hipóteses — inclusive hipóteses que se declaram concorrentes.
-  Medindo quanto do apoio de cada uma vem de evidência compartilhada:</p>
+  <div class="cab" style="margin-top:3rem"><h2>Quanto apoio é compartilhado?</h2></div>
+  <p class="intro">O diagnóstico de independência da mesma rodada mede quanto do apoio
+  vem de átomos também ligados a outras hipóteses vivas, mesmo em outro escopo ou com
+  sinal oposto. A coluna de base própria soma o apoio exclusivo antes dos tetos.</p>
   <table class="tabela">
-    <thead><tr><th>hipótese</th><th>apoio emprestado</th><th class="num">base própria</th></tr></thead>
+    <thead><tr><th>hipótese</th><th>apoio compartilhado</th><th class="num">base própria</th></tr></thead>
     <tbody>
-      <tr><td>H-05 <em>(a líder)</em></td><td>71,4%</td><td class="num">2,08</td></tr>
-      <tr><td>H-02</td><td>55,0%</td><td class="num">1,44</td></tr>
-      <tr><td>H-03</td><td>40,9%</td><td class="num">2,08</td></tr>
-      <tr><td>H-04</td><td>30,9%</td><td class="num">8,72</td></tr>
-      <tr><td>H-08</td><td>23,9%</td><td class="num">5,70</td></tr>
-      <tr><td>H-14</td><td>0,0%</td><td class="num">4,62</td></tr>
+      <tr><td>H-05</td><td>71,3%</td><td class="num">2,64</td></tr>
+      <tr><td>H-04</td><td>31,7%</td><td class="num">11,71</td></tr>
+      <tr><td>H-08</td><td>20,2%</td><td class="num">8,05</td></tr>
+      <tr><td>H-02</td><td>53,6%</td><td class="num">2,08</td></tr>
+      <tr><td>H-03</td><td>45,1%</td><td class="num">2,24</td></tr>
+      <tr><td>H-11</td><td>21,0%</td><td class="num">2,83</td></tr>
     </tbody>
   </table>
-  <p class="intro">Contando <strong>só evidência exclusiva</strong>, a ordem vira
-  <code>H-08 &gt; H-04 &gt; H-14 &gt; H-11 &gt; H-09 &gt; H-05</code> — a líder cai para
-  sexto. E há <strong>onze átomos que apoiam pares de hipóteses declaradamente
-  concorrentes</strong>, ou seja, evidência que não discrimina sendo contada como positiva
-  dos dois lados. Isso não invalida o ranking, mas muda o que ele significa: uma hipótese
-  com base emprestada sobe junto com as rivais em vez de vencer delas.</p>
-  <blockquote>Este furo foi encontrado por um agente analisando o grafo, não pelos testes
-  de sensibilidade — que medem os pesos, nunca a estrutura. Está publicado aqui antes de
-  estar consertado.</blockquote>
+  <p class="intro">Pelo saldo de apoios e contradições exclusivos entre todas as vivas,
+  H-08 fica em primeiro e H-05 em sexto. O diagnóstico inclui hipóteses auxiliares.
+  A repartição do tesouro considera apenas as seis alternativas da tabela.</p>
+  <blockquote>O cálculo divide o peso de um átomo entre as hipóteses vivas do mesmo
+  escopo que o usam com o mesmo sinal. O desconto reduz a contagem repetida, mas a
+  independência entre os elos continua sendo uma aproximação.</blockquote>
 
   <div class="cab" style="margin-top:3.4rem"><h2>O que não sabemos</h2></div>
   <p class="intro">Três limites que o próprio arquivo mede e publica, em vez de esconder.</p>
@@ -119,7 +116,7 @@
   <div class="cab" style="margin-top:3rem"><h2>Acompanhar</h2></div>
   <p class="intro">O arquivo é atualizado a cada capítulo novo. O histórico do repositório é
   parte do projeto: o valor não é a teoria final, é o rastro de uma hipótese subindo e caindo
-  ao longo dos capítulos. Estado atual: capítulo 1190, 289 átomos.</p>
+  ao longo dos capítulos. Estado atual: capítulo 1201, 341 átomos.</p>
 </div></section></main>
 <button id="ao-topo" hidden aria-label="Voltar ao topo">↑</button><footer><div class="env">
 <p><strong>Fontes.</strong> Os átomos de evidência são paráfrases nossas de material da
@@ -129,11 +126,11 @@ alguns citam análises de tradução do
 <a href="https://thelibraryofohara.com" rel="noopener">The Library of Ohara</a>, com atribuição
 no campo <code>fonte_url</code> de cada átomo. Os dados deste site são publicados sob a mesma
 licença CC BY-SA 3.0. Nenhum scan ou scanlation é usado.</p>
-<p><strong>Spoilers</strong> até o capítulo 1190. <em>One Piece</em> é obra de Eiichiro Oda,
+<p><strong>Spoilers</strong> até o capítulo 1201. <em>One Piece</em> é obra de Eiichiro Oda,
 publicada pela Shueisha — este é um projeto de fã, sem vínculo com os detentores dos direitos.</p>
 <p><strong>Licenças.</strong> O código é MIT; os dados de <code>data/</code> são CC BY-SA 3.0,
 pela cláusula share-alike da fonte.</p>
 <p><a href="https://github.com/pedropasinn/seculo-perdido">pedropasinn/seculo-perdido</a> ·
 <a href="https://github.com/pedropasinn/seculo-perdido/commits/main">histórico de mudanças</a> ·
-atualizado em <time datetime="2026-08-11T21:53:40">11 de agosto de 2026</time></p>
+atualizado em <time datetime="2026-12-16T10:13:11">16 de dezembro de 2026</time></p>
 </div></footer><script src="/app.a7a530bf.js"></script></body></html>
