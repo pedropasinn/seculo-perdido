@@ -69,6 +69,28 @@ marcos:
       ser liberado séculos depois.
     ev: [EV-1114-01, EV-0649-01, EV-0649-07, EV-1122-02]
 
+  - quando: "antes e durante a Grande Guerra"
+    ordem: -870
+    certeza: canonica
+    titulo: Lili conta como se desfez uma amizade
+    texto: >
+      Lili descreve uma amizade entre ela, Joy Boy e Imu. Na guerra, Joy Boy
+      e Imu ficaram em lados opostos. Na leitura de Lili, um queria liberdade
+      e o outro queria ser deus. Ela integrava a Aliança, mas rejeitava o
+      preconceito de seus companheiros contra os povos não humanos.
+    ev: [EV-1200-05, EV-1200-06, EV-1200-07, EV-1200-08, EV-1200-14]
+
+  - quando: "durante a Grande Guerra"
+    ordem: -865
+    certeza: canonica
+    titulo: Os carpinteiros de Joy Boy e os reféns de Elbaf
+    texto: >
+      Segundo Lili, a Galleila lutou ao lado de Joy Boy, construiu Noah e
+      ajudou a concluir Pluton. Ela atribui a derrota desses gigantes à
+      captura das crianças de Elbaf pela Aliança. Sobre Noah, Vander Decken
+      atribuiu a construção aos moradores da Ilha dos Homens-Peixe.
+    ev: [EV-1200-15, EV-1200-16, EV-1200-17, EV-1200-18, EV-0632-01]
+
   - quando: "durante o Século Perdido"
     ordem: -860
     certeza: canonica
@@ -182,6 +204,18 @@ marcos:
       pergunta por que Joy Boy e Davy Jones continuam a fazê-lo sofrer. Gaban
       afirma conhecer as palavras de Joy Boy — e que não pretende segui-las.
     ev: [EV-1114-01, EV-1043-01, EV-1179-02, EV-1179-04, EV-1190-03, EV-1190-01]
+
+  - quando: "agora, em Elbaf"
+    ordem: 1
+    certeza: canonica
+    titulo: Robin lê a carta que Lili deixou em Elbaf
+    texto: >
+      Nesta carta, distinta da preservada em Arabasta, Lili explica por que
+      se escondeu na ilha. Ela previu que Imu voltaria a tomar crianças como
+      reféns caso tivesse obtido a vida eterna. Deixou algo para essa
+      eventualidade. Gunko agora pede que os gigantes aceitem lutar como
+      escravos em troca da vida dos filhos. O objeto continua sem identificação.
+    ev: [EV-1200-01, EV-1200-02, EV-1200-19, EV-1200-20, EV-1201-02]
 
   - quando: "o que a profecia espera"
     ordem: 100

@@ -57,15 +57,14 @@ itens:
     ev: [EV-0395-10, EV-0818-02]
 
   - afirmacao: "Imu governa o mundo há oitocentos anos."
-    veredito: sem_atomo
+    veredito: parcial
     texto: >
-      Zero átomos. O arquivo mostra Imu no trono, decidindo e agindo — mas nada
-      sobre desde quando, nem sobre a natureza do vínculo com o Governo. E há um
-      átomo que empurra na direção contrária: Rocks declara que Davy D. Jones foi
-      certa vez Rei do Mundo, e Imu nega furiosamente que Jones tenha sido rei de
-      coisa alguma. Uma negação furiosa é comportamento estranho para quem sempre
-      reinou. É disso que vive a hipótese H-09.
-    ev: [EV-1164-01, EV-1085-01]
+      A carta de Lili situa Imu na Grande Guerra e lhe atribui a ambição de
+      se tornar deus. Lili condiciona a repetição do sequestro à possibilidade
+      de Imu ter obtido a vida eterna. Hoje Gunko confirma a chantagem contra
+      os gigantes. Faltam a data da ascensão e a prova de um reinado contínuo.
+      A disputa sobre quem reinou antes permanece aberta em H-09.
+    ev: [EV-1200-05, EV-1200-06, EV-1200-08, EV-1200-19, EV-1201-02, EV-1164-01]
 
   - afirmacao: "Os vinte reis exterminaram os Lunarians, que viviam em Lunária, no topo da Red Line."
     veredito: sem_atomo
