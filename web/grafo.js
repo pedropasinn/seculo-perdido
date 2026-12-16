@@ -1,434 +1,381 @@
-/* Explorador do grafo de propriedades — canvas 2D, sem dependencia.
-   Modelo: nos com label e propriedades, relacoes tipadas com propriedades.
-   Comeca pelas hipoteses vivas; o resto do grafo se abre por expansao. */
-(() => {
-const cv = document.getElementById('cv');
-if (!cv) return;
-const ctx = cv.getContext('2d');
-const painel = document.getElementById('painel');
-const cxBusca = document.getElementById('g-busca');
-const infoSel = document.getElementById('g-sel');
-
-const COR = {
-  Hipotese:'#ffb703', HipoteseMorta:'#9a9086', Evidencia:'#2f9e6e',
-  EvidenciaAmb:'#e8a13a', EvidenciaDisp:'#e03131', Tema:'#1a7fb5', Ator:'#7048a8',
-};
-const CORREL = {                     // cor da linha
-  APOIA:'#217a53', CONTRADIZ:'#c22626', CONCORRE_COM:'#6f665c',
-  TEM_TEMA:'#166d9c', MENCIONA:'#7048a8',
-};
-const TINTA = '#151016';
-
-let NOS = new Map(), RELS = [], META = {};
-let vis = new Set();            // ids visiveis
-let sel = null, hover = null;
-let cam = {x:0, y:0, z:1};
-let arrastando = null, panDe = null;
-let pausado = false;
-const mostraTudo = new Set();
-const tiposOn = new Set(['APOIA','CONTRADIZ','CONCORRE_COM']);
-
-/* parametros da simulacao e do desenho, todos ajustaveis no painel */
-const cfg = {
-  repulsao: 2600,      // quanto os nos se empurram
-  mola: 0.0055,        // rigidez das arestas
-  distancia: 128,      // comprimento de repouso da aresta
-  gravidade: 0.0016,   // atracao ao centro
-  atrito: 0.86,        // amortecimento (1 = sem atrito)
-  tamanho: 1,          // multiplicador do raio dos nos
-  rotArestas: 'auto',  // sempre | auto | nunca
-  rotNos: 'auto',
-  curvar: false,
-  seta: true,
-};
-const LS = 'grafo-cfg';
-try { Object.assign(cfg, JSON.parse(localStorage.getItem(LS) || '{}')); } catch(e){}
-const salvar = () => { try { localStorage.setItem(LS, JSON.stringify(cfg)); } catch(e){} };
-
-function corDe(n){
-  if (n.label === 'Hipotese') return n.props.status === 'refutada' ? COR.HipoteseMorta : COR.Hipotese;
-  if (n.label === 'Evidencia'){
-    const c = n.props.confiabilidade;
-    if (c === 'traducao_disputada') return COR.EvidenciaDisp;
-    if (c === 'ambiguo') return COR.EvidenciaAmb;
-    return COR.Evidencia;
+// Carta paginada por nó. A lista preserva todos os vizinhos mesmo em mapas densos.
+(async function graph() {
+  const canvas = $('#canvas');
+  const list = $('#nodes');
+  const search = $('#g-search');
+  const labels = {
+    APOIA: ['Apoia','#135888'], CONTRADIZ: ['Contradiz','#a5281b'],
+    CONCORRE_COM: ['Concorre com','#604994'], TEM_TEMA: ['Tema','#765218'],
+    MENCIONA: ['Menciona','#3a6021']
+  };
+  const kind = {Hipotese:'Hipótese', Evidencia:'Evidência', Tema:'Tema', Ator:'Ator'};
+  const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
+    .replaceAll('>','&gt;').replaceAll('"','&quot;');
+  const link = id => '#' + encodeURIComponent(id);
+  const g = readJSON('route-data');
+  const nodes = new Map(g.nos.map(n => [n.id,n]));
+  const hub = readJSON('search-index').filter(r => nodes.has(r[1]));
+  const names = new Map(hub.map(r => [r[1],r[3]]));
+  const enabled = new Set(Object.keys(labels));
+  let center, edges, zoom = 1, panX = 0, panY = 0;
+  let mode = localStorage.getItem('seculo-grafo-modo') === 'mapa' ? 'mapa' : 'rotas';
+  let pos = null, focus = null, hover = null, fit = 1, fitY = 1, mid = [0,0], moved = false;
+  const nodeColor = {Hipotese:'#ffd052', Evidencia:'#135888', Tema:'#9a6a1f', Ator:'#3a6021'};
+  function summary(n) {
+    return n.props.texto || n.props.enunciado || n.nome;
   }
-  return COR[n.label] || '#888';
-}
-const raio = n => cfg.tamanho * (n.label === 'Hipotese' ? 13 + (n.props.fatia||0)*26
-                : n.label === 'Evidencia' ? 7
-                : 8 + Math.min(n.grau,26)*0.28);
-
-function relsVis(){
-  return RELS.filter(r => tiposOn.has(r.tipo) && vis.has(r.de) && vis.has(r.para));
-}
-function vizinhos(id){
-  const s = new Set();
-  RELS.forEach(r => { if(!tiposOn.has(r.tipo)) return;
-    if (r.de === id) s.add(r.para); if (r.para === id) s.add(r.de); });
-  return s;
-}
-function mostrar(ids, origem){
-  const o = origem && NOS.get(origem);
-  ids.forEach(id => {
-    const n = NOS.get(id); if(!n || vis.has(id)) return;
-    const a = Math.random()*Math.PI*2, d = 90 + Math.random()*70;
-    n.x = (o ? o.x : 0) + Math.cos(a)*d;
-    n.y = (o ? o.y : 0) + Math.sin(a)*d;
-    n.vx = n.vy = 0; n.nasceu = performance.now();
-    vis.add(id);
-  });
-  atualizaContador(); acorda();
-}
-function atualizaContador(){
-  const c = document.getElementById('g-conta');
-  if (c) c.textContent = `${vis.size} nós · ${relsVis().length} relações`;
-}
-
-/* ---------------- simulacao ---------------- */
-function passo(){
-  const ns = [...vis].map(id => NOS.get(id)).filter(Boolean);
-  const rs = relsVis();
-  for (let i=0;i<ns.length;i++){
-    const a = ns[i];
-    for (let j=i+1;j<ns.length;j++){
-      const b = ns[j];
-      let dx = b.x-a.x, dy = b.y-a.y, d2 = dx*dx+dy*dy;
-      if (d2 < 1) { dx = Math.random()-.5; dy = Math.random()-.5; d2 = 1; }
-      if (d2 > 360000) continue;
-      const f = cfg.repulsao/d2, d = Math.sqrt(d2);
-      const fx = dx/d*f, fy = dy/d*f;
-      a.vx -= fx; a.vy -= fy; b.vx += fx; b.vy += fy;
-    }
+  function details(n) {
+    const url = n.label === 'Hipotese' ? '/#' : n.label === 'Evidencia' ? '/evidencias.html#' : '';
+    return '<small>'+kind[n.label]+' · '+n.grau+' ligações</small><h2>'+escape(n.nome)+'</h2>'+
+      (url ? '<p>'+escape(summary(n))+'</p><a href="'+url+n.id+'">Abrir ficha →</a>' : '');
   }
-  rs.forEach(r => {
-    const a = NOS.get(r.de), b = NOS.get(r.para);
-    const dx = b.x-a.x, dy = b.y-a.y, d = Math.hypot(dx,dy)||1;
-    const alvo = r.tipo === 'CONCORRE_COM' ? cfg.distancia*1.64
-               : (r.tipo === 'TEM_TEMA' || r.tipo === 'MENCIONA') ? cfg.distancia*0.94
-               : cfg.distancia;
-    const f = (d-alvo)*cfg.mola;
-    const fx = dx/d*f, fy = dy/d*f;
-    a.vx += fx; a.vy += fy; b.vx -= fx; b.vy -= fy;
-  });
-  let energia = 0;
-  ns.forEach(n => {
-    n.vx -= n.x*cfg.gravidade; n.vy -= n.y*cfg.gravidade;
-    if (n === arrastando) { n.vx = n.vy = 0; return; }
-    n.vx *= cfg.atrito; n.vy *= cfg.atrito;
-    n.x += Math.max(-9, Math.min(9, n.vx));
-    n.y += Math.max(-9, Math.min(9, n.vy));
-    energia += n.vx*n.vx + n.vy*n.vy;
-  });
-  return ns.length ? energia / ns.length : 0;
-}
-
-/* ---------------- desenho ---------------- */
-function tela(n){ return { x: (LARG || cv.clientWidth)/2 + (n.x+cam.x)*cam.z,
-                           y: (ALT || cv.clientHeight)/2 + (n.y+cam.y)*cam.z }; }
-
-let LARG = 0, ALT = 0;
-addEventListener('resize', () => { LARG = 0; redesenha(); });
-function desenha(){
-  const L = cv.clientWidth, A = cv.clientHeight, dpr = window.devicePixelRatio||1;
-  if (cv.width !== L*dpr || cv.height !== A*dpr){ cv.width = L*dpr; cv.height = A*dpr; }
-  LARG = L; ALT = A;
-  ctx.setTransform(dpr,0,0,dpr,0,0);
-  ctx.clearRect(0,0,L,A);
-
-  const rs = relsVis();
-  const viz = sel ? vizinhos(sel) : null;
-
-  rs.forEach(r => {
-    const a = NOS.get(r.de), b = NOS.get(r.para);
-    const pa = tela(a), pb = tela(b);
-    const foco = !sel || r.de === sel || r.para === sel;
-    ctx.globalAlpha = foco ? 1 : 0.12;
-    ctx.strokeStyle = CORREL[r.tipo] || '#999';
-    ctx.lineWidth = ((r.props.peso ? 0.9 + r.props.peso*3.4 : 1.6)) * cam.z;
-    if (r.tipo === 'CONCORRE_COM'){ ctx.setLineDash([5*cam.z, 5*cam.z]); } else ctx.setLineDash([]);
-    ctx.beginPath(); ctx.moveTo(pa.x,pa.y); ctx.lineTo(pb.x,pb.y); ctx.stroke();
-    ctx.setLineDash([]);
-    // seta
-    if (cfg.seta && r.tipo !== 'CONCORRE_COM'){
-      const ang = Math.atan2(pb.y-pa.y, pb.x-pa.x), rb = raio(b)*cam.z+3;
-      const px = pb.x-Math.cos(ang)*rb, py = pb.y-Math.sin(ang)*rb, s = 7*cam.z;
-      ctx.fillStyle = CORREL[r.tipo]; ctx.beginPath();
-      ctx.moveTo(px,py);
-      ctx.lineTo(px-Math.cos(ang-0.42)*s, py-Math.sin(ang-0.42)*s);
-      ctx.lineTo(px-Math.cos(ang+0.42)*s, py-Math.sin(ang+0.42)*s);
-      ctx.closePath(); ctx.fill();
+  function sidebar() {
+    const words = terms(search.value);
+    if (mode === 'mapa' && !words.length) {
+      if (!focus) {
+        const count = {};
+        g.nos.forEach(n => count[n.label] = (count[n.label]||0)+1);
+        const visible = g.rels.filter(r => enabled.has(r.tipo)).length;
+        list.innerHTML = '<div class="node-detail"><small>Mapa inteiro</small><h2>'+g.nos.length+' nós · '+
+          visible.toLocaleString('pt-BR')+' relações</h2></div><div class="map-legend">'+
+          Object.entries(kind).map(([k,v]) => '<span style="--color:'+nodeColor[k]+'">'+v+'<b>'+(count[k]||0)+'</b></span>').join('')+
+          '</div><h3>Hipóteses</h3>'+g.nos.filter(n => n.label==='Hipotese')
+            .sort((a,b) => ((a.props.status==='refutada')-(b.props.status==='refutada')) || a.id.localeCompare(b.id))
+            .map(n => '<a class="item" href="'+link(n.id)+'"><span><small>'+escape(n.nome)+' · '+
+              (n.props.status||'')+'</small><b>'+escape(summary(n))+'</b></span></a>').join('');
+      } else {
+        const own = g.rels.filter(r => (r.de===focus.id || r.para===focus.id) && enabled.has(r.tipo));
+        list.innerHTML = '<div class="node-detail">'+details(focus)+
+          '<p><button type="button" class="action" id="to-routes">Ver as rotas deste nó →</button></p></div>'+
+          '<h3>Relações · '+own.length+'</h3>'+own.map(r => {
+            const n = nodes.get(r.de===focus.id ? r.para : r.de);
+            return '<div class="edge"><a href="'+link(n.id)+'">'+escape(nodes.get(r.de).nome)+' <span style="color:'+
+              labels[r.tipo][1]+'">'+labels[r.tipo][0].toLowerCase()+'</span> '+escape(nodes.get(r.para).nome)+'</a></div>';
+          }).join('');
+        $('#to-routes').onclick = () => setMode('rotas');
+      }
+      list.scrollTop = 0;
+      return;
     }
-    // rotulo da relacao: so com zoom ou foco, senao vira sopa
-    const mostraRot = cfg.rotArestas === 'sempre' ? true
-                    : cfg.rotArestas === 'nunca' ? false
-                    : (cam.z > 1.6 || (sel && foco));
-    if (mostraRot && ctx.globalAlpha > .5){
-      const mx = (pa.x+pb.x)/2, my = (pa.y+pb.y)/2;
-      const txt = r.props.peso ? `${r.tipo} ${r.props.peso}` : r.tipo;
-      ctx.font = `700 ${9.5*Math.min(cam.z,1.5)}px "Space Mono",monospace`;
-      const w = ctx.measureText(txt).width + 8;
-      ctx.fillStyle = '#fff6e2'; ctx.strokeStyle = TINTA; ctx.lineWidth = 1.4;
-      ctx.beginPath(); ctx.roundRect(mx-w/2, my-8, w, 15, 7); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = CORREL[r.tipo]; ctx.textAlign='center'; ctx.textBaseline='middle';
-      ctx.fillText(txt, mx, my);
+    if (words.length) {
+      const results = g.nos.filter(n => {
+        const hay = normalize([n.id,n.nome,names.get(n.id),summary(n),n.props.fonte].join(' '));
+        return words.every(w=>hay.includes(w));
+      });
+      list.innerHTML = results.map(n => '<a class="item" href="'+link(n.id)+'"><span><small>'+
+        kind[n.label]+' · '+escape(n.nome)+'</small><b>'+escape(summary(n))+'</b></span></a>').join('') || 'Nenhum nó encontrado.';
+    } else {
+      list.innerHTML = '<div class="node-detail">'+details(center)+'</div><h3>Relações · '+edges.length+'</h3>'+
+        edges.map(({r,n}) => '<div class="edge"><a href="'+link(n.id)+'">'+escape(r.de===center.id ? center.nome : n.nome)+
+          ' <span style="color:'+labels[r.tipo][1]+'">'+labels[r.tipo][0].toLowerCase()+'</span> '+
+          escape(r.para===center.id ? center.nome : n.nome)+'</a>'+
+          (r.props.como ? '<details><summary>Peso '+String(r.props.peso).replace('.',',')+' · Justificativa</summary><p>'+
+            escape(r.props.como)+'</p></details>' : '')+'</div>').join('');
     }
-  });
-
-  ctx.globalAlpha = 1;
-  [...vis].map(id=>NOS.get(id)).filter(Boolean)
-    .sort((a,b)=>raio(a)-raio(b)).forEach(n => {
-    const p = tela(n), r = raio(n)*cam.z;
-    const nasc = n.nasceu ? Math.min(1,(performance.now()-n.nasceu)/380) : 1;
-    const esc = 0.4 + 0.6*(1-Math.pow(1-nasc,3));
-    const apagado = sel && n.id !== sel && viz && !viz.has(n.id);
-    ctx.globalAlpha = apagado ? 0.2 : 1;
-    ctx.beginPath(); ctx.arc(p.x, p.y, r*esc, 0, 6.284);
-    ctx.fillStyle = corDe(n); ctx.fill();
-    ctx.lineWidth = (n.id===sel?3.4:n.id===hover?2.8:2)*cam.z;
-    ctx.strokeStyle = TINTA; ctx.stroke();
-    if (n.props.orfao){ ctx.setLineDash([3*cam.z,3*cam.z]); ctx.lineWidth=1.6*cam.z;
-      ctx.beginPath(); ctx.arc(p.x,p.y,r*esc+4*cam.z,0,6.284); ctx.stroke(); ctx.setLineDash([]); }
-    const mostraNome = cfg.rotNos === 'sempre' ? true
-                     : cfg.rotNos === 'nunca' ? false
-                     : (cam.z > 0.55 || n.label === 'Hipotese');
-    if (mostraNome){
-      const t = n.nome;
-      ctx.font = `700 ${Math.min(12*cam.z,15)}px "Space Mono",monospace`;
-      ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-      const w = ctx.measureText(t).width;
-      ctx.fillStyle = 'rgba(255,246,226,.9)';
-      ctx.fillRect(p.x-w/2-3, p.y+r*esc+3, w+6, 14*Math.min(cam.z,1.2));
-      ctx.fillStyle = TINTA; ctx.fillText(t, p.x, p.y+r*esc+4);
-    }
-  });
-  ctx.globalAlpha = 1;
-}
-
-function caber(margem = 0.9){
-  const ns = [...vis].map(id => NOS.get(id)).filter(Boolean);
-  if (!ns.length) return;
-  const xs = ns.map(n => n.x), ys = ns.map(n => n.y);
-  const x0 = Math.min(...xs), x1 = Math.max(...xs);
-  const y0 = Math.min(...ys), y1 = Math.max(...ys);
-  const bw = Math.max(x1 - x0, 60) + 90, bh = Math.max(y1 - y0, 60) + 90;
-  cam.z = Math.max(0.25, Math.min(3, margem * Math.min(cv.clientWidth/bw, cv.clientHeight/bh)));
-  cam.x = -(x0 + x1) / 2; cam.y = -(y0 + y1) / 2;
-  acorda(); redesenha();
-}
-let quieto = 0, rodando = false;
-function laco(){
-  rodando = true;
-  if (pausado){ rodando = false; return; }
-  quieto = passo() < 0.02 ? quieto + 1 : 0;
-  desenha();
-  if (quieto > 34){ rodando = false; return; }   // assentou: para de queimar CPU
-  requestAnimationFrame(laco);
-}
-function acorda(){ quieto = 0; if (!rodando && !pausado){ rodando = true; requestAnimationFrame(laco); } }
-function redesenha(){ if (!rodando) desenha(); }
-
-/* ---------------- interacao ---------------- */
-function noEm(mx,my){
-  let achado = null, melhor = 1e9;
-  vis.forEach(id => {
-    const n = NOS.get(id); if(!n) return;
-    const p = tela(n), d = Math.hypot(p.x-mx, p.y-my);
-    if (d < raio(n)*cam.z + 7 && d < melhor){ melhor = d; achado = n; }
-  });
-  return achado;
-}
-function seleciona(n){
-  sel = n ? n.id : null;
-  if (!n){ painel.innerHTML = '<p class="g-dica">Clique num nó para ver as propriedades. Duplo clique expande as ligações.</p>'; return; }
-  const props = Object.entries(n.props)
-    .filter(([k,v]) => v !== '' && v !== undefined && k !== 'orfao')
-    .map(([k,v]) => {
-      let val = String(v);
-      if (k === 'fonte_url') val = `<a href="${v}" target="_blank" rel="noopener">abrir fonte</a>`;
-      return `<div class="g-prop"><b>${k}</b><span>${val}</span></div>`;
-    }).join('');
-  const ligs = RELS.filter(r => (r.de===n.id||r.para===n.id) && tiposOn.has(r.tipo));
-  const porTipo = {};
-  ligs.forEach(r => { (porTipo[r.tipo] = porTipo[r.tipo]||[]).push(r); });
-  const ordem = ['CONTRADIZ','APOIA','TEM_TEMA','MENCIONA','CONCORRE_COM'];
-  const listaLigs = Object.entries(porTipo)
-    .sort((a,b) => ordem.indexOf(a[0]) - ordem.indexOf(b[0]))
-    .map(([tipo, rr]) => `
-    <div class="g-rel-grupo"><h5 style="color:${CORREL[tipo]}">:${tipo} · ${rr.length}</h5>
-    ${rr.slice(0, mostraTudo.has(n.id+tipo) ? 999 : 14).map(r => {
-      const outro = r.de===n.id ? r.para : r.de, no = NOS.get(outro);
-      const dir = r.de===n.id ? '→' : '←';
-      return `<button type="button" class="g-lig" data-ir="${outro}">${dir} <b>${no?no.nome:outro}</b>
-        ${r.props.peso?`<i>peso ${r.props.peso}</i>`:''}
-        ${r.props.como?`<span class="g-como">${r.props.como.slice(0,150)}${r.props.como.length>150?'…':''}</span>`:''}</button>`;
-    }).join('')}${rr.length>14 && !mostraTudo.has(n.id+tipo)
-      ? `<button class="g-lig-mais" data-mais="${n.id+tipo}">+ ${rr.length-14} restantes</button>` : ''}</div>`).join('');
-  const link = n.label==='Evidencia' ? `<a class="g-ir" href="evidencias.html#${n.id}">ver no índice de evidências →</a>`
-             : n.label==='Hipotese' ? `<a class="g-ir" href="index.html">ver dossiê completo →</a>` : '';
-  painel.innerHTML = `<div class="g-lab" style="background:${corDe(n)}">${n.label}</div>
-    <h4>${n.nome}</h4>${props}${link}
-    <button id="g-expandir">expandir ligações</button>${listaLigs}`;
-  const bt = document.getElementById('g-expandir');
-  if (bt) bt.onclick = () => { mostrar([...vizinhos(n.id)], n.id); seleciona(n); };
-  painel.querySelectorAll('[data-mais]').forEach(el => el.onclick = () => {
-    mostraTudo.add(el.dataset.mais); seleciona(n);
-  });
-  painel.querySelectorAll('[data-ir]').forEach(el => el.onclick = () => {
-    const alvo = el.dataset.ir; mostrar([alvo], n.id); seleciona(NOS.get(alvo));
-  });
-  if (infoSel) infoSel.textContent = n.nome;
-}
-
-cv.addEventListener('pointermove', ev => {
-  const r = cv.getBoundingClientRect(), mx = ev.clientX-r.left, my = ev.clientY-r.top;
-  if (arrastando){
-    arrastando.x = (mx - cv.clientWidth/2)/cam.z - cam.x;
-    arrastando.y = (my - cv.clientHeight/2)/cam.z - cam.y;
-    acorda(); return;
+    list.scrollTop=0;
   }
-  if (panDe){ cam.x += (mx-panDe.x)/cam.z; cam.y += (my-panDe.y)/cam.z; panDe = {x:mx,y:my};
-    redesenha(); return; }
-  const antes = hover;
-  const n = noEm(mx,my); hover = n?n.id:null; cv.style.cursor = n?'pointer':'grab';
-  if (hover !== antes) redesenha();
-});
-cv.addEventListener('pointerdown', ev => {
-  const r = cv.getBoundingClientRect(), mx = ev.clientX-r.left, my = ev.clientY-r.top;
-  const n = noEm(mx,my);
-  if (n){ arrastando = n; seleciona(n); } else { panDe = {x:mx,y:my}; cv.style.cursor='grabbing'; }
-});
-window.addEventListener('pointerup', () => { arrastando = null; panDe = null; });
-window.addEventListener('pointercancel', () => { arrastando = null; panDe = null; });
-/* pinca para zoom */
-let toques = new Map(), distIni = 0, zIni = 1;
-cv.addEventListener('pointerdown', ev => { toques.set(ev.pointerId, ev);
-  if (toques.size === 2){ const [a,b] = [...toques.values()];
-    distIni = Math.hypot(a.clientX-b.clientX, a.clientY-b.clientY); zIni = cam.z;
-    arrastando = null; panDe = null; } });
-cv.addEventListener('pointermove', ev => {
-  if (!toques.has(ev.pointerId)) return;
-  toques.set(ev.pointerId, ev);
-  if (toques.size === 2 && distIni){ const [a,b] = [...toques.values()];
-    const d = Math.hypot(a.clientX-b.clientX, a.clientY-b.clientY);
-    cam.z = Math.max(0.25, Math.min(3, zIni * d / distIni)); } });
-['pointerup','pointercancel'].forEach(e =>
-  window.addEventListener(e, ev => { toques.delete(ev.pointerId); if (toques.size < 2) distIni = 0; }));
-/* toque longo expande, no lugar do duplo clique */
-let tLongo;
-cv.addEventListener('pointerdown', ev => { if (ev.pointerType === 'mouse') return;
-  const r = cv.getBoundingClientRect();
-  const n = noEm(ev.clientX-r.left, ev.clientY-r.top);
-  if (n) tLongo = setTimeout(() => { mostrar([...vizinhos(n.id)], n.id); seleciona(n); }, 520); });
-['pointerup','pointermove','pointercancel'].forEach(e =>
-  cv.addEventListener(e, () => clearTimeout(tLongo)));
-cv.addEventListener('dblclick', ev => {
-  const r = cv.getBoundingClientRect();
-  const n = noEm(ev.clientX-r.left, ev.clientY-r.top);
-  if (n){ mostrar([...vizinhos(n.id)], n.id); seleciona(n); }
-});
-cv.addEventListener('wheel', ev => {
-  ev.preventDefault();
-  cam.z = Math.max(0.25, Math.min(3, cam.z * (ev.deltaY < 0 ? 1.12 : 0.89)));
-  redesenha();
-}, {passive:false});
-
-document.querySelectorAll('[data-tipo]').forEach(el => {
-  el.addEventListener('change', () => {
-    el.checked ? tiposOn.add(el.dataset.tipo) : tiposOn.delete(el.dataset.tipo);
-    atualizaContador(); acorda();
+  function transform() {
+    if (mode === 'mapa') { paint(); return; }
+    $('svg',canvas).style.transform = 'translate('+panX+'px,'+panY+'px) scale('+zoom+')';
+  }
+  // Espaço livre entre rótulos para manter os nomes legíveis em uma carta.
+  let routePage = 0;
+  const symbols = `<defs>
+    <g id="beach" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M-44 4q-1-7 10-9l6-7 22-2 13 5 21-2 6 7q20 9-7 14L8 9l-18 4-23-3Z" fill="#ecfffa" stroke="#61acb4"/>
+      <path d="M-38 2l11-10 12 1 17-5 11 4 15 1 10 9-6 4-21-1-17 4-28-3Z" fill="#f4c66d" stroke="#463523"/>
+      <path d="M-25 14h14M7 12h15m4 1h6M-46 9h8" stroke="#297995"/>
+    </g>
+    <g id="palm" fill="#619247" stroke="#212b20" stroke-width="1.6" stroke-linejoin="round">
+      <path fill="#b77536" d="M-1 0Q5-16-1-30Q8-25 4 0Z"/>
+      <path d="M0-29Q-17-23-17-12l6-6 2 1 9-9q14 16 14 12 1-11-11-16 5-2 8 0l2-2 8 3q-2-12-18-6 2-4 8-8-8-4-14 9-14-8-17 5l8-3 1 3Z"/>
+    </g>
+    <g id="summit" stroke="#2b2927" stroke-width="1.6" stroke-linejoin="round">
+      <path fill="#a27851" d="M-32 0l13-17 6-1 7-18 10-1 11 22 5-2L31 0Z"/>
+      <path fill="#6a4b48" d="M1-34L-4-7l9-9 6 12 2-9Z"/>
+      <path fill="#ff722c" d="M-11-26l5-10 10-1 6 12-8-5-4 7-2-8Z"/>
+      <path fill="#fff7d8" d="M1-40q-14-6 0-10-1-8 9-5 5-6 11-1 11 8-4 9-5-3-12 0z"/>
+      <path fill="#609145" d="M-34 0q3-9 13-6 2-7 12-1 10 0 23-3 1-6 10 2 0-4 9 8Z"/>
+    </g>
+    <g id="cliffs" stroke="#26392b" stroke-width="1.6" stroke-linejoin="round">
+      <path fill="#cc985a" d="M-31 0l3-20 12-4 3-10 17-4 4 21 14-7 9 24Z"/>
+      <path fill="#559749" d="M-31-18q-1-12 15-11 1-15 21-11 6 1 3 9L-8-28l-4 8zM9-14q1-12 12-13 10-1 8 9z"/>
+      <path fill="#88e4ff" d="M-1-29L-6 2H5l-3-32Z"/>
+      <path stroke="#fff" d="M0-26L-2 0"/>
+      <path d="M-19-16l-2 11m-3-8-1 4m39-1 2 7m5-10 1 7"/>
+    </g>
+    <pattern id="sea" width="79" height="53" patternUnits="userSpaceOnUse">
+      <path d="M6 13l5 2 5-2 5 2 5-2m24 24 5 2 5-2 5 2" fill="none" stroke="#23778a" opacity=".32"/>
+      <path d="M9 18h10m32 25h9" stroke="#fff8dd"/>
+    </pattern>
+  </defs>`;
+  function island(x,y,i,scale=1) {
+    const art = ['<use href="#palm" x="-13"/><use href="#palm" transform="translate(14 0) scale(-.7 .7)"/>',
+      '<use href="#cliffs"/>','<use href="#summit"/>','<use href="#cliffs"/><use href="#palm" transform="translate(23 0) scale(.8)"/>'];
+    return `<g transform="translate(${x} ${y}) scale(${scale})"><use href="#beach"/>${art[i%art.length]}</g>`;
+  }
+  function flag(name,x,y,color,main=false) {
+    const max = canvas.clientWidth < 540 ? 10 : 14;
+    const label = name.length>max ? name.slice(0,max-1)+'…' : name;
+    const width=Math.max(main?88:62, label.length*8.3+17);
+    return `<g transform="translate(${x} ${y})"><rect x="${-width/2}" y="-13" width="${width}" height="26"
+      rx="4" stroke="#34271e" stroke-width="1.4" fill="${color}"/>
+      <text class="${main?'hub':'port'}" y="5" text-anchor="middle">${escape(label)}</text></g>`;
+  }
+  // Mapa inteiro: layout de forças com semente fixa, calculado uma vez.
+  function layout() {
+    if (pos) return;
+    let seed = 42;
+    const rand = () => { seed = (seed*1664525+1013904223) % 4294967296; return seed/4294967296; };
+    const list = g.nos, n = list.length, at = new Map(list.map((v,i) => [v.id,i]));
+    const x = new Float64Array(n), y = new Float64Array(n), vx = new Float64Array(n), vy = new Float64Array(n);
+    const hyps = list.filter(v => v.label==='Hipotese');
+    const mass = Float64Array.from(list, v => v.label==='Hipotese' ? 7 : v.label==='Tema' ? 1.6 : 1);
+    list.forEach((v,i) => {
+      const k = hyps.indexOf(v);
+      if (k >= 0) { const a = k/hyps.length*Math.PI*2; x[i] = Math.cos(a)*380; y[i] = Math.sin(a)*380; }
+      else { const a = rand()*Math.PI*2, r = 150+rand()*500; x[i] = Math.cos(a)*r; y[i] = Math.sin(a)*r; }
+    });
+    const springs = g.rels.map(r => [at.get(r.de), at.get(r.para),
+      r.tipo==='CONCORRE_COM' ? 260 : r.tipo==='TEM_TEMA' || r.tipo==='MENCIONA' ? 70 : 95,
+      r.tipo==='CONCORRE_COM' ? .004 : r.tipo==='TEM_TEMA' || r.tipo==='MENCIONA' ? .012 : .03])
+      .filter(e => e[0]!==undefined && e[1]!==undefined);
+    for (let it = 0, t = 40; it < 320; it++, t *= .988) {
+      vx.fill(0); vy.fill(0);
+      for (let i = 0; i < n; i++) for (let j = i+1; j < n; j++) {
+        const dx = x[i]-x[j], dy = y[i]-y[j], d2 = Math.max(dx*dx+dy*dy, 30);
+        if (d2 > 90000 && mass[i]*mass[j] < 7) continue;
+        const f = 2400*mass[i]*mass[j]/d2;
+        vx[i] += dx*f/Math.sqrt(d2); vy[i] += dy*f/Math.sqrt(d2);
+        vx[j] -= dx*f/Math.sqrt(d2); vy[j] -= dy*f/Math.sqrt(d2);
+      }
+      for (const [a,b,len,k] of springs) {
+        const dx = x[b]-x[a], dy = y[b]-y[a], d = Math.sqrt(dx*dx+dy*dy) || 1, f = (d-len)*k;
+        vx[a] += dx/d*f; vy[a] += dy/d*f; vx[b] -= dx/d*f; vy[b] -= dy/d*f;
+      }
+      for (let i = 0; i < n; i++) {
+        vx[i] -= x[i]*.004; vy[i] -= y[i]*.004;
+        const m = Math.hypot(vx[i],vy[i]), c = m > t ? t/m : 1;
+        x[i] += vx[i]*c; y[i] += vy[i]*c;
+      }
+    }
+    pos = new Map(list.map((v,i) => [v.id,[x[i],y[i]]]));
+    let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
+    for (const [a,b] of pos.values()) { x0=Math.min(x0,a); x1=Math.max(x1,a); y0=Math.min(y0,b); y1=Math.max(y1,b); }
+    mid = [(x0+x1)/2,(y0+y1)/2]; pos.bounds = [x1-x0, y1-y0];
+  }
+  const radius = v => v.label==='Hipotese' ? 9+Math.sqrt(v.grau)*1.2 : v.label==='Tema' ? 3+Math.sqrt(v.grau)*.45 : v.label==='Ator' ? 3.6 : 3;
+  function screen([a,b]) {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    return [(a-mid[0])*fit*zoom + w/2 + panX, (b-mid[1])*fitY*zoom + h/2 - 10 + panY];
+  }
+  function paint() {
+    const el = $('canvas', canvas);
+    if (!el || !pos) return;
+    const w = canvas.clientWidth, h = canvas.clientHeight, dpr = devicePixelRatio || 1;
+    if (el.width !== Math.round(w*dpr) || el.height !== Math.round(h*dpr)) {
+      el.width = Math.round(w*dpr); el.height = Math.round(h*dpr); el.style.width = w+'px'; el.style.height = h+'px';
+    }
+    // Escalas independentes para ocupar a carta; a deformação fica limitada a 1,8×.
+    fit = (w-80)/pos.bounds[0]; fitY = (h-110)/pos.bounds[1];
+    if (fit > fitY*1.8) fit = fitY*1.8; if (fitY > fit*1.8) fitY = fit*1.8;
+    const ctx = el.getContext('2d');
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,w,h);
+    const words = terms(search.value);
+    const found = words.length ? new Set(g.nos.filter(n => {
+      const hay = normalize([n.id,n.nome,names.get(n.id),summary(n)].join(' '));
+      return words.every(t => hay.includes(t));
+    }).map(n => n.id)) : null;
+    const lit = hover || focus;
+    const near = new Set(lit ? [lit.id] : []);
+    const rels = g.rels.filter(r => enabled.has(r.tipo));
+    if (lit) rels.forEach(r => { if (r.de===lit.id) near.add(r.para); if (r.para===lit.id) near.add(r.de); });
+    ctx.lineWidth = 1;
+    for (const r of rels) {
+      const on = lit && (r.de===lit.id || r.para===lit.id);
+      if (lit && !on) continue;
+      const [a,b] = screen(pos.get(r.de)), [c,d] = screen(pos.get(r.para));
+      ctx.strokeStyle = labels[r.tipo][1];
+      ctx.globalAlpha = on ? .85 : .2;
+      ctx.lineWidth = on ? 1.6 : 1;
+      ctx.beginPath(); ctx.moveTo(a,b); ctx.lineTo(c,d); ctx.stroke();
+    }
+    if (lit) {
+      ctx.globalAlpha = .1;
+      for (const r of rels) {
+        if (r.de===lit.id || r.para===lit.id) continue;
+        const [a,b] = screen(pos.get(r.de)), [c,d] = screen(pos.get(r.para));
+        ctx.strokeStyle = labels[r.tipo][1]; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(a,b); ctx.lineTo(c,d); ctx.stroke();
+      }
+    }
+    const order = [...g.nos].sort((a,b) => (a.label==='Hipotese') - (b.label==='Hipotese'));
+    for (const v of order) {
+      const [a,b] = screen(pos.get(v.id));
+      if (a < -20 || b < -20 || a > w+20 || b > h+20) continue;
+      const dim = (lit && !near.has(v.id)) || (found && !found.has(v.id));
+      const r = radius(v) * Math.min(2.2, Math.max(.8, Math.sqrt(zoom)));
+      ctx.globalAlpha = dim ? .18 : 1;
+      ctx.beginPath(); ctx.arc(a,b,r,0,Math.PI*2);
+      ctx.fillStyle = v.label==='Hipotese' && v.props.status==='refutada' ? '#b9ab92' : nodeColor[v.label];
+      ctx.fill();
+      ctx.lineWidth = v.label==='Hipotese' ? 2 : 1; ctx.strokeStyle = '#2b1d12'; ctx.stroke();
+      if (found && found.has(v.id)) { ctx.lineWidth = 2.5; ctx.strokeStyle = '#c23822'; ctx.beginPath(); ctx.arc(a,b,r+4,0,Math.PI*2); ctx.stroke(); }
+    }
+    ctx.font = '700 12px Figtree, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    for (const v of g.nos) {
+      const show = v.label==='Hipotese' || v===lit || (lit && near.has(v.id) && zoom > 1.6) || (v.label==='Tema' && zoom > 2.2);
+      if (!show) continue;
+      const [a,b] = screen(pos.get(v.id));
+      const dim = (lit && !near.has(v.id)) || (found && !found.has(v.id));
+      const label = v===lit && v.label!=='Hipotese' ? (v.nome.length>40 ? v.nome.slice(0,39)+'…' : v.nome) : v.nome;
+      const tw = ctx.measureText(label).width + 12, y = b + radius(v)*Math.min(2.2,Math.max(.8,Math.sqrt(zoom))) + 12;
+      ctx.globalAlpha = dim ? .25 : 1;
+      ctx.fillStyle = v.label==='Hipotese' ? '#332215' : '#fffae9';
+      ctx.strokeStyle = '#34271e'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.roundRect(a-tw/2, y-10, tw, 20, 4); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = v.label==='Hipotese' ? '#fff4dc' : '#2a1c11';
+      ctx.fillText(label, a, y+.5);
+    }
+    ctx.globalAlpha = 1;
+  }
+  function pick(e) {
+    const box = canvas.getBoundingClientRect(), px = e.clientX-box.left, py = e.clientY-box.top;
+    let best = null, dist = 14;
+    for (const v of g.nos) {
+      const [a,b] = screen(pos.get(v.id)), d = Math.hypot(a-px,b-py) - radius(v)*Math.min(2.2,Math.max(.8,Math.sqrt(zoom)));
+      if (d < dist) { dist = d; best = v; }
+    }
+    return best;
+  }
+  function drawMap() {
+    layout();
+    if (!$('canvas', canvas)) canvas.innerHTML = '<canvas role="img" aria-label="Mapa inteiro do grafo: '+g.nos.length+' nós"></canvas>';
+    $('#g-total').textContent = g.nos.length+' nós · '+g.rels.filter(r => enabled.has(r.tipo)).length.toLocaleString('pt-BR')+' relações visíveis';
+    paint();
+  }
+  function setMode(next) {
+    mode = next;
+    localStorage.setItem('seculo-grafo-modo', mode);
+    all('#g-mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode===mode));
+    canvas.closest('.map').classList.toggle('whole', mode==='mapa');
+    canvas.innerHTML = ''; zoom = 1; panX = panY = 0; hover = null;
+    if (mode==='rotas' && focus) { center = focus; if (location.hash !== link(focus.id)) { location.hash = link(focus.id); return; } }
+    update(false);
+  }
+  function draw() {
+    if (mode === 'mapa') { drawMap(); return; }
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    const x = w/2, y = h/2, narrow = w<540;
+    const limit = narrow ? 6 : 10;
+    const count = Math.max(1,Math.ceil(edges.length/limit));
+    routePage = Math.min(routePage, count-1);
+    const routes=edges.slice(routePage*limit,(routePage+1)*limit);
+    $('#route-page').textContent = (routePage+1)+' de '+count;
+    $('#prev-routes').disabled = !routePage;
+    $('#next-routes').disabled = routePage+1>=count;
+    $('#g-total').textContent = edges.length+' relações · '+g.nos.length+
+      ' nós e '+g.rels.length.toLocaleString('pt-BR')+' rotas no arquivo';
+    let links='', dots='';
+    const half = Math.ceil(routes.length/2);
+    routes.forEach(({r,n},i)=>{
+      const side=i<half ? 1 : -1;
+      const total=side===1 ? half : routes.length-half;
+      const t=total<=1 ? 0 : ((i%half)/(total-1)*2-1)*side;
+      const a=x+side*(x-(narrow?54:81))*Math.sqrt(1-(narrow ? .39 : .8)*t*t);
+      const b=y+(y-58)*t;
+      const color=labels[r.tipo][1];
+      const path=`M${x} ${y} Q${x+(a-x)*.68} ${y+(b-y)*.34} ${a} ${b}`;
+      links+=`<path d="${path}" fill="none" stroke="${color}" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+      dots+=`<a href="${link(n.id)}" aria-label="${escape(labels[r.tipo][0]+' · '+n.nome)}">
+        <title>${escape(n.nome+' · '+labels[r.tipo][0]+' · '+summary(n))}</title>
+        ${island(a,b,routePage*limit+i,narrow ? .65 : 1)}
+        ${flag(n.nome,a,b+25,color)}</a>`;
+    });
+    canvas.innerHTML=`<svg width="${w}" height="${h}" aria-label="Rotas de ${escape(center.nome)}">${symbols}
+      <rect width="100%" height="100%" fill="url(#sea)"/>
+      <g opacity=".25" stroke="#5a715c">${Array.from({length:16},(_,i)=>
+        `<path d="M${x} ${y}h${w}" transform="rotate(${i*22.5} ${x} ${y})"/>`).join('')}</g>
+      ${links}${dots}${island(x,y,2,narrow ? .9 : 1.6)}${flag(center.nome,x,y+26,'#332215',true)}</svg>`;
+    transform();
+  }
+  function turn(dir) {
+    if ((dir<0?$('#prev-routes'):$('#next-routes')).disabled) return;
+    routePage+=dir;
+    zoom=1;panX=panY=0;
+    draw();
+  }
+  $('#prev-routes').onclick=()=>turn(-1);
+  $('#next-routes').onclick=()=>turn(1);
+  document.addEventListener('keydown',e=>{
+    if (e.target.matches('input,select') || e.altKey || e.ctrlKey || e.metaKey || $('dialog[open]')) return;
+    if (mode==='rotas' && (e.key==='ArrowLeft' || e.key==='ArrowRight')) turn(e.key==='ArrowLeft'?-1:1);
   });
-});
-/* ---------------- painel de parametros ---------------- */
-function liga(id, chave, transf = Number){
-  const el = document.getElementById(id);
-  if (!el) return;
-  if (el.type === 'checkbox') el.checked = !!cfg[chave]; else el.value = cfg[chave];
-  const eco = document.querySelector(`[data-eco="${id}"]`);
-  const pinta = () => { if (eco) eco.textContent = el.type === 'checkbox' ? '' : el.value; };
-  pinta();
-  el.addEventListener('input', () => {
-    cfg[chave] = el.type === 'checkbox' ? el.checked : transf(el.value);
-    pinta(); salvar(); acorda();
+  function update(reset) {
+    center = nodes.get(hash()) || nodes.get('H-05') || g.nos[0];
+    if (mode === 'mapa') focus = nodes.get(hash()) || null;
+    if (reset) { search.value=''; zoom=1; panX=panY=0; }
+    edges = g.rels.filter(r => (r.de===center.id || r.para===center.id) && enabled.has(r.tipo))
+      .map(r => ({r,n:nodes.get(r.de===center.id ? r.para : r.de)}));
+    // Intercalar as relações presentes traz apoios e contradições à primeira carta.
+    const pools=Object.keys(labels).map(type=>edges.filter(e=>e.r.tipo===type));
+    edges=[];
+    while (pools.some(pool=>pool.length)) {
+      for (const pool of pools) if (pool.length) edges.push(pool.shift());
+    }
+    routePage=0;
+    sidebar();
+    draw();
+  }
+  for (const [type,[name,color]] of Object.entries(labels)) {
+    const btn = document.createElement('button');
+    btn.textContent=name;
+    btn.style.setProperty('--color',color);
+    btn.setAttribute('aria-pressed','true');
+    btn.onclick=()=>{
+      if (enabled.has(type)) enabled.delete(type); else enabled.add(type);
+      btn.setAttribute('aria-pressed',enabled.has(type));
+      update(false);
+    };
+    $('#relations').append(btn);
+  }
+  const scale = factor => { zoom=Math.max(.5,Math.min(4,zoom*factor)); transform(); };
+  $('#more').onclick=()=>scale(1.25);
+  $('#less').onclick=()=>scale(.8);
+  $('#fit').onclick=()=>update(true);
+  canvas.onwheel=e=>{ e.preventDefault(); scale(e.deltaY>0 ? .9 : 1.1); };
+  canvas.onpointerdown=e=>{
+    if (e.target.closest('a')) return;
+    canvas.setPointerCapture(e.pointerId);
+    moved = false;
+    const startX=e.clientX-panX, startY=e.clientY-panY, x0=e.clientX, y0=e.clientY;
+    canvas.onpointermove=ev=>{
+      if (Math.hypot(ev.clientX-x0, ev.clientY-y0) > 4) moved = true;
+      panX=ev.clientX-startX; panY=ev.clientY-startY; transform();
+    };
+  };
+  canvas.onlostpointercapture=()=>{canvas.onpointermove=null;};
+  canvas.addEventListener('pointermove', e => {
+    if (mode !== 'mapa' || canvas.onpointermove || !pos) return;
+    const v = pick(e);
+    if (v !== hover) { hover = v; canvas.style.cursor = v ? 'pointer' : ''; canvas.title = v ? kind[v.label]+' · '+v.nome : ''; paint(); }
   });
-}
-liga('c-repulsao','repulsao'); liga('c-mola','mola'); liga('c-dist','distancia');
-liga('c-grav','gravidade'); liga('c-atrito','atrito'); liga('c-tam','tamanho');
-liga('c-seta','seta');
-['rotArestas','rotNos'].forEach(chave => {
-  const el = document.getElementById(chave === 'rotArestas' ? 'c-rot-a' : 'c-rot-n');
-  if (!el) return;
-  el.value = cfg[chave];
-  el.addEventListener('change', () => { cfg[chave] = el.value; salvar(); });
-});
-const btPausa = document.getElementById('g-pausa');
-if (btPausa) btPausa.onclick = () => {
-  pausado = !pausado;
-  btPausa.textContent = pausado ? 'retomar' : 'pausar';
-  btPausa.setAttribute('aria-pressed', String(pausado));
-  if (!pausado) acorda();
-};
-const btPadrao = document.getElementById('g-padrao');
-if (btPadrao) btPadrao.onclick = () => {
-  Object.assign(cfg, {repulsao:2600, mola:0.0055, distancia:128, gravidade:0.0016,
-                      atrito:0.86, tamanho:1, rotArestas:'auto', rotNos:'auto', seta:true});
-  salvar(); location.reload();
-};
-
-document.getElementById('g-reset').onclick = () => {
-  vis = new Set(META.sementes); sel = null; cam = {x:0,y:0,z:1};
-  NOS.forEach(n => { n.x = (Math.random()-.5)*300; n.y = (Math.random()-.5)*300; n.vx=n.vy=0; });
-  seleciona(null); atualizaContador();
-};
-document.getElementById('g-tudo').onclick = () => {
-  mostrar([...NOS.keys()].filter(id => NOS.get(id).label !== 'Tema' && NOS.get(id).label !== 'Ator'));
-  setTimeout(() => caber(0.86), 1100);
-};
-const btCaber = document.getElementById('g-caber');
-if (btCaber) btCaber.onclick = () => caber();
-if (cxBusca) cxBusca.addEventListener('keydown', ev => {
-  if (ev.key !== 'Enter') return;
-  const q = cxBusca.value.toLowerCase().trim(); if(!q) return;
-  const achou = [...NOS.values()].find(n =>
-    n.nome.toLowerCase() === q || n.nome.toLowerCase().includes(q) ||
-    JSON.stringify(n.props).toLowerCase().includes(q));
-  if (achou){ mostrar([achou.id]); mostrar([...vizinhos(achou.id)], achou.id);
-    seleciona(achou); cam.x = -achou.x; cam.y = -achou.y; }
-});
-
-cv.tabIndex = 0;
-cv.setAttribute('role', 'application');
-cv.addEventListener('keydown', ev => {
-  const ns = [...vis].map(id => NOS.get(id)).filter(Boolean)
-    .sort((a,b) => a.id.localeCompare(b.id));
-  if (!ns.length) return;
-  const i = ns.findIndex(n => n.id === sel);
-  if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown'){
-    ev.preventDefault(); seleciona(ns[(i+1) % ns.length]);
-  } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp'){
-    ev.preventDefault(); seleciona(ns[(i-1+ns.length) % ns.length]);
-  } else if (ev.key === 'Enter' && sel){
-    ev.preventDefault(); mostrar([...vizinhos(sel)], sel); seleciona(NOS.get(sel));
-  } else if (ev.key === 'f' || ev.key === 'F'){ ev.preventDefault(); caber(); }
-  else if (ev.key === 'Escape'){ seleciona(null); }
-  if (sel){ const n = NOS.get(sel); cam.x = -n.x; cam.y = -n.y; }
-  redesenha();
-});
-
-/* quem pediu menos movimento comeca com a simulacao parada */
-if (matchMedia('(prefers-reduced-motion: reduce)').matches){
-  pausado = true;
-  const b = document.getElementById('g-pausa');
-  if (b){ b.textContent = 'retomar'; b.setAttribute('aria-pressed','true'); }
-}
-
-fetch('grafo.json').then(r => r.json()).then(d => {
-  d.nos.forEach(n => { n.x = (Math.random()-.5)*300; n.y = (Math.random()-.5)*300;
-                       n.vx = n.vy = 0; NOS.set(n.id, n); });
-  RELS = d.rels; META = d.meta;
-  vis = new Set(META.sementes);
-  seleciona(null); atualizaContador();
-  setTimeout(() => caber(0.82), 900);
-  acorda();
-});
-})();
+  canvas.addEventListener('pointerleave', () => { if (mode==='mapa' && hover) { hover = null; paint(); } });
+  canvas.addEventListener('click', e => {
+    if (mode !== 'mapa' || moved || !pos) return;
+    const v = pick(e);
+    if (v) location.hash = link(v.id);
+    else if (focus) { focus = null; history.replaceState(null, '', location.pathname); sidebar(); paint(); }
+  });
+  all('#g-mode button').forEach(b => b.onclick = () => { if (b.dataset.mode !== mode) setMode(b.dataset.mode); });
+  search.oninput=()=>{ sidebar(); if (mode==='mapa') paint(); };
+  search.onkeydown=e=>{if(e.key==='Enter') $('a',list)?.click();};
+  list.onclick=e=>{if(e.target.closest('a')?.hash===location.hash) update(true);};
+  addEventListener('hashchange',()=>update(true));
+  new ResizeObserver(draw).observe(canvas);
+  all('#g-mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode===mode));
+  canvas.closest('.map').classList.toggle('whole', mode==='mapa');
+  update(true);
+})().catch(() => { $('#nodes').innerHTML='Não foi possível ler o grafo. <a href="/grafo.json">Abrir dados</a>'; });

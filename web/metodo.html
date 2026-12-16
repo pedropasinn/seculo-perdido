@@ -1,136 +1,132 @@
-<!doctype html><html lang="pt-BR"><head>
+<!doctype html>
+<html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Método — Século Perdido</title>
-<meta name="description" content="Como o arquivo funciona: átomos, hipóteses, red team e o portão que recusa afirmação sem fonte.">
-<link rel="canonical" href="https://seculo-vazio.pedrohgp.workers.dev/metodo">
-<meta property="og:title" content="Método — Século Perdido">
-<meta property="og:description" content="Como o arquivo funciona: átomos, hipóteses, red team e o portão que recusa afirmação sem fonte.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://seculo-vazio.pedrohgp.workers.dev/metodo">
-<meta property="og:site_name" content="Século Perdido">
-<meta property="og:locale" content="pt_BR">
+<title>Método · Século Perdido</title><meta name="description" content="Arquivo de evidências sobre o mistério central de One Piece.">
+<link rel="canonical" href="https://seculo-vazio.pedrohgp.workers.dev/metodo"><meta property="og:url" content="https://seculo-vazio.pedrohgp.workers.dev/metodo">
+<meta property="og:title" content="Método · Século Perdido"><meta property="og:description" content="Arquivo de evidências sobre o mistério central de One Piece.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Século Perdido"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://seculo-vazio.pedrohgp.workers.dev/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Século Perdido — arquivo de evidências sobre o que é o One Piece">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Método — Século Perdido">
-<meta name="twitter:description" content="Como o arquivo funciona: átomos, hipóteses, red team e o portão que recusa afirmação sem fonte.">
-<meta name="twitter:image" content="https://seculo-vazio.pedrohgp.workers.dev/og.png">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Baloo+2:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/estilo.64991bae.css">
-</head><body>
-<a class="pula" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><div class="env">
-  <a class="marca" href="/">Século<span>·</span>Perdido</a>
-  <nav class="topo-nav"><a href="/">Hipóteses</a><a href="/grafo">Grafo</a><a href="/cronologia">Cronologia</a><a href="/checagem">Checagem</a><a href="/evidencias">Evidências</a><a href="/historico">Histórico</a><a href="/metodo" aria-current="page">Método</a><a href="/dados">Dados & API</a></nav>
-</div></header>
-<a id="conteudo" tabindex="-1"></a><main>
-<section style="border-top:0"><div class="env">
-  <div class="cab"><h1>Como isto funciona</h1></div>
-  <p class="intro">O problema clássico da teoria de fandom é que ela é elástica: se molda a
-  qualquer capítulo novo e nunca pode estar errada. Este arquivo foi construído para tornar
-  isso impossível.</p>
-
-  <div class="grade passos">
-    <div class="card"><h3>Átomo</h3><p>Uma afirmação verificável sobre a obra, com fonte,
-    capítulo e confiabilidade declarada. Não interpreta. Se não existe átomo, a afirmação
-    não pode ser feita — nem por quem escreve.</p></div>
-    <div class="card"><h3>Hipótese</h3><p>Uma proposição sobre o mistério, ligada aos átomos
-    que a apoiam <em>e aos que a contradizem</em>, com previsões que podem dar errado.
-    Sem previsão falseável, não entra.</p></div>
-    <div class="card"><h3>Red team</h3><p>Cada hipótese é atacada por um leitor hostil que
-    <strong>não vê os argumentos a favor</strong> — só o enunciado, as previsões e a base de
-    evidência. O relatório de ataque fica publicado junto.</p></div>
-    <div class="card"><h3>Portão</h3><p>Um validador sem IA recusa o commit se uma citação
-    apontar para átomo inexistente ou se a justificativa não corresponder ao texto citado.
-    É o que impede alucinação de virar conteúdo.</p></div>
-    <div class="card"><h3>Curador</h3><p>Alguém decide e assina. O cálculo é insumo, não
-    veredito — <strong>um número que muda sem justificativa escrita é inválido</strong>, e a
-    justificativa fica versionada junto com o dado.</p></div>
-  </div>
-
-  <div class="cab" style="margin-top:3rem"><h2>Quem escreve isto</h2></div>
-  <p class="intro">Os átomos, as hipóteses e os ataques são redigidos por agentes de LLM a
-  partir das fontes permitidas, sob uma regra que vale mais que todas as outras: <strong>o
-  que o modelo lembra não é fonte</strong>. Se uma cena não tem átomo, ela não pode ser
-  afirmada — nem por quem escreve. É o oposto do uso comum de IA para teoria de fandom, em
-  que o modelo despeja o que acha que lembra. O validador existe justamente porque essa
-  regra precisa ser executável, e não apenas prometida.</p>
-
-  <div class="cab" style="margin-top:3rem"><h2>O ranking aguenta?</h2></div>
-  <p class="intro">Resultados da rodada do capítulo 1201, reproduzíveis com
-  <code>make sensibilidade</code>. Os sorteios variam os pesos em até 0,15 e as
-  probabilidades iniciais em até 0,05. Medem a estabilidade da ordem sob essas escolhas.</p>
-  <table class="tabela">
-    <thead><tr><th>teste</th><th>o que faz</th><th>resultado</th></tr></thead>
-    <tbody>
-      <tr><td><code>perturbar</code></td><td>varia pesos e probabilidades iniciais em 2.000 sorteios</td>
-        <td>H-05 lidera em <strong>98,1%</strong> deles</td></tr>
-      <tr><td><code>remover</code></td><td>retira um átomo por vez</td>
-        <td>H-05 mantém a liderança em todos os casos</td></tr>
-      <tr><td><code>recencia</code></td><td>retira os elos posteriores ao capítulo 1100</td>
-        <td>H-04 assume a liderança</td></tr>
-    </tbody>
-  </table>
-  <p class="intro">A ordem depende do período analisado. Em H-05, 28,7% do apoio bruto
-  vem de capítulos posteriores ao 1100. Em H-04 são 6,4%.</p>
-
-  <div class="cab" style="margin-top:3rem"><h2>Quanto apoio é compartilhado?</h2></div>
-  <p class="intro">O diagnóstico de independência da mesma rodada mede quanto do apoio
-  vem de átomos também ligados a outras hipóteses vivas, mesmo em outro escopo ou com
-  sinal oposto. A coluna de base própria soma o apoio exclusivo antes dos tetos.</p>
-  <table class="tabela">
-    <thead><tr><th>hipótese</th><th>apoio compartilhado</th><th class="num">base própria</th></tr></thead>
-    <tbody>
-      <tr><td>H-05</td><td>71,3%</td><td class="num">2,64</td></tr>
-      <tr><td>H-04</td><td>31,7%</td><td class="num">11,71</td></tr>
-      <tr><td>H-08</td><td>20,2%</td><td class="num">8,05</td></tr>
-      <tr><td>H-02</td><td>53,6%</td><td class="num">2,08</td></tr>
-      <tr><td>H-03</td><td>45,1%</td><td class="num">2,24</td></tr>
-      <tr><td>H-11</td><td>21,0%</td><td class="num">2,83</td></tr>
-    </tbody>
-  </table>
-  <p class="intro">Pelo saldo de apoios e contradições exclusivos entre todas as vivas,
-  H-08 fica em primeiro e H-05 em sexto. O diagnóstico inclui hipóteses auxiliares.
-  A repartição do tesouro considera apenas as seis alternativas da tabela.</p>
-  <blockquote>O cálculo divide o peso de um átomo entre as hipóteses vivas do mesmo
-  escopo que o usam com o mesmo sinal. O desconto reduz a contagem repetida, mas a
-  independência entre os elos continua sendo uma aproximação.</blockquote>
-
-  <div class="cab" style="margin-top:3.4rem"><h2>O que não sabemos</h2></div>
-  <p class="intro">Três limites que o próprio arquivo mede e publica, em vez de esconder.</p>
-  <blockquote>A porcentagem assume que a resposta certa está entre as hipóteses listadas.
-  Essa é a premissa mais frágil de todas, e nenhum teste estatístico a alcança — só
-  formular alternativas novas.</blockquote>
-  <blockquote>Boa parte da evidência vem do arco em publicação, e leitura recente pesa mais
-  do que deveria. O cálculo limita quanto um mesmo arco pode empurrar, e o resultado é
-  medido a cada rodada.</blockquote>
-  <blockquote>Tradução é a superfície de ataque mais barata: várias correções aqui vieram de
-  descobrir que a paráfrase em inglês tinha uma palavra que o japonês não tem.</blockquote>
-
-  <div class="cab" style="margin-top:3rem"><h2>Acompanhar</h2></div>
-  <p class="intro">O arquivo é atualizado a cada capítulo novo. O histórico do repositório é
-  parte do projeto: o valor não é a teoria final, é o rastro de uma hipótese subindo e caindo
-  ao longo dos capítulos. Estado atual: capítulo 1201, 341 átomos.</p>
-</div></section></main>
-<button id="ao-topo" hidden aria-label="Voltar ao topo">↑</button><footer><div class="env">
-<p><strong>Fontes.</strong> Os átomos de evidência são paráfrases nossas de material da
-<a href="https://onepiece.fandom.com" rel="noopener">One Piece Wiki</a>, disponível sob
-<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>;
-alguns citam análises de tradução do
-<a href="https://thelibraryofohara.com" rel="noopener">The Library of Ohara</a>, com atribuição
-no campo <code>fonte_url</code> de cada átomo. Os dados deste site são publicados sob a mesma
-licença CC BY-SA 3.0. Nenhum scan ou scanlation é usado.</p>
-<p><strong>Spoilers</strong> até o capítulo 1201. <em>One Piece</em> é obra de Eiichiro Oda,
-publicada pela Shueisha — este é um projeto de fã, sem vínculo com os detentores dos direitos.</p>
-<p><strong>Licenças.</strong> O código é MIT; os dados de <code>data/</code> são CC BY-SA 3.0,
-pela cláusula share-alike da fonte.</p>
-<p><a href="https://github.com/pedropasinn/seculo-perdido">pedropasinn/seculo-perdido</a> ·
-<a href="https://github.com/pedropasinn/seculo-perdido/commits/main">histórico de mudanças</a> ·
-atualizado em <time datetime="2026-12-16T10:13:34">16 de dezembro de 2026</time></p>
-</div></footer><script src="/app.a7a530bf.js"></script></body></html>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Século Perdido · arquivo de evidências de One Piece">
+<link rel="icon" href="/favicon.svg"><link rel="preload" href="/fontes/figtree.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/estilo.0f2414e5.css">
+<script defer src="/app.f88e7ffe.js"></script></head>
+<body class="metodo"><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><a class="brand" href="/"><img src="/favicon.svg" alt="">Século Perdido</a>
+<nav aria-label="Principal"><div class="primary"><a href="/"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#b78244" d="M7 3l21 3-3 25-22-4z"/>
+    <path fill="#ffe4a2" d="M3 6l22-4 3 24-22 4-1-5 2-2-2-1z"/>
+    <path fill="#643620" d="M8 11l13-2 1 9-13 2z"/>
+    <path fill="#ffd450" stroke="none" d="M14 11l1.6 1.7 3-.1-1.4 2 1 2.4-3-1-2.2 1.5.5-3-2-1.1 2.2-.5z"/>
+    <path d="M8 8l13-2M10 23l11-2m-9 5 8-1"/>
+    <circle fill="#dd3923" cx="24" cy="23" r="5"/></svg>Hipóteses</a><a href="/evidencias.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#9fb5cd" d="M2 8l10-6 17 4 1 18-9 6-18-4z"/>
+    <path fill="#495979" d="M2 8l18 4 1 18-18-4z"/>
+    <path fill="#263450" d="M20 12l9-6 1 18-9 6z"/>
+    <path stroke="#fceabb" stroke-width="1.4" d="M6 13l3 1-2 3m6-3 3 3-2 2m-8 1 3 3 1-3m4 2 3 1m6-9 3-2-1 4m-1 4 2-1"/></svg>Evidências</a><a href="/grafo.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ffdda0" d="M2 7l9-4 10 4 8-3 2 20-10 4-10-4-9 4z"/>
+    <path fill="#dda863" d="M11 3l10 4v21l-10-4z"/>
+    <path stroke="#ac261b" stroke-width="2.5" d="M5 12l5 5m-5 0 5-5"/>
+    <path stroke-dasharray="1 4" d="M11 17q8 12 15-4"/>
+    <path fill="#76ab5b" d="M22 12l4-4 2 3-2 3z"/></svg>Grafo</a><a href="/previsoes.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ab5629" d="M10 2h12v28H10z"/>
+    <circle cx="16" cy="16" r="13" fill="#ffbd35"/><circle cx="16" cy="16" r="10" fill="#aeecff"/>
+    <path fill="#fff7d4" d="M12 13l8 6-11 5z"/><path fill="#e73c20" d="M12 13L23 7l-3 12z"/>
+    <circle cx="16" cy="16" r="2" fill="#ffe678"/></svg>Previsões</a></div>
+<details id="menu"><summary class="here"><span>Mais</span><b>Menu</b><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="dropdown"><div class="short"><a href="/"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#b78244" d="M7 3l21 3-3 25-22-4z"/>
+    <path fill="#ffe4a2" d="M3 6l22-4 3 24-22 4-1-5 2-2-2-1z"/>
+    <path fill="#643620" d="M8 11l13-2 1 9-13 2z"/>
+    <path fill="#ffd450" stroke="none" d="M14 11l1.6 1.7 3-.1-1.4 2 1 2.4-3-1-2.2 1.5.5-3-2-1.1 2.2-.5z"/>
+    <path d="M8 8l13-2M10 23l11-2m-9 5 8-1"/>
+    <circle fill="#dd3923" cx="24" cy="23" r="5"/></svg>Hipóteses</a><a href="/evidencias.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#9fb5cd" d="M2 8l10-6 17 4 1 18-9 6-18-4z"/>
+    <path fill="#495979" d="M2 8l18 4 1 18-18-4z"/>
+    <path fill="#263450" d="M20 12l9-6 1 18-9 6z"/>
+    <path stroke="#fceabb" stroke-width="1.4" d="M6 13l3 1-2 3m6-3 3 3-2 2m-8 1 3 3 1-3m4 2 3 1m6-9 3-2-1 4m-1 4 2-1"/></svg>Evidências</a><a href="/grafo.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ffdda0" d="M2 7l9-4 10 4 8-3 2 20-10 4-10-4-9 4z"/>
+    <path fill="#dda863" d="M11 3l10 4v21l-10-4z"/>
+    <path stroke="#ac261b" stroke-width="2.5" d="M5 12l5 5m-5 0 5-5"/>
+    <path stroke-dasharray="1 4" d="M11 17q8 12 15-4"/>
+    <path fill="#76ab5b" d="M22 12l4-4 2 3-2 3z"/></svg>Grafo</a><a href="/previsoes.html"><svg class="icon emblem" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ab5629" d="M10 2h12v28H10z"/>
+    <circle cx="16" cy="16" r="13" fill="#ffbd35"/><circle cx="16" cy="16" r="10" fill="#aeecff"/>
+    <path fill="#fff7d4" d="M12 13l8 6-11 5z"/><path fill="#e73c20" d="M12 13L23 7l-3 12z"/>
+    <circle cx="16" cy="16" r="2" fill="#ffe678"/></svg>Previsões</a></div><a href="/cronologia.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Cronologia</a><a href="/checagem.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11v9H3V4h13M8 11l4 4 9-11"/></svg>Checagem</a><a href="/historico.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5m-5 0a9 9 0 1 1 1 7m8-10v5l4 3"/></svg>Histórico</a><a href="/metodo.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1zM12 6v14"/></svg>Método</a><a href="/dados.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6a8 3 0 1 1-16 0 8 3 0 1 1 16 0M4 6v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg>Dados e API</a></div></details></nav>
+<button id="find" aria-label="Buscar no arquivo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg><span>Buscar no arquivo</span><kbd>/</kbd></button></header>
+<main id="conteudo" tabindex="-1">
+<noscript><p class="noscript">Ative o JavaScript para navegar pelas fichas ou
+<a href="/dados/seculo-perdido.md">leia o arquivo em Markdown</a>.</p>
+<style>main>*:not(noscript),#find{display:none!important}</style></noscript>
+<section class="workspace catalog">
+    <div class="heading"><h1>Método</h1><div class="steps">
+    <span id="position" aria-live="polite"></span><button aria-label="Anterior (←)" title="Anterior (←)" data-step="-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button aria-label="Próximo (→)" title="Próximo (→)" data-step="1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <div class="box paper scroll"><div class="panorama"><img src="/arte/cena-10.webp" alt=""></div><article class="sheet" data-sheet="calculo" hidden><h2>Como ler o ranking</h2>
+        <p class="lede">A fatia só faz sentido se a resposta estiver entre as alternativas listadas.
+        Se todas estiverem erradas, o cálculo ainda distribuirá 100% entre elas.</p>
+        <p>No quadro de procurados, a recompensa é a fatia de cada hipótese. O carimbo reproduz o estado e,
+        quando indicada na decisão do curador, a avaliação de que a hipótese saiu ferida do ataque.
+        A aba Caçador reúne os relatórios de red team.</p>
+        <h3>Da probabilidade inicial à fatia</h3>
+        <p>O curador escolhe a probabilidade inicial (prior). Cada elo de apoio soma pontos ao logaritmo da razão
+        de chances e cada contradição subtrai. A força do elo é o peso atribuído pelo curador multiplicado
+        por 1,6 e ajustado pela confiabilidade, pela camada narrativa e pelo compartilhamento.</p>
+        <p>O saldo de cada fonte é limitado a ±1,2. Para cada arco,
+        o limite é 1,2 vezes a raiz quadrada do número de fontes distintas.
+        Depois da conversão de volta para probabilidade, cada previsão falhada corta o resultado pela metade.</p>
+        <p>Esse resultado é o posterior. A fatia divide o posterior pela soma dos posteriores das alternativas
+        sobre o One Piece ainda na disputa. Hipóteses de outros temas podem coexistir e ficam fora dessa divisão.</p>
+        <a href="https://github.com/pedropasinn/seculo-perdido/blob/main/tools/score.py">Consultar o cálculo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></article><article class="sheet" data-sheet="independencia" hidden><h2>Apoio compartilhado</h2>
+        <p>O diagnóstico conta o apoio bruto de átomos ligados a outra hipótese viva, inclusive em outro tema
+        ou com sinal oposto. Usa peso e confiabilidade antes dos ajustes por tipo, divisão e tetos.
+        O saldo exclusivo subtrai as contradições exclusivas do apoio exclusivo.</p>
+        <div class="tablewrap"><table><thead><tr><th>Hipótese</th><th>Compartilhado</th><th>Apoio exclusivo</th><th>Saldo exclusivo</th></tr></thead><tbody><tr><td data-label="Hipótese"><a class="ref" href="/#H-08">H-08</a></td><td data-label="Compartilhado">20,2%</td><td data-label="Apoio exclusivo">8,05</td><td data-label="Saldo exclusivo">6,61</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-04">H-04</a></td><td data-label="Compartilhado">31,7%</td><td data-label="Apoio exclusivo">11,71</td><td data-label="Saldo exclusivo">6,27</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-16">H-16</a></td><td data-label="Compartilhado">7,4%</td><td data-label="Apoio exclusivo">5,04</td><td data-label="Saldo exclusivo">3,38</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-17">H-17</a></td><td data-label="Compartilhado">66,3%</td><td data-label="Apoio exclusivo">4,3</td><td data-label="Saldo exclusivo">2,86</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-11">H-11</a></td><td data-label="Compartilhado">21,0%</td><td data-label="Apoio exclusivo">2,83</td><td data-label="Saldo exclusivo">2,83</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-05">H-05</a></td><td data-label="Compartilhado">71,3%</td><td data-label="Apoio exclusivo">2,64</td><td data-label="Saldo exclusivo">2,64</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-09">H-09</a></td><td data-label="Compartilhado">32,9%</td><td data-label="Apoio exclusivo">4,24</td><td data-label="Saldo exclusivo">2,24</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-14">H-14</a></td><td data-label="Compartilhado">36,3%</td><td data-label="Apoio exclusivo">2,94</td><td data-label="Saldo exclusivo">2,14</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-02">H-02</a></td><td data-label="Compartilhado">53,6%</td><td data-label="Apoio exclusivo">2,08</td><td data-label="Saldo exclusivo">2,08</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-03">H-03</a></td><td data-label="Compartilhado">45,1%</td><td data-label="Apoio exclusivo">2,24</td><td data-label="Saldo exclusivo">1,84</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-19">H-19</a></td><td data-label="Compartilhado">51,7%</td><td data-label="Apoio exclusivo">2,32</td><td data-label="Saldo exclusivo">1,84</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-10">H-10</a></td><td data-label="Compartilhado">23,6%</td><td data-label="Apoio exclusivo">3,36</td><td data-label="Saldo exclusivo">1,6</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-21">H-21</a></td><td data-label="Compartilhado">0,0%</td><td data-label="Apoio exclusivo">0,72</td><td data-label="Saldo exclusivo">0,66</td></tr><tr><td data-label="Hipótese"><a class="ref" href="/#H-20">H-20</a></td><td data-label="Compartilhado">100,0%</td><td data-label="Apoio exclusivo">0</td><td data-label="Saldo exclusivo">0</td></tr></tbody></table></div>
+        <p>No ranking, o desconto é mais restrito. Divide-se a contribuição pelo número de hipóteses vivas
+        do mesmo escopo que usam o átomo no mesmo sentido. A independência dos elos segue aproximada.</p></article><article class="sheet" data-sheet="cortes" hidden><h2>Sensibilidade e limites</h2>
+        <p>O seletor do ranking retira os elos posteriores ao capítulo escolhido e recalcula as fatias.
+        Mantém as hipóteses e os pesos atuais e exclui alternativas sem apoio no recorte.
+        A ficha continua mostrando a base completa.</p>
+        <p>Para consultar o que o projeto publicou em cada versão, veja o <a href="/historico.html">histórico</a>.</p>
+        <h3>Testes da rodada do capítulo 1201</h3>
+        <p>Em 2.000 sorteios que variam os pesos em até 0,15 e os prioris em até 0,05,
+        <a href="/#H-05">H-05</a> lidera em 98,1% dos casos. Retirar um único átomo por vez preserva a liderança.
+        Com o corte no capítulo 1100, <a href="/#H-04">H-04</a> passa à frente.</p>
+        <p>Rode <code>make sensibilidade</code> para reproduzir os testes. Eles medem a estabilidade
+        das escolhas de cálculo. Nenhum verifica se o conjunto de alternativas é completo.</p></article><article class="sheet" data-sheet="processo" hidden><h2>Da fonte à curadoria</h2>
+        <h3>Extração e vínculo</h3><p>Agentes de modelos de linguagem redigem o arquivo.
+        Cada átomo registra uma afirmação verificável, com fonte e confiabilidade. A memória do modelo
+        não vale como fonte. O vinculador justifica por escrito como o átomo apoia ou contradiz cada hipótese.</p>
+        <h3>Previsão e red team</h3><p>Uma hipótese precisa arriscar uma previsão que possa falhar.
+        Um agente recebe o enunciado, as previsões e a base de evidências, sem os argumentos a favor.
+        O ataque fica disponível na ficha, junto da curadoria.</p>
+        <h3>Validação e decisão</h3><p>O validador determinístico verifica referências, campos e similaridade
+        de citações. O curador registra o motivo de cada mudança de avaliação. O Git conserva as decisões.</p></article><article class="sheet" data-sheet="fontes" hidden><h2>Fontes e atribuições</h2>
+        <p>As cenas dos cartazes são símbolos editoriais originais. Nenhuma delas é usada como evidência.</p>
+        <p>As pedras representam átomos de evidência. “Legível” indica o nível canônico e
+        “desgastada” indica ambiguidade. A fonte, a confiabilidade e o tipo aparecem junto à paráfrase.
+        Os desenhos e glifos são ilustrativos.</p>
+        <p>São aceitos resumos da wiki, SBS, databooks, entrevistas publicadas e anotações de leitura de cópias legais.
+        Uma paráfrase pode mudar de sentido com a tradução. Cada átomo permite conferir sua origem.</p>
+        <div class="tablewrap"><table><thead><tr><th>Confiabilidade</th><th>Fator</th></tr></thead><tbody><tr><td data-label="Confiabilidade">canônico</td><td data-label="Fator">1,0</td></tr><tr><td data-label="Confiabilidade">SBS</td><td data-label="Fator">0,8</td></tr><tr><td data-label="Confiabilidade">ambíguo</td><td data-label="Fator">0,6</td></tr><tr><td data-label="Confiabilidade">tradução disputada</td><td data-label="Fator">0,4</td></tr></tbody></table></div>
+        <p>Histórias de capa recebem um fator adicional de 0,4 pela camada narrativa.</p>
+        <p>Paráfrases de <a href="https://onepiece.fandom.com/">One Piece Wiki</a> sob
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, com análises de tradução de
+        <a href="https://thelibraryofohara.com/">The Library of Ohara</a>. Atribuições individuais em cada átomo.
+        Os dados mantêm a licença CC BY-SA 3.0. Código MIT.</p>
+        <p>One Piece é obra de Eiichiro Oda, publicada pela Shueisha. Projeto independente de fã, sem vínculo
+        com os titulares. Nenhum scan ou scanlation é usado.</p></article>
+    <div id="empty" hidden><h2>Nenhum resultado</h2><button class="action" data-reset>Limpar filtros</button></div></div>
+    </section><aside class="directory" aria-label="Sumário">
+    <form id="filters"><div class="line"><h2>Sumário</h2>
+    <button class="text push" type="button" data-reset hidden>Limpar filtros</button><span role="status" id="count"></span></div>
+    <div class="filters"></div></form>
+    <div class="items"><a class="item" data-key="calculo" href="#calculo" >
+        <span><small>Seção 01</small><b>Como ler o ranking</b></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="item" data-key="independencia" href="#independencia" >
+        <span><small>Seção 02</small><b>Apoio compartilhado</b></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="item" data-key="cortes" href="#cortes" >
+        <span><small>Seção 03</small><b>Sensibilidade e limites</b></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="item" data-key="processo" href="#processo" >
+        <span><small>Seção 04</small><b>Da fonte à curadoria</b></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="item" data-key="fontes" href="#fontes" >
+        <span><small>Seção 05</small><b>Fontes e atribuições</b></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div></aside></main>
+<footer><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Spoilers até o capítulo 1201</span>
+<span>Fonte · <a href="https://onepiece.fandom.com/">One Piece Wiki</a> ·
+<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span>
+<a href="https://github.com/pedropasinn/seculo-perdido">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+<dialog id="lookup" aria-label="Busca no arquivo"><div class="line">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg><input type="search" placeholder="Hipótese, evidência, tema ou página" aria-label="Buscar no arquivo" autofocus>
+<button data-close aria-label="Fechar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="results"></div></dialog>
+<script id="search-index" type="application/json">[["/","Página","Hipóteses"],["/evidencias.html","Página","Evidências"],["/grafo.html","Página","Grafo"],["/previsoes.html","Página","Previsões"],["/cronologia.html","Página","Cronologia"],["/checagem.html","Página","Checagem"],["/historico.html","Página","Histórico"],["/metodo.html","Página","Método"],["/dados.html","Página","Dados e API"],["/#H-01","H-01","O One Piece é um tesouro material de escala colossal: ouro, joias e riqueza acumulada, exatamente no sentido pirata da palavra.","Tesouro material"],["/#H-02","H-02","O One Piece não é um objeto com poder próprio: seu valor é relacional e histórico, e o efeito no mundo vem do que a existência do anúncio provocou, não do conteúdo.","Valor do anúncio"],["/#H-03","H-03","O One Piece é um artefato funcional do Reino Antigo, cuja ativação depende de condições que não existiam na época de Roger.","Artefato do Reino Antigo"],["/#H-04","H-04","O One Piece é o registro completo do Século Perdido, cuja divulgação destrói a legitimidade do Governo Mundial.","Registro do Século Perdido"],["/#H-05","H-05","O One Piece é o legado dirigido de Joy Boy: palavras, um pedido e as condições de uma promessa, endereçados a quem chegasse depois dele.","Legado de Joy Boy"],["/#H-06","H-06","O One Piece é a terceira arma ancestral, Uranus, ou a chave de acesso a ela, guardada no fim da Grand Line.","Uranus ou sua chave"],["/#H-07","H-07","O One Piece é o próprio Reino Antigo preservado: a cidade ou o território que a inundação do Século Perdido escondeu e que volta a aparecer quando o mar baixar.","Reino Antigo preservado"],["/#H-08","H-08","O One Piece é o gatilho de um evento agendado: chegar lá com a pessoa certa executa a virada que o Harley chama de Terceiro Mundo, independentemente do que esteja escrito ou guardado.","Gatilho de um evento"],["/#H-09","H-09","Imu usurpou uma soberania anterior: houve um rei do mundo antes do Governo Mundial, e a promessa que Imu teme é a restauração desse trono, distinta da promessa feita por Joy Boy à Ilha dos Homens-Peixe.","Soberania de Imu"],["/#H-10","H-10","A fruta Nika seleciona quem a come: ela escapou do Governo Mundial por oito séculos por vontade própria, e a chegada dela a Luffy não foi acidente.","Escolha da fruta Nika"],["/#H-11","H-11","O One Piece é um objeto físico comum e sem poder próprio, e seu valor está no ato de partilhá-lo: quem o encontra reúne o mundo ao distribuí-lo, não ao possuí-lo.","Objeto para partilhar"],["/#H-12","H-12","O relato do Século Perdido nunca foi ocultado, apenas cifrado em folclore: a canção Binks' Sake é o registro, e o que se encontra em Laugh Tale é a chave que a torna legível.","A chave de Binks’ Sake"],["/#H-13","H-13","One Piece nomeia um estado final do mundo e não uma coisa: o mar único e em calmaria que resulta da queda das barreiras geográficas.","Mar único"],["/#H-14","H-14","O Século Perdido não foi a primeira destruição: houve uma civilização industrial anterior ao Reino Antigo, e o mundo já passou por pelo menos dois colapsos antes do atual.","Civilização anterior"],["/#H-15","H-15","O One Piece é a herança do ciclo anterior: o que a civilização do Primeiro Mundo deixou, que o Reino Antigo guardou sem ter criado, e que Joy Boy apenas passou adiante.","Herança do ciclo anterior"],["/#H-16","H-16","As raças do céu vieram de fora do planeta: Skypieanos, Shandia e Birkanos descendem de uma civilização lunar que desceu à Estrela Azul por esgotamento de recursos.","Origem lunar"],["/#H-17","H-17","Os Poneglyphs são um sistema de sobrevivência de mensagem projetado contra o apagamento: indestrutíveis, espalhados entre povos distintos e confiados a guardiões que não sabem lê-los.","Preservação da mensagem"],["/#H-18","H-18","Toki é a única testemunha do Século Perdido que chegou viva ao presente, e o que ela atravessou o tempo para alcançar era Wano — não a fuga de um perigo qualquer.","Viagem de Toki"],["/#H-19","H-19","A sentença de Zunesha é o que a preservou como testemunha: condenada há oitocentos anos a caminhar sem parar e a só agir sob ordem, ela chegou viva ao presente, e a ordem que a destrava vem da linhagem Kouzuki.","Sentença de Zunesha"],["/#H-20","H-20","O projeto dos Poneglyphs terminou no suporte: gravar em pedra indestrutível foi decisão deliberada de quem previu a derrota, mas a dispersão das pedras e o analfabetismo dos guardiões são história posterior — guerra, transporte de emergência e erosão de oitocentos anos —, não parte do desenho.","Dispersão dos Poneglyphs"],["/#H-21","H-21","O objeto que Lili deixou em Elbaf para enfrentar uma nova tomada de reféns é a própria tecnologia antiga procurada por Imu.","Objeto de Lili"]]</script>
+</body></html>
