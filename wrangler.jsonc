@@ -1,0 +1,7 @@
+{
+  // Século Vazio na Cloudflare (antes na Vercel): site estático em web/ servido como assets de um Worker.
+  // Publicar: npx wrangler deploy. Cabeçalhos de cache/CORS em web/_headers.
+  "name": "seculo-vazio",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./web", "html_handling": "drop-trailing-slash" }
+}
